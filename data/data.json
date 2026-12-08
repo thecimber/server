@@ -27441,30 +27441,31 @@
     {
       "_id": "69b5e1a0dc8e591e5cbd5978",
       "id": "zGbq8Tay",
-      "name": "Carnival Games ",
-      "image": "1773527455954-83d0e80b.webp",
-      "format": 13,
+      "name": "Carnival Games",
+      "image": "1796696289300-c7026f52.webp",
+      "format": 14,
       "language": "Multi-Idioma",
       "genre": [
         68,
-        70,
-        69
+        69,
+        70
       ],
-      "size": "1.3 Gb",
+      "size": "1,3GB",
       "downloadMethods": [
         {
           "type": "terabox",
-          "link": "https://1024terabox.com/s/1o-QBAIrQOyOrIuwnIZBWdw",
-          "_id": "69b5e1a0dc8e591e5cbd5979"
+          "link": "https://1024terabox.com/s/1igItrWppPJfUwFXNn2s24A",
+          "_id": "6b1768e3be339d7a15861dd2"
         }
       ],
       "emulatorId": 9,
-      "isUpdate": false,
+      "isUpdate": true,
       "captures": [],
       "createdAt": "2026-03-14T22:30:56.528Z",
-      "updatedAt": "2026-06-12T04:32:54.346Z",
+      "updatedAt": "2026-12-08T02:18:11.148Z",
       "__v": 0,
-      "oldImage": "1773527455954-83d0e80b.jpg"
+      "oldImage": "1773527455954-83d0e80b.jpg",
+      "gameplayLink": ""
     },
     {
       "_id": "69b5e21cdc8e591e5cbd7972",
