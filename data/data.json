@@ -28718,32 +28718,32 @@
     {
       "_id": "69d2b353f97f1bcce3542d8d",
       "id": "LdCZcbqG",
-      "name": "Ace Combat Assault Horizon ",
-      "image": "1775416146679-b17ef978.webp",
+      "name": "Ace Combat Assault Horizon",
+      "image": "1796696172232-a535447c.webp",
       "format": 14,
       "language": "Multi-Idioma",
       "genre": [
-        2,
-        10,
-        35,
         19,
-        85
+        85,
+        2,
+        35
       ],
-      "size": "7.5 Gb",
+      "size": "7,5GB",
       "downloadMethods": [
         {
           "type": "terabox",
-          "link": "https://1024terabox.com/s/1e3VoKJJ6ieqzMBlL1GIvHg",
-          "_id": "69d2b353f97f1bcce3542d8e"
+          "link": "https://1024terabox.com/s/1jwLnh6jcYV5B4WnoJN8mEQ",
+          "_id": "6b17686ebe339d7a1585ffce"
         }
       ],
       "emulatorId": 9,
-      "isUpdate": false,
+      "isUpdate": true,
       "captures": [],
       "createdAt": "2026-04-05T19:09:07.430Z",
-      "updatedAt": "2026-06-12T04:32:54.346Z",
+      "updatedAt": "2026-12-08T02:16:14.416Z",
       "__v": 0,
-      "oldImage": "1775416146679-b17ef978.jpg"
+      "oldImage": "1775416146679-b17ef978.jpg",
+      "gameplayLink": ""
     },
     {
       "_id": "69d2b3c6f97f1bcce3545b42",
@@ -37006,4 +37006,4 @@
       "__v": 0
     }
   ]
-}
+}}
