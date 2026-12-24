@@ -9180,30 +9180,36 @@
       "_id": "68e08df59e798a708ef8c69e",
       "id": "sjWY9vLE",
       "name": "Kirby and the Forgotten Land",
-      "image": "Kirby and the Forgotten Land.webp",
+      "image": "1798141371396-46d91c13.webp",
       "format": 8,
       "language": "Multi-Idioma",
       "genre": [
-        2,
         3,
+        2,
         1,
         55
       ],
-      "size": "6.2 Gb",
+      "size": "6,2GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1-d5vQLL4xgzlemYO8A2Qsw",
-          "_id": "68e08df59e798a708ef8c69f"
+          "_id": "6b2d75bd047611d965761dae"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/SdtZFL",
+          "_id": "6b2d75bd047611d965761daf"
         }
       ],
       "emulatorId": 8,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:09.421Z",
-      "updatedAt": "2026-06-12T04:32:54.344Z",
+      "updatedAt": "2026-12-24T19:42:53.603Z",
       "oldImage": "Kirby and the Forgotten Land.webp",
-      "isUpdate": true
+      "isUpdate": true,
+      "gameplayLink": ""
     },
     {
       "_id": "68e08df59e798a708ef8c6a0",
