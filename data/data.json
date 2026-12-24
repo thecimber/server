@@ -10073,30 +10073,36 @@
       "_id": "68e08df59e798a708ef8c663",
       "id": "nSRTzCWc",
       "name": "Caravan SandWitch",
-      "image": "Caravan SandWitch.webp",
-      "format": 2,
+      "image": "1798129044650-f1de2ead.webp",
+      "format": 8,
       "language": "Multi-Idioma",
       "genre": [
         3,
+        99,
         9,
-        21,
-        99
+        21
       ],
-      "size": "1.2 GB",
+      "size": "1,2GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1mTL_bn__scZjnpi8on0gQQ",
-          "_id": "68e08df59e798a708ef8c664"
+          "_id": "6b2d459679c09e928490cb0d"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/2k89",
+          "_id": "6b2d459679c09e928490cb0e"
         }
       ],
       "emulatorId": 8,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:09.421Z",
-      "updatedAt": "2026-06-12T04:32:54.344Z",
+      "updatedAt": "2026-12-24T16:17:26.499Z",
       "oldImage": "Caravan SandWitch.webp",
-      "isUpdate": true
+      "isUpdate": true,
+      "gameplayLink": ""
     },
     {
       "_id": "68e08df59e798a708ef8c65f",
