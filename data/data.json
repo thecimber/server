@@ -30180,35 +30180,36 @@
       "_id": "6a13dfbaac4186cff41f0d04",
       "id": "4nuEpJum",
       "name": "Balatro",
-      "image": "1779687353273-ea272c41.webp",
+      "image": "1798127739091-769c60ee.webp",
       "format": 8,
       "language": "Multi-Idioma",
       "genre": [
-        28,
         58,
         79,
+        28,
         161
       ],
-      "size": "182 Mb",
+      "size": "182MB",
       "downloadMethods": [
         {
           "type": "terabox",
-          "link": "https://1024terabox.com/s/1qRRuFgZTtcSazCHAlzoQlw",
-          "_id": "6a13dfbaac4186cff41f0d05"
+          "link": "https://cuty.io/0Ca5lNI0p",
+          "_id": "6b2d407c79c09e9284900ffb"
         },
         {
           "type": "actualizacion",
           "link": "https://cuty.io/qZHA",
-          "_id": "6a13dfbaac4186cff41f0d06"
+          "_id": "6b2d407c79c09e9284900ffc"
         }
       ],
       "emulatorId": 8,
       "isUpdate": false,
       "captures": [],
       "createdAt": "2026-05-25T05:35:54.745Z",
-      "updatedAt": "2026-06-12T04:32:54.346Z",
+      "updatedAt": "2026-12-24T15:55:40.812Z",
       "__v": 0,
-      "oldImage": "1779687353273-ea272c41.jpg"
+      "oldImage": "1779687353273-ea272c41.jpg",
+      "gameplayLink": ""
     },
     {
       "_id": "6a13e052ac4186cff41f2b7e",
