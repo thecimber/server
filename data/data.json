@@ -9385,30 +9385,36 @@
       "_id": "68e08df59e798a708ef8c6aa",
       "id": "0ynI5kf8",
       "name": "Mario + Rabbids Kingdom Battle",
-      "image": "Mario + Rabbids Kingdom Battle.webp",
-      "format": 2,
+      "image": "1798151770997-404fc5c9.webp",
+      "format": 9,
       "language": "Multi-Idioma",
       "genre": [
-        3,
         28,
         83,
+        3,
         72
       ],
-      "size": "4.8 Gb",
+      "size": "4,8 GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1ue33AZWcOGNFleF8U0xCyA",
-          "_id": "68e08df59e798a708ef8c6ab"
+          "_id": "6b2d9e5c2a191d23577920f2"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/44kvesdpFj4",
+          "_id": "6b2d9e5c2a191d23577920f3"
         }
       ],
       "emulatorId": 8,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:09.421Z",
-      "updatedAt": "2026-06-12T04:32:54.344Z",
+      "updatedAt": "2026-12-24T22:36:12.608Z",
       "oldImage": "Mario + Rabbids Kingdom Battle.webp",
-      "isUpdate": true
+      "isUpdate": true,
+      "gameplayLink": ""
     },
     {
       "isUpdate": false,
