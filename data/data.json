@@ -30174,7 +30174,7 @@
       "size": "182MB",
       "downloadMethods": [
         {
-          "type": "terabox",
+          "type": "cutty",
           "link": "https://cuty.io/0Ca5lNI0p",
           "_id": "6b2d407c79c09e9284900ffb"
         },
@@ -30182,13 +30182,18 @@
           "type": "actualizacion",
           "link": "https://cuty.io/qZHA",
           "_id": "6b2d407c79c09e9284900ffc"
+        },
+        {
+          "type": "terabox",
+          "link": "https://1024terabox.com/s/1qRRuFgZTtcSazCHAlzoQlw",
+          "_id": "6b2d648779c09e928493277c"
         }
       ],
       "emulatorId": 8,
       "isUpdate": true,
       "captures": [],
       "createdAt": "2026-05-25T05:35:54.745Z",
-      "updatedAt": "2026-12-24T15:55:40.847Z",
+      "updatedAt": "2026-12-24T18:29:27.300Z",
       "__v": 0,
       "oldImage": "1779687353273-ea272c41.jpg",
       "gameplayLink": ""
