@@ -10161,8 +10161,8 @@
       "_id": "68e08df59e798a708ef8c65b",
       "id": "ooLu_6Ek",
       "name": "Blasphemous",
-      "image": "Blasphemous.webp",
-      "format": 2,
+      "image": "1798128589196-4a605956.webp",
+      "format": 9,
       "language": "Multi-Idioma",
       "genre": [
         3,
@@ -10170,21 +10170,27 @@
         50,
         1
       ],
-      "size": "7.8 Gb",
+      "size": "7,8GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/176RXYlSA3PveA-lrgGFiKQ",
-          "_id": "68e08df59e798a708ef8c65c"
+          "_id": "6b2d43cf79c09e9284906ad4"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/1eGAIxkD",
+          "_id": "6b2d43cf79c09e9284906ad5"
         }
       ],
       "emulatorId": 8,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:09.421Z",
-      "updatedAt": "2026-06-12T04:32:54.344Z",
+      "updatedAt": "2026-12-24T16:09:51.020Z",
       "oldImage": "Blasphemous.webp",
-      "isUpdate": true
+      "isUpdate": true,
+      "gameplayLink": ""
     },
     {
       "_id": "68e08df59e798a708ef8c651",
@@ -30763,10 +30769,10 @@
         }
       ],
       "emulatorId": 8,
-      "isUpdate": false,
+      "isUpdate": true,
       "captures": [],
       "createdAt": "2026-05-26T14:03:24.467Z",
-      "updatedAt": "2026-12-24T16:06:47.069Z",
+      "updatedAt": "2026-12-24T16:06:47.118Z",
       "__v": 0,
       "oldImage": "1779804202818-8cec877b.jpg",
       "gameplayLink": ""
