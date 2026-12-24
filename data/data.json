@@ -9316,29 +9316,35 @@
       "_id": "68e08df59e798a708ef8c6a6",
       "id": "0yP8qWFm",
       "name": "Luigi's Mansion 3",
-      "image": "Luigis Mansion 3.webp",
-      "format": 2,
+      "image": "1798151587897-e495099a.webp",
+      "format": 8,
       "language": "Multi-Idioma",
       "genre": [
-        2,
         3,
+        2,
         9,
-        113
+        17
       ],
-      "size": "8.3 Gb",
+      "size": "8,3 GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1JtBFu8zLEq2nwhYPZJmrfQ",
-          "_id": "68e08df59e798a708ef8c6a7"
+          "_id": "6b2d9da52a191d235778d1b3"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/EFC1HZ9gMfkf",
+          "_id": "6b2d9da52a191d235778d1b4"
         }
       ],
       "emulatorId": 8,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:09.421Z",
-      "updatedAt": "2026-06-12T04:32:54.344Z",
-      "oldImage": "Luigis Mansion 3.webp"
+      "updatedAt": "2026-12-24T22:33:09.546Z",
+      "oldImage": "Luigis Mansion 3.webp",
+      "gameplayLink": ""
     },
     {
       "_id": "68e08df59e798a708ef8c6a8",
