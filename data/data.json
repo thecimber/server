@@ -10571,28 +10571,33 @@
       "_id": "68e08df59e798a708ef8c6b2",
       "id": "yaGIfMZ-",
       "name": "Mario Golf Super Rush",
-      "image": "Mario Golf Super Rush.webp",
+      "image": "1798151958615-70822b64.webp",
       "format": 2,
       "language": "Multi-Idioma",
       "genre": [
-        4,
-        19
+        4
       ],
-      "size": "1.4 Gb",
+      "size": "1,4GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1eisWxStsrfTWatpM4YaXWA",
-          "_id": "68e08df59e798a708ef8c6b3"
+          "_id": "6b2d9f182a191d2357796085"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/quImIMmyH",
+          "_id": "6b2d9f182a191d2357796086"
         }
       ],
       "emulatorId": 8,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:09.422Z",
-      "updatedAt": "2026-06-12T04:32:54.344Z",
+      "updatedAt": "2026-12-24T22:39:20.222Z",
       "isUpdate": true,
-      "oldImage": "Mario Golf Super Rush.webp"
+      "oldImage": "Mario Golf Super Rush.webp",
+      "gameplayLink": ""
     },
     {
       "_id": "68e08df59e798a708ef8c6bc",
