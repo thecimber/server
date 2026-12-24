@@ -35180,6 +35180,35 @@
       "createdAt": "2026-12-24T15:53:29.246Z",
       "updatedAt": "2026-12-24T15:53:29.246Z",
       "__v": 0
+    },
+    {
+      "_id": "6b2d43fc79c09e92849079ff",
+      "id": "nYU2pdgq",
+      "name": "Blasphemous 2",
+      "image": "1798128634211-58d7e31a.webp",
+      "gameplayLink": "",
+      "format": 9,
+      "language": "Multi-Idioma",
+      "genre": [
+        3,
+        9,
+        50,
+        1
+      ],
+      "size": "2,8GB",
+      "downloadMethods": [
+        {
+          "type": "cuty",
+          "link": "https://cuty.io/p8167JrxP5F",
+          "_id": "6b2d43fc79c09e9284907a00"
+        }
+      ],
+      "emulatorId": 8,
+      "isUpdate": false,
+      "captures": [],
+      "createdAt": "2026-12-24T16:10:36.048Z",
+      "updatedAt": "2026-12-24T16:10:36.048Z",
+      "__v": 0
     }
   ],
   "emulators": [
