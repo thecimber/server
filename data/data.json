@@ -10870,31 +10870,37 @@
       "_id": "68e08df59e798a708ef8c6c9",
       "id": "fTQ0tNZ1",
       "name": "MONOPOLY Madness",
-      "image": "MONOPOLY Madness.webp",
-      "format": 2,
+      "image": "1798152650193-b3372f17.webp",
+      "format": 8,
       "language": "Multi-Idioma",
       "genre": [
-        28,
-        71,
         152,
+        71,
+        156,
         157,
         70
       ],
-      "size": "4.4 Gb",
+      "size": "4,4GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1WeiavmDvptQUNMMRdtOF_g",
-          "_id": "68e08df59e798a708ef8c6ca"
+          "_id": "6b2da1cb2a191d23577a55ed"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/ghbJ08",
+          "_id": "6b2da1cb2a191d23577a55ee"
         }
       ],
       "emulatorId": 8,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:09.886Z",
-      "updatedAt": "2026-06-12T04:32:54.344Z",
+      "updatedAt": "2026-12-24T22:50:51.850Z",
       "oldImage": "MONOPOLY Madness.webp",
-      "isUpdate": true
+      "isUpdate": true,
+      "gameplayLink": ""
     },
     {
       "isUpdate": false,
