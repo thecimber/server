@@ -10557,15 +10557,21 @@
           "type": "terabox",
           "link": "https://1024terabox.com/s/1eV43tn69yzB_tK0PKIOgTg",
           "_id": "68e08df59e798a708ef8c6b5"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/FqRFtP",
+          "_id": "6b2d9f902a191d2357796b28"
         }
       ],
       "emulatorId": 8,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:09.422Z",
-      "updatedAt": "2026-06-12T04:32:54.344Z",
+      "updatedAt": "2026-12-24T22:41:20.238Z",
       "isUpdate": true,
-      "oldImage": "Mario Kart 8 Deluxe.webp"
+      "oldImage": "Mario Kart 8 Deluxe.webp",
+      "gameplayLink": ""
     },
     {
       "_id": "68e08df59e798a708ef8c6b2",
