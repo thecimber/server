@@ -8731,30 +8731,31 @@
       "_id": "68e08df59e798a708ef8c683",
       "id": "WtHjlQJf",
       "name": "Exographer",
-      "image": "Exographer.webp",
-      "format": 2,
+      "image": "1798131934113-4343dfa9.webp",
+      "format": 8,
       "language": "Multi-Idioma",
       "genre": [
         1,
-        9,
         49,
+        9,
         50
       ],
-      "size": "800 Mb",
+      "size": "800MB",
       "downloadMethods": [
         {
           "type": "terabox",
-          "link": "https://1024terabox.com/s/1FkuHbarK1QidboThimJi-A",
-          "_id": "68e08df59e798a708ef8c684"
+          "link": "https://cuty.io/D91EN1v",
+          "_id": "6b2d50e079c09e928492303d"
         }
       ],
       "emulatorId": 8,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:09.421Z",
-      "updatedAt": "2026-06-12T04:32:54.344Z",
+      "updatedAt": "2026-12-24T17:05:36.032Z",
       "oldImage": "Exographer.webp",
-      "isUpdate": true
+      "isUpdate": true,
+      "gameplayLink": ""
     },
     {
       "_id": "68e08df59e798a708ef8c685",
