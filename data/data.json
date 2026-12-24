@@ -35197,16 +35197,21 @@
       "size": "2,8GB",
       "downloadMethods": [
         {
-          "type": "cuty",
+          "type": "cutty",
           "link": "https://cuty.io/p8167JrxP5F",
           "_id": "6b2d43fc79c09e9284907a00"
+        },
+        {
+          "type": "terabox",
+          "link": "https://1024terabox.com/s/1LOAgdE-eI0Lio7MaWR4Idg",
+          "_id": "6b2d655479c09e92849336f4"
         }
       ],
       "emulatorId": 8,
       "isUpdate": false,
       "captures": [],
       "createdAt": "2026-12-24T16:10:36.048Z",
-      "updatedAt": "2026-12-24T16:10:36.048Z",
+      "updatedAt": "2026-12-24T18:32:52.341Z",
       "__v": 0
     },
     {
