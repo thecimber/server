@@ -9443,28 +9443,31 @@
       "_id": "68e08df59e798a708ef8c6ae",
       "id": "Gek_FPtk",
       "name": "Mario and Luigi's BrotherShip",
-      "image": "Mario and Luigis BrotherShip.webp",
+      "image": "1798151702900-b1303ed6.webp",
       "format": 2,
       "language": "Multi-Idioma",
-      "genre": [
-        1,
-        3
-      ],
-      "size": "10.6 Gb",
+      "genre": [],
+      "size": "10,6 GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1MkXDSrAbV0kRuQTqv5g59w",
-          "_id": "68e08df59e798a708ef8c6af"
+          "_id": "6b2d9e182a191d2357790139"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/565v5pl",
+          "_id": "6b2d9e182a191d235779013a"
         }
       ],
       "emulatorId": 8,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:09.421Z",
-      "updatedAt": "2026-06-12T04:32:54.344Z",
+      "updatedAt": "2026-12-24T22:35:04.598Z",
       "isUpdate": true,
-      "oldImage": "Mario and Luigis BrotherShip.webp"
+      "oldImage": "Mario and Luigis BrotherShip.webp",
+      "gameplayLink": ""
     },
     {
       "_id": "68e08df59e798a708ef8c6b0",
