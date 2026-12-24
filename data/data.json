@@ -9865,29 +9865,35 @@
       "_id": "68e08df59e798a708ef8c653",
       "id": "DOYR9CVu",
       "name": "Bayonetta 1",
-      "image": "Bayonetta 1.webp",
-      "format": 2,
+      "image": "1798127843865-81212335.webp",
+      "format": 8,
       "language": "Multi-Idioma",
       "genre": [
         2,
         27,
         3
       ],
-      "size": "9.4 Gb",
+      "size": "9,4 GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1B-UUx_fQVQ8V3NmYfMDjGA",
-          "_id": "68e08df59e798a708ef8c654"
+          "_id": "6b2d40e579c09e9284901f17"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/5yaqgJQvoDgz",
+          "_id": "6b2d40e579c09e9284901f18"
         }
       ],
       "emulatorId": 8,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:09.421Z",
-      "updatedAt": "2026-06-12T04:32:54.344Z",
+      "updatedAt": "2026-12-24T15:57:25.600Z",
       "oldImage": "Bayonetta 1.webp",
-      "isUpdate": true
+      "isUpdate": true,
+      "gameplayLink": ""
     },
     {
       "_id": "68e08df59e798a708ef8c671",
