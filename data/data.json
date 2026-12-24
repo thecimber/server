@@ -9443,16 +9443,21 @@
       "size": "10,7 GB",
       "downloadMethods": [
         {
-          "type": "terabox",
+          "type": "cutty",
           "link": "https://cuty.io/zOhs2WH3",
           "_id": "6b2d4b9979c09e92849196dd"
+        },
+        {
+          "type": "terabox",
+          "link": "https://terabox.com/s/1_FmDC7rDMHf0KgbtbQutnA",
+          "_id": "6b2d687c79c09e928493d71f"
         }
       ],
       "emulatorId": 8,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:09.421Z",
-      "updatedAt": "2026-12-24T16:43:05.751Z",
+      "updatedAt": "2026-12-24T18:46:20.162Z",
       "oldImage": "Dragon Ball FighterZ.webp",
       "isUpdate": true,
       "gameplayLink": ""
