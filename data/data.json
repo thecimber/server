@@ -8627,29 +8627,35 @@
       "_id": "68e08df59e798a708ef8c67d",
       "id": "mcFOwDnA",
       "name": "EA SPORTS FC 25",
-      "image": "EA SPORTS FC 25.webp",
-      "format": 2,
+      "image": "1798131746547-50e86c94.webp",
+      "format": 8,
       "language": "Multi-Idioma",
       "genre": [
         6,
         4,
         154
       ],
-      "size": "32.7 Gb",
+      "size": "32,7GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1Y7trO0RUMq0FWb2W2dknqw",
-          "_id": "68e08df59e798a708ef8c67e"
+          "_id": "6b2d502479c09e9284920218"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/rLAebR95Ml7Q",
+          "_id": "6b2d502479c09e9284920219"
         }
       ],
       "emulatorId": 8,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:09.421Z",
-      "updatedAt": "2026-06-12T04:32:54.344Z",
+      "updatedAt": "2026-12-24T17:02:28.290Z",
       "oldImage": "EA SPORTS FC 25.webp",
-      "isUpdate": true
+      "isUpdate": true,
+      "gameplayLink": ""
     },
     {
       "_id": "68e08df59e798a708ef8c67f",
