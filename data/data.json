@@ -9364,31 +9364,32 @@
       "_id": "68e08df59e798a708ef8c673",
       "id": "shbHnvvc",
       "name": "Dragon Ball FighterZ 1.50",
-      "image": "Dragon Ball FighterZ.webp",
-      "format": 2,
+      "image": "1798130583764-625c2ae2.webp",
+      "format": 9,
       "language": "Multi-Idioma",
       "genre": [
-        22,
-        24,
         65,
+        24,
+        22,
         118,
         32
       ],
-      "size": "10.7 Gb",
+      "size": "10,7 GB",
       "downloadMethods": [
         {
           "type": "terabox",
-          "link": "https://terabox.com/s/1_FmDC7rDMHf0KgbtbQutnA",
-          "_id": "68e08df59e798a708ef8c674"
+          "link": "https://cuty.io/zOhs2WH3",
+          "_id": "6b2d4b9979c09e92849196dd"
         }
       ],
       "emulatorId": 8,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:09.421Z",
-      "updatedAt": "2026-06-12T04:32:54.344Z",
+      "updatedAt": "2026-12-24T16:43:05.751Z",
       "oldImage": "Dragon Ball FighterZ.webp",
-      "isUpdate": true
+      "isUpdate": true,
+      "gameplayLink": ""
     },
     {
       "_id": "68e08df59e798a708ef8c635",
