@@ -30197,35 +30197,41 @@
       "_id": "6a13e052ac4186cff41f2b7e",
       "id": "Tys122cW",
       "name": "Hunter x  Hunter Nen Impact ",
-      "image": "1779687505260-71c1910f.webp",
+      "image": "1798133646135-e85ab303.webp",
       "format": 8,
       "language": "Multi-Idioma",
       "genre": [
-        22,
-        24,
         65,
+        24,
+        22,
         162
       ],
-      "size": "1.8 Gb",
+      "size": "6gb",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/17LRVx3u9p7J5IjlKV5LCsQ",
-          "_id": "6a13e052ac4186cff41f2b7f"
+          "_id": "6b2d579079c09e9284928cf6"
         },
         {
           "type": "actualizacion",
           "link": "https://cuty.io/VRDUNzJUv",
-          "_id": "6a13e0aeac4186cff41f3ced"
+          "_id": "6b2d579079c09e9284928cf7"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/Mz3vTdnvE",
+          "_id": "6b2d579079c09e9284928cf8"
         }
       ],
       "emulatorId": 8,
       "isUpdate": false,
       "captures": [],
       "createdAt": "2026-05-25T05:38:26.434Z",
-      "updatedAt": "2026-06-12T04:32:54.346Z",
+      "updatedAt": "2026-12-24T17:34:08.254Z",
       "__v": 0,
-      "oldImage": "1779687505260-71c1910f.jpg"
+      "oldImage": "1779687505260-71c1910f.jpg",
+      "gameplayLink": ""
     },
     {
       "_id": "6a13e10aac4186cff41f4a00",
