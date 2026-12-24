@@ -8523,25 +8523,23 @@
       "isUpdate": true
     },
     {
-      "_id": "68e08df59e798a708ef8c673",
-      "id": "shbHnvvc",
-      "name": "Dragon Ball FighterZ 1.50",
-      "image": "Dragon Ball FighterZ.webp",
+      "_id": "68e08df59e798a708ef8c675",
+      "id": "kJO-OWDH",
+      "name": "DRAGON QUEST BUILDERS 2",
+      "image": "DRAGON QUEST BUILDERS 2.webp",
       "format": 2,
       "language": "Multi-Idioma",
       "genre": [
-        22,
-        24,
-        65,
-        118,
-        32
+        3,
+        57,
+        55
       ],
-      "size": "10.7 Gb",
+      "size": "1.8 Gb",
       "downloadMethods": [
         {
           "type": "terabox",
-          "link": "https://terabox.com/s/1_FmDC7rDMHf0KgbtbQutnA",
-          "_id": "68e08df59e798a708ef8c674"
+          "link": "https://1024terabox.com/s/1nD0luCyE5AkgTD3xUZJxnA",
+          "_id": "68e08df59e798a708ef8c676"
         }
       ],
       "emulatorId": 8,
@@ -8549,7 +8547,7 @@
       "__v": 0,
       "createdAt": "2025-10-04T03:01:09.421Z",
       "updatedAt": "2026-06-12T04:32:54.344Z",
-      "oldImage": "Dragon Ball FighterZ.webp",
+      "oldImage": "DRAGON QUEST BUILDERS 2.webp",
       "isUpdate": true
     },
     {
@@ -8814,10 +8812,10 @@
       "isUpdate": true
     },
     {
-      "_id": "68e08df59e798a708ef8c67d",
-      "id": "mcFOwDnA",
-      "name": "EA SPORTS FC 25",
-      "image": "EA SPORTS FC 25.webp",
+      "_id": "68e08df59e798a708ef8c67b",
+      "id": "qqjRYNUK",
+      "name": "EA SPORTS FC 24",
+      "image": "EA SPORTS FC 24.webp",
       "format": 2,
       "language": "Multi-Idioma",
       "genre": [
@@ -8825,12 +8823,12 @@
         4,
         154
       ],
-      "size": "32.7 Gb",
+      "size": "25.7 Gb",
       "downloadMethods": [
         {
           "type": "terabox",
-          "link": "https://1024terabox.com/s/1Y7trO0RUMq0FWb2W2dknqw",
-          "_id": "68e08df59e798a708ef8c67e"
+          "link": "https://1024terabox.com/s/19qa8LE9ttaJ-uAPohFedcQ",
+          "_id": "68e08df59e798a708ef8c67c"
         }
       ],
       "emulatorId": 8,
@@ -8838,7 +8836,7 @@
       "__v": 0,
       "createdAt": "2025-10-04T03:01:09.421Z",
       "updatedAt": "2026-06-12T04:32:54.344Z",
-      "oldImage": "EA SPORTS FC 25.webp",
+      "oldImage": "EA SPORTS FC 24.webp",
       "isUpdate": true
     },
     {
@@ -8898,38 +8896,10 @@
       "isUpdate": true
     },
     {
-      "_id": "68e08df59e798a708ef8c675",
-      "id": "kJO-OWDH",
-      "name": "DRAGON QUEST BUILDERS 2",
-      "image": "DRAGON QUEST BUILDERS 2.webp",
-      "format": 2,
-      "language": "Multi-Idioma",
-      "genre": [
-        3,
-        57,
-        55
-      ],
-      "size": "1.8 Gb",
-      "downloadMethods": [
-        {
-          "type": "terabox",
-          "link": "https://1024terabox.com/s/1nD0luCyE5AkgTD3xUZJxnA",
-          "_id": "68e08df59e798a708ef8c676"
-        }
-      ],
-      "emulatorId": 8,
-      "captures": [],
-      "__v": 0,
-      "createdAt": "2025-10-04T03:01:09.421Z",
-      "updatedAt": "2026-06-12T04:32:54.344Z",
-      "oldImage": "DRAGON QUEST BUILDERS 2.webp",
-      "isUpdate": true
-    },
-    {
-      "_id": "68e08df59e798a708ef8c67b",
-      "id": "qqjRYNUK",
-      "name": "EA SPORTS FC 24",
-      "image": "EA SPORTS FC 24.webp",
+      "_id": "68e08df59e798a708ef8c67d",
+      "id": "mcFOwDnA",
+      "name": "EA SPORTS FC 25",
+      "image": "EA SPORTS FC 25.webp",
       "format": 2,
       "language": "Multi-Idioma",
       "genre": [
@@ -8937,12 +8907,12 @@
         4,
         154
       ],
-      "size": "25.7 Gb",
+      "size": "32.7 Gb",
       "downloadMethods": [
         {
           "type": "terabox",
-          "link": "https://1024terabox.com/s/19qa8LE9ttaJ-uAPohFedcQ",
-          "_id": "68e08df59e798a708ef8c67c"
+          "link": "https://1024terabox.com/s/1Y7trO0RUMq0FWb2W2dknqw",
+          "_id": "68e08df59e798a708ef8c67e"
         }
       ],
       "emulatorId": 8,
@@ -8950,7 +8920,7 @@
       "__v": 0,
       "createdAt": "2025-10-04T03:01:09.421Z",
       "updatedAt": "2026-06-12T04:32:54.344Z",
-      "oldImage": "EA SPORTS FC 24.webp",
+      "oldImage": "EA SPORTS FC 25.webp",
       "isUpdate": true
     },
     {
@@ -9391,43 +9361,32 @@
       "oldImage": "Mario and Sonic at the Olympic Games Tokyo.webp"
     },
     {
-      "_id": "68e08df59e798a708ef8c66f",
-      "id": "kKanZM95",
-      "name": "Donkey Kong Country Returns HD",
-      "image": "1798129583800-43c90c25.webp",
-      "format": 8,
+      "_id": "68e08df59e798a708ef8c671",
+      "id": "BCFEBRxZ",
+      "name": "Donkey Kong Country Tropical Freeze",
+      "image": "Donkey Kong Country Tropical Freeze.webp",
+      "format": 2,
       "language": "Multi-Idioma",
       "genre": [
         1,
         3,
         2
       ],
-      "size": "8,9GB",
+      "size": "7.2 Gb",
       "downloadMethods": [
         {
           "type": "terabox",
-          "link": "https://1024terabox.com/s/1A4auqd5BE3PDjrMvdrPKnw",
-          "_id": "6b2d47b179c09e9284914035"
-        },
-        {
-          "type": "cuty.io",
-          "link": "https://cuty.io/07njjcjehH",
-          "_id": "6b2d47b179c09e9284914036"
-        },
-        {
-          "type": "thecimberroms.com",
-          "link": "https://thecimberroms.com",
-          "_id": "6b2d47b179c09e9284914037"
+          "link": "https://1024terabox.com/s/1TmTBMu-6tIxb0nlqHVCgsw",
+          "_id": "68e08df59e798a708ef8c672"
         }
       ],
       "emulatorId": 8,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:09.421Z",
-      "updatedAt": "2026-12-24T16:26:25.968Z",
-      "oldImage": "Donkey Kong Country Returns HD.webp",
-      "isUpdate": true,
-      "gameplayLink": ""
+      "updatedAt": "2026-06-12T04:32:54.344Z",
+      "oldImage": "Donkey Kong Country Tropical Freeze.webp",
+      "isUpdate": true
     },
     {
       "_id": "68e08df59e798a708ef8c633",
@@ -9907,23 +9866,25 @@
       "gameplayLink": ""
     },
     {
-      "_id": "68e08df59e798a708ef8c671",
-      "id": "BCFEBRxZ",
-      "name": "Donkey Kong Country Tropical Freeze",
-      "image": "Donkey Kong Country Tropical Freeze.webp",
+      "_id": "68e08df59e798a708ef8c673",
+      "id": "shbHnvvc",
+      "name": "Dragon Ball FighterZ 1.50",
+      "image": "Dragon Ball FighterZ.webp",
       "format": 2,
       "language": "Multi-Idioma",
       "genre": [
-        1,
-        3,
-        2
+        22,
+        24,
+        65,
+        118,
+        32
       ],
-      "size": "7.2 Gb",
+      "size": "10.7 Gb",
       "downloadMethods": [
         {
           "type": "terabox",
-          "link": "https://1024terabox.com/s/1TmTBMu-6tIxb0nlqHVCgsw",
-          "_id": "68e08df59e798a708ef8c672"
+          "link": "https://terabox.com/s/1_FmDC7rDMHf0KgbtbQutnA",
+          "_id": "68e08df59e798a708ef8c674"
         }
       ],
       "emulatorId": 8,
@@ -9931,8 +9892,47 @@
       "__v": 0,
       "createdAt": "2025-10-04T03:01:09.421Z",
       "updatedAt": "2026-06-12T04:32:54.344Z",
-      "oldImage": "Donkey Kong Country Tropical Freeze.webp",
+      "oldImage": "Dragon Ball FighterZ.webp",
       "isUpdate": true
+    },
+    {
+      "_id": "68e08df59e798a708ef8c66f",
+      "id": "kKanZM95",
+      "name": "Donkey Kong Country Returns HD",
+      "image": "1798129583800-43c90c25.webp",
+      "format": 8,
+      "language": "Multi-Idioma",
+      "genre": [
+        1,
+        3,
+        2
+      ],
+      "size": "8,9GB",
+      "downloadMethods": [
+        {
+          "type": "terabox",
+          "link": "https://1024terabox.com/s/1A4auqd5BE3PDjrMvdrPKnw",
+          "_id": "6b2d47b179c09e9284914035"
+        },
+        {
+          "type": "cuty.io",
+          "link": "https://cuty.io/07njjcjehH",
+          "_id": "6b2d47b179c09e9284914036"
+        },
+        {
+          "type": "thecimberroms.com",
+          "link": "https://thecimberroms.com",
+          "_id": "6b2d47b179c09e9284914037"
+        }
+      ],
+      "emulatorId": 8,
+      "captures": [],
+      "__v": 0,
+      "createdAt": "2025-10-04T03:01:09.421Z",
+      "updatedAt": "2026-12-24T16:26:25.968Z",
+      "oldImage": "Donkey Kong Country Returns HD.webp",
+      "isUpdate": true,
+      "gameplayLink": ""
     },
     {
       "_id": "68e08df59e798a708ef8c66d",
@@ -10106,37 +10106,37 @@
       "gameplayLink": ""
     },
     {
-      "_id": "68e08df59e798a708ef8c663",
-      "id": "nSRTzCWc",
-      "name": "Caravan SandWitch",
-      "image": "1798129044650-f1de2ead.webp",
+      "_id": "68e08df59e798a708ef8c661",
+      "id": "u785cl6d",
+      "name": "Captain Tsubasa Rise of New Champions",
+      "image": "1798128937834-6e5ef640.webp",
       "format": 8,
       "language": "Multi-Idioma",
       "genre": [
-        3,
-        99,
-        9,
-        21
+        4,
+        6,
+        22,
+        86
       ],
-      "size": "1,2GB",
+      "size": "16,6GB",
       "downloadMethods": [
         {
           "type": "terabox",
-          "link": "https://1024terabox.com/s/1mTL_bn__scZjnpi8on0gQQ",
-          "_id": "6b2d459679c09e928490cb0d"
+          "link": "https://1024terabox.com/s/17q-0KrqPEMOYPRT83ac3pw",
+          "_id": "6b2d452b79c09e928490ac9c"
         },
         {
           "type": "cutty",
-          "link": "https://cuty.io/2k89",
-          "_id": "6b2d459679c09e928490cb0e"
+          "link": "https://cuty.io/eRgDFzUi",
+          "_id": "6b2d452b79c09e928490ac9d"
         }
       ],
       "emulatorId": 8,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:09.421Z",
-      "updatedAt": "2026-12-24T16:17:26.499Z",
-      "oldImage": "Caravan SandWitch.webp",
+      "updatedAt": "2026-12-24T16:15:39.675Z",
+      "oldImage": "Captain Tsubasa Rise of New Champions.webp",
       "isUpdate": true,
       "gameplayLink": ""
     },
@@ -10176,32 +10176,37 @@
       "gameplayLink": ""
     },
     {
-      "_id": "68e08df59e798a708ef8c65d",
-      "id": "K7rTrpjS",
-      "name": "Blasphemous 2 v1.0.8",
-      "image": "Blasphemous 2.webp",
-      "format": 2,
+      "_id": "68e08df59e798a708ef8c651",
+      "id": "TXzjP7WH",
+      "name": "Atelier Yumia: The Alchemist of Memories & the Envisioned Land",
+      "image": "1798127680684-ab2fe228.webp",
+      "format": 8,
       "language": "Multi-Idioma",
       "genre": [
+        57,
         3,
-        9,
-        50,
-        1
+        98,
+        55
       ],
-      "size": "2.8 Gb",
+      "size": "4GB",
       "downloadMethods": [
         {
           "type": "terabox",
-          "link": "https://1024terabox.com/s/1LOAgdE-eI0Lio7MaWR4Idg",
-          "_id": "68e08df59e798a708ef8c65e"
+          "link": "https://1024terabox.com/s/1VpKz6mquavESJhLBa2lg8Q",
+          "_id": "6b2d404279c09e92849000de"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/f99nZc",
+          "_id": "6b2d404279c09e92849000df"
         }
       ],
       "emulatorId": 8,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:09.421Z",
-      "updatedAt": "2026-06-12T04:32:54.344Z",
-      "oldImage": "Blasphemous 2.webp",
+      "updatedAt": "2026-12-24T15:54:42.434Z",
+      "oldImage": "Atelier Yumia: The Alchemist of Memories & the Envisioned Land.webp",
       "isUpdate": true,
       "gameplayLink": ""
     },
@@ -10237,41 +10242,6 @@
       "createdAt": "2025-10-04T03:01:09.421Z",
       "updatedAt": "2026-12-24T16:09:51.020Z",
       "oldImage": "Blasphemous.webp",
-      "isUpdate": true,
-      "gameplayLink": ""
-    },
-    {
-      "_id": "68e08df59e798a708ef8c651",
-      "id": "TXzjP7WH",
-      "name": "Atelier Yumia: The Alchemist of Memories & the Envisioned Land",
-      "image": "1798127680684-ab2fe228.webp",
-      "format": 8,
-      "language": "Multi-Idioma",
-      "genre": [
-        57,
-        3,
-        98,
-        55
-      ],
-      "size": "4GB",
-      "downloadMethods": [
-        {
-          "type": "terabox",
-          "link": "https://1024terabox.com/s/1VpKz6mquavESJhLBa2lg8Q",
-          "_id": "6b2d404279c09e92849000de"
-        },
-        {
-          "type": "cutty",
-          "link": "https://cuty.io/f99nZc",
-          "_id": "6b2d404279c09e92849000df"
-        }
-      ],
-      "emulatorId": 8,
-      "captures": [],
-      "__v": 0,
-      "createdAt": "2025-10-04T03:01:09.421Z",
-      "updatedAt": "2026-12-24T15:54:42.434Z",
-      "oldImage": "Atelier Yumia: The Alchemist of Memories & the Envisioned Land.webp",
       "isUpdate": true,
       "gameplayLink": ""
     },
@@ -10344,37 +10314,37 @@
       "gameplayLink": ""
     },
     {
-      "_id": "68e08df59e798a708ef8c661",
-      "id": "u785cl6d",
-      "name": "Captain Tsubasa Rise of New Champions",
-      "image": "1798128937834-6e5ef640.webp",
+      "_id": "68e08df59e798a708ef8c663",
+      "id": "nSRTzCWc",
+      "name": "Caravan SandWitch",
+      "image": "1798129044650-f1de2ead.webp",
       "format": 8,
       "language": "Multi-Idioma",
       "genre": [
-        4,
-        6,
-        22,
-        86
+        3,
+        99,
+        9,
+        21
       ],
-      "size": "16,6GB",
+      "size": "1,2GB",
       "downloadMethods": [
         {
           "type": "terabox",
-          "link": "https://1024terabox.com/s/17q-0KrqPEMOYPRT83ac3pw",
-          "_id": "6b2d452b79c09e928490ac9c"
+          "link": "https://1024terabox.com/s/1mTL_bn__scZjnpi8on0gQQ",
+          "_id": "6b2d459679c09e928490cb0d"
         },
         {
           "type": "cutty",
-          "link": "https://cuty.io/eRgDFzUi",
-          "_id": "6b2d452b79c09e928490ac9d"
+          "link": "https://cuty.io/2k89",
+          "_id": "6b2d459679c09e928490cb0e"
         }
       ],
       "emulatorId": 8,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:09.421Z",
-      "updatedAt": "2026-12-24T16:15:39.675Z",
-      "oldImage": "Captain Tsubasa Rise of New Champions.webp",
+      "updatedAt": "2026-12-24T16:17:26.499Z",
+      "oldImage": "Caravan SandWitch.webp",
       "isUpdate": true,
       "gameplayLink": ""
     },
