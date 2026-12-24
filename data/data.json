@@ -8696,8 +8696,8 @@
       "_id": "68e08df59e798a708ef8c681",
       "id": "tz2aCBrJ",
       "name": "Exhausted Man",
-      "image": "Exhausted Man.webp",
-      "format": 2,
+      "image": "1798131878844-e0417595.webp",
+      "format": 8,
       "language": "Multi-Idioma",
       "genre": [
         2,
@@ -8705,21 +8705,27 @@
         52,
         54
       ],
-      "size": "800 Mb",
+      "size": "800",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1hpYDEK1cs_Pvj8CYjKeW_Q",
-          "_id": "68e08df59e798a708ef8c682"
+          "_id": "6b2d50a879c09e92849220d9"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/HmVxe",
+          "_id": "6b2d50a879c09e92849220da"
         }
       ],
       "emulatorId": 8,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:09.421Z",
-      "updatedAt": "2026-06-12T04:32:54.344Z",
+      "updatedAt": "2026-12-24T17:04:40.771Z",
       "oldImage": "Exhausted Man.webp",
-      "isUpdate": true
+      "isUpdate": true,
+      "gameplayLink": ""
     },
     {
       "_id": "68e08df59e798a708ef8c683",
