@@ -30389,35 +30389,36 @@
       "_id": "6a13e447ac4186cff41fc908",
       "id": "7PkNedQg",
       "name": "Achilles Legends Untold",
-      "image": "1779688518786-ae40e41a.webp",
+      "image": "1798085996956-ba496779.webp",
       "format": 8,
       "language": "Multi-Idioma",
       "genre": [
         2,
-        3,
         27,
+        3,
         91
       ],
-      "size": "9.5",
+      "size": "9,5GB",
       "downloadMethods": [
         {
           "type": "terabox",
-          "link": "https://1024terabox.com/s/1UBcUWQSPqKeIF2DA43jURQ",
-          "_id": "6a13e447ac4186cff41fc909"
+          "link": "https://cuty.io/fk0oIF",
+          "_id": "6b2c9d6f79c09e92848f6018"
         },
         {
           "type": "actualizacion",
           "link": "https://cuty.io/fJvZcA8x",
-          "_id": "6a13e447ac4186cff41fc90a"
+          "_id": "6b2c9d6f79c09e92848f6019"
         }
       ],
       "emulatorId": 8,
-      "isUpdate": false,
+      "isUpdate": true,
       "captures": [],
       "createdAt": "2026-05-25T05:55:19.946Z",
-      "updatedAt": "2026-06-12T04:32:54.346Z",
+      "updatedAt": "2026-12-24T04:19:59.108Z",
       "__v": 0,
-      "oldImage": "1779688518786-ae40e41a.jpg"
+      "oldImage": "1779688518786-ae40e41a.jpg",
+      "gameplayLink": ""
     },
     {
       "_id": "6a13e4fcac4186cff41fdf0b",
