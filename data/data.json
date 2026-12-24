@@ -30812,16 +30812,21 @@
       "size": "600MB",
       "downloadMethods": [
         {
-          "type": "terabox",
+          "type": "cutty",
           "link": "https://cuty.io/rhmVed",
           "_id": "6b2d449879c09e9284909350"
+        },
+        {
+          "type": "terabox",
+          "link": "https://1024terabox.com/s/1kQQfyhYPgykjTv37TzkhlQ",
+          "_id": "6b2d65f879c09e9284936040"
         }
       ],
       "emulatorId": 8,
       "isUpdate": true,
       "captures": [],
       "createdAt": "2026-05-26T14:07:46.188Z",
-      "updatedAt": "2026-12-24T16:13:12.287Z",
+      "updatedAt": "2026-12-24T18:35:36.527Z",
       "__v": 0,
       "oldImage": "1779804464458-54349a67.jpg",
       "gameplayLink": ""
