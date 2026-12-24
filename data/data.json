@@ -30306,15 +30306,21 @@
           "type": "terabox",
           "link": "https://1024terabox.com/s/1VTaIrz229A5lOPgPpgseJw",
           "_id": "6a13e10aac4186cff41f4a01"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/u0RKFXtLoS",
+          "_id": "6b2d6b8879c09e928494fecf"
         }
       ],
       "emulatorId": 8,
       "isUpdate": false,
       "captures": [],
       "createdAt": "2026-05-25T05:41:30.222Z",
-      "updatedAt": "2026-06-12T04:32:54.346Z",
+      "updatedAt": "2026-12-24T18:59:20.125Z",
       "__v": 0,
-      "oldImage": "1779687689138-6a13d44b.jpg"
+      "oldImage": "1779687689138-6a13d44b.jpg",
+      "gameplayLink": ""
     },
     {
       "_id": "6a13e18fac4186cff41f688e",
