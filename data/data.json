@@ -10446,28 +10446,31 @@
       "_id": "68e08df59e798a708ef8c6b6",
       "id": "yTR1nj-V",
       "name": "Mario Party Superstars",
-      "image": "Mario Party Superstars .webp",
+      "image": "1798151849094-cde654a2.webp",
       "format": 2,
       "language": "Multi-Idioma",
-      "genre": [
-        25,
-        19
-      ],
-      "size": "3.1 Gb",
+      "genre": [],
+      "size": "3,1 GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1Iymlvez8gLL9WCVt0gJYDA",
-          "_id": "68e08df59e798a708ef8c6b7"
+          "_id": "6b2d9eaa2a191d23577930d6"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/uOvStch7",
+          "_id": "6b2d9eaa2a191d23577930d7"
         }
       ],
       "emulatorId": 8,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:09.422Z",
-      "updatedAt": "2026-06-12T04:32:54.344Z",
+      "updatedAt": "2026-12-24T22:37:30.728Z",
       "isUpdate": true,
-      "oldImage": "Mario Party Superstars .webp"
+      "oldImage": "Mario Party Superstars .webp",
+      "gameplayLink": ""
     },
     {
       "_id": "68e08df59e798a708ef8c6ba",
