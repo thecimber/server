@@ -16619,33 +16619,6 @@
     },
     {
       "isUpdate": false,
-      "_id": "68e08df79e798a708ef8c8a0",
-      "id": "TER9vN94",
-      "name": "Project Zomboid v42.7.0",
-      "image": "Project Zomboid v42.4.1.webp",
-      "format": 3,
-      "language": "Multi-Idioma",
-      "genre": [
-        14,
-        21
-      ],
-      "size": "5.8 Gb",
-      "downloadMethods": [
-        {
-          "type": "Terabox",
-          "link": "https://1024terabox.com/s/1r0Mep5CdHUsz2GXCSb8LxA",
-          "_id": "68e08df79e798a708ef8c8a1"
-        }
-      ],
-      "emulatorId": 2,
-      "captures": [],
-      "__v": 0,
-      "createdAt": "2025-10-04T03:01:11.293Z",
-      "updatedAt": "2026-06-12T04:32:54.345Z",
-      "oldImage": "Project Zomboid v42.4.1.webp"
-    },
-    {
-      "isUpdate": false,
       "_id": "68e08df79e798a708ef8c896",
       "id": "1zgoqTrI",
       "name": "Planet Crafter ",
@@ -16672,6 +16645,33 @@
       "createdAt": "2025-10-04T03:01:11.293Z",
       "updatedAt": "2026-06-12T04:32:54.345Z",
       "oldImage": "Planet Crafter.webp"
+    },
+    {
+      "isUpdate": false,
+      "_id": "68e08df79e798a708ef8c8a0",
+      "id": "TER9vN94",
+      "name": "Project Zomboid v42.7.0",
+      "image": "Project Zomboid v42.4.1.webp",
+      "format": 3,
+      "language": "Multi-Idioma",
+      "genre": [
+        14,
+        21
+      ],
+      "size": "5.8 Gb",
+      "downloadMethods": [
+        {
+          "type": "Terabox",
+          "link": "https://1024terabox.com/s/1r0Mep5CdHUsz2GXCSb8LxA",
+          "_id": "68e08df79e798a708ef8c8a1"
+        }
+      ],
+      "emulatorId": 2,
+      "captures": [],
+      "__v": 0,
+      "createdAt": "2025-10-04T03:01:11.293Z",
+      "updatedAt": "2026-06-12T04:32:54.345Z",
+      "oldImage": "Project Zomboid v42.4.1.webp"
     },
     {
       "_id": "68e08df79e798a708ef8c89e",
@@ -16962,25 +16962,24 @@
     },
     {
       "isUpdate": false,
-      "_id": "68e08df79e798a708ef8c8bc",
-      "id": "Kq4leJwy",
-      "name": "Resident Evil Biohazard",
-      "image": "Resident Evil Biohazard.webp",
+      "_id": "68e08df79e798a708ef8c8be",
+      "id": "2PC5MXyS",
+      "name": "Resident evil village",
+      "image": "Resident evil village.webp",
       "format": 3,
       "language": "Multi-Idioma",
       "genre": [
         2,
-        31,
         21,
-        48,
-        114
+        114,
+        48
       ],
-      "size": "35.1 Gb",
+      "size": "34.2 Gb",
       "downloadMethods": [
         {
           "type": "terabox",
-          "link": "https://1024terabox.com/s/1aekQYTJ2BnzeYV-jKZyQKQ",
-          "_id": "68e08df79e798a708ef8c8bd"
+          "link": "https://1024terabox.com/s/14MN2ZHOInqsE7bLLMJh8NQ",
+          "_id": "68e08df79e798a708ef8c8bf"
         }
       ],
       "emulatorId": 2,
@@ -16988,7 +16987,7 @@
       "__v": 0,
       "createdAt": "2025-10-04T03:01:11.293Z",
       "updatedAt": "2026-06-12T04:32:54.345Z",
-      "oldImage": "Resident Evil Biohazard.webp"
+      "oldImage": "Resident evil village.webp"
     },
     {
       "isUpdate": false,
@@ -17075,24 +17074,25 @@
     },
     {
       "isUpdate": false,
-      "_id": "68e08df79e798a708ef8c8be",
-      "id": "2PC5MXyS",
-      "name": "Resident evil village",
-      "image": "Resident evil village.webp",
+      "_id": "68e08df79e798a708ef8c8bc",
+      "id": "Kq4leJwy",
+      "name": "Resident Evil Biohazard",
+      "image": "Resident Evil Biohazard.webp",
       "format": 3,
       "language": "Multi-Idioma",
       "genre": [
         2,
+        31,
         21,
-        114,
-        48
+        48,
+        114
       ],
-      "size": "34.2 Gb",
+      "size": "35.1 Gb",
       "downloadMethods": [
         {
           "type": "terabox",
-          "link": "https://1024terabox.com/s/14MN2ZHOInqsE7bLLMJh8NQ",
-          "_id": "68e08df79e798a708ef8c8bf"
+          "link": "https://1024terabox.com/s/1aekQYTJ2BnzeYV-jKZyQKQ",
+          "_id": "68e08df79e798a708ef8c8bd"
         }
       ],
       "emulatorId": 2,
@@ -17100,7 +17100,7 @@
       "__v": 0,
       "createdAt": "2025-10-04T03:01:11.293Z",
       "updatedAt": "2026-06-12T04:32:54.345Z",
-      "oldImage": "Resident evil village.webp"
+      "oldImage": "Resident Evil Biohazard.webp"
     },
     {
       "_id": "68e08df79e798a708ef8c892",
@@ -21474,23 +21474,23 @@
       "oldImage": "ErMEDU32Iq.webp"
     },
     {
-      "_id": "68e08df79e798a708ef8c9e1",
-      "id": "NYf5Q7Ld",
-      "name": "DOOM 2016",
-      "image": "OOvlCqvgKg.webp",
+      "_id": "68e08df79e798a708ef8c9df",
+      "id": "nwjO7MgN",
+      "name": "DOOM ETERNAL ",
+      "image": "G7eHri7c_B.webp",
       "format": 3,
       "language": "Multi-Idioma",
       "genre": [
+        2,
         11,
-        31,
-        2
+        31
       ],
-      "size": "65.8 Gb",
+      "size": "90.1 Gb",
       "downloadMethods": [
         {
           "type": "terabox",
-          "link": "https://1024terabox.com/s/1_aS4bu9LXc4SeqK36PBcGA",
-          "_id": "68e08df79e798a708ef8c9e2"
+          "link": "https://1024terabox.com/s/1YOR-vU5WNHZh50DqAhL9aw",
+          "_id": "68e08df79e798a708ef8c9e0"
         }
       ],
       "emulatorId": 2,
@@ -21499,7 +21499,7 @@
       "createdAt": "2025-10-04T03:01:11.689Z",
       "updatedAt": "2026-06-12T04:32:54.345Z",
       "isUpdate": true,
-      "oldImage": "OOvlCqvgKg.webp"
+      "oldImage": "G7eHri7c_B.webp"
     },
     {
       "_id": "68e08df79e798a708ef8c9ef",
@@ -21675,6 +21675,34 @@
       "oldImage": "eE3VU48QqY.webp"
     },
     {
+      "_id": "68e08df79e798a708ef8c9e1",
+      "id": "NYf5Q7Ld",
+      "name": "DOOM 2016",
+      "image": "OOvlCqvgKg.webp",
+      "format": 3,
+      "language": "Multi-Idioma",
+      "genre": [
+        11,
+        31,
+        2
+      ],
+      "size": "65.8 Gb",
+      "downloadMethods": [
+        {
+          "type": "terabox",
+          "link": "https://1024terabox.com/s/1_aS4bu9LXc4SeqK36PBcGA",
+          "_id": "68e08df79e798a708ef8c9e2"
+        }
+      ],
+      "emulatorId": 2,
+      "captures": [],
+      "__v": 0,
+      "createdAt": "2025-10-04T03:01:11.689Z",
+      "updatedAt": "2026-06-12T04:32:54.345Z",
+      "isUpdate": true,
+      "oldImage": "OOvlCqvgKg.webp"
+    },
+    {
       "_id": "68e08df79e798a708ef8c9e3",
       "id": "Qisn9j2M",
       "name": "LEGO The Lord Of The Rings",
@@ -21702,34 +21730,6 @@
       "updatedAt": "2026-06-12T04:32:54.345Z",
       "isUpdate": true,
       "oldImage": "9B6ypJwO0K.webp"
-    },
-    {
-      "_id": "68e08df79e798a708ef8c9df",
-      "id": "nwjO7MgN",
-      "name": "DOOM ETERNAL ",
-      "image": "G7eHri7c_B.webp",
-      "format": 3,
-      "language": "Multi-Idioma",
-      "genre": [
-        2,
-        11,
-        31
-      ],
-      "size": "90.1 Gb",
-      "downloadMethods": [
-        {
-          "type": "terabox",
-          "link": "https://1024terabox.com/s/1YOR-vU5WNHZh50DqAhL9aw",
-          "_id": "68e08df79e798a708ef8c9e0"
-        }
-      ],
-      "emulatorId": 2,
-      "captures": [],
-      "__v": 0,
-      "createdAt": "2025-10-04T03:01:11.689Z",
-      "updatedAt": "2026-06-12T04:32:54.345Z",
-      "isUpdate": true,
-      "oldImage": "G7eHri7c_B.webp"
     },
     {
       "_id": "68e08df79e798a708ef8c9dd",
@@ -23543,34 +23543,6 @@
       "oldImage": "FzMV69PJNo.webp"
     },
     {
-      "isUpdate": false,
-      "_id": "68e08df89e798a708ef8caa0",
-      "id": "yte79bff",
-      "name": "Gears Of war 3",
-      "image": "Aojfdsjo-32.webp",
-      "format": 0,
-      "language": "Multi-Idioma",
-      "genre": [
-        2,
-        35,
-        30
-      ],
-      "size": "1.6 Gb",
-      "downloadMethods": [
-        {
-          "type": "Terabox",
-          "link": "https://terabox.com/s/15Xi2g1LCywKwhe4dZGzMrA",
-          "_id": "68e08df89e798a708ef8caa1"
-        }
-      ],
-      "emulatorId": 2,
-      "captures": [],
-      "__v": 0,
-      "createdAt": "2025-10-04T03:01:12.243Z",
-      "updatedAt": "2026-06-12T04:32:54.345Z",
-      "oldImage": "Aojfdsjo-32.webp"
-    },
-    {
       "_id": "68e08df89e798a708ef8ca9c",
       "id": "HaS_CAky",
       "name": "Transformers Prime",
@@ -23742,6 +23714,34 @@
       "oldImage": "56S1e9b4V3.webp"
     },
     {
+      "isUpdate": false,
+      "_id": "68e08df89e798a708ef8caa0",
+      "id": "yte79bff",
+      "name": "Gears Of war 3",
+      "image": "Aojfdsjo-32.webp",
+      "format": 0,
+      "language": "Multi-Idioma",
+      "genre": [
+        2,
+        35,
+        30
+      ],
+      "size": "1.6 Gb",
+      "downloadMethods": [
+        {
+          "type": "Terabox",
+          "link": "https://terabox.com/s/15Xi2g1LCywKwhe4dZGzMrA",
+          "_id": "68e08df89e798a708ef8caa1"
+        }
+      ],
+      "emulatorId": 2,
+      "captures": [],
+      "__v": 0,
+      "createdAt": "2025-10-04T03:01:12.243Z",
+      "updatedAt": "2026-06-12T04:32:54.345Z",
+      "oldImage": "Aojfdsjo-32.webp"
+    },
+    {
       "_id": "68e08df89e798a708ef8ca8e",
       "id": "Exy190Oj",
       "name": "Hitman Absolution ",
@@ -23824,34 +23824,6 @@
       "updatedAt": "2026-06-12T04:32:54.345Z",
       "isUpdate": true,
       "oldImage": "PDYGg51sb9.webp"
-    },
-    {
-      "_id": "68e08df89e798a708ef8ca8a",
-      "id": "yKaYhI6Z",
-      "name": "Hitman 2016 ",
-      "image": "hMLJrAJP7G.webp",
-      "format": 3,
-      "language": "Multi-Idioma",
-      "genre": [
-        7,
-        8,
-        30
-      ],
-      "size": "45,2 Gb",
-      "downloadMethods": [
-        {
-          "type": "terabox",
-          "link": "https://1024terabox.com/s/1x5C618b4tjCKvpCRX2qjCA",
-          "_id": "68e08df89e798a708ef8ca8b"
-        }
-      ],
-      "emulatorId": 2,
-      "captures": [],
-      "__v": 0,
-      "createdAt": "2025-10-04T03:01:12.243Z",
-      "updatedAt": "2026-06-12T04:32:54.345Z",
-      "oldImage": "hMLJrAJP7G.webp",
-      "isUpdate": true
     },
     {
       "_id": "68e08df89e798a708ef8ca86",
@@ -24041,6 +24013,34 @@
       "createdAt": "2025-10-04T03:01:12.243Z",
       "updatedAt": "2026-06-12T04:32:54.345Z",
       "oldImage": "NY3m_pruuU.webp"
+    },
+    {
+      "_id": "68e08df89e798a708ef8ca8a",
+      "id": "yKaYhI6Z",
+      "name": "Hitman 2016 ",
+      "image": "hMLJrAJP7G.webp",
+      "format": 3,
+      "language": "Multi-Idioma",
+      "genre": [
+        7,
+        8,
+        30
+      ],
+      "size": "45,2 Gb",
+      "downloadMethods": [
+        {
+          "type": "terabox",
+          "link": "https://1024terabox.com/s/1x5C618b4tjCKvpCRX2qjCA",
+          "_id": "68e08df89e798a708ef8ca8b"
+        }
+      ],
+      "emulatorId": 2,
+      "captures": [],
+      "__v": 0,
+      "createdAt": "2025-10-04T03:01:12.243Z",
+      "updatedAt": "2026-06-12T04:32:54.345Z",
+      "oldImage": "hMLJrAJP7G.webp",
+      "isUpdate": true
     },
     {
       "isUpdate": false,
@@ -35255,34 +35255,6 @@
       "captures": [],
       "createdAt": "2026-12-24T16:14:14.913Z",
       "updatedAt": "2026-12-24T18:36:16.550Z",
-      "__v": 0
-    },
-    {
-      "_id": "6b2d46fc79c09e9284911760",
-      "id": "ZQ2LgBF8",
-      "name": "Demon Slayer -Kimetsu no Yaiba- The Hinokami Chronicles 2",
-      "image": "1798129402466-0362b6d5.webp",
-      "gameplayLink": "",
-      "format": 9,
-      "language": "Multi-Idioma",
-      "genre": [
-        2,
-        22,
-        24
-      ],
-      "size": "14,4GB",
-      "downloadMethods": [
-        {
-          "type": "terabox",
-          "link": "https://cuty.io/lBg9P9x5D",
-          "_id": "6b2d46fc79c09e9284911761"
-        }
-      ],
-      "emulatorId": 8,
-      "isUpdate": false,
-      "captures": [],
-      "createdAt": "2026-12-24T16:23:24.529Z",
-      "updatedAt": "2026-12-24T16:23:24.529Z",
       "__v": 0
     },
     {
