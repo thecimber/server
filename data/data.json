@@ -10016,30 +10016,36 @@
       "_id": "68e08df59e798a708ef8c667",
       "id": "thbY3hxy",
       "name": "Cuphead v1.3.7",
-      "image": "Cuphead.webp",
-      "format": 2,
+      "image": "1798129249171-17035373.webp",
+      "format": 8,
       "language": "Multi-Idioma",
       "genre": [
         2,
-        35,
         1,
+        35,
         137
       ],
-      "size": "5.8 Gb",
+      "size": "5,8GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1LbWfpe5Nhj2u8lKKYgPICg",
-          "_id": "68e08df59e798a708ef8c668"
+          "_id": "6b2d466279c09e928490f8d4"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/PxsVLw",
+          "_id": "6b2d466279c09e928490f8d5"
         }
       ],
       "emulatorId": 8,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:09.421Z",
-      "updatedAt": "2026-06-12T04:32:54.344Z",
+      "updatedAt": "2026-12-24T16:20:50.925Z",
       "oldImage": "Cuphead.webp",
-      "isUpdate": true
+      "isUpdate": true,
+      "gameplayLink": ""
     },
     {
       "_id": "68e08df59e798a708ef8c665",
