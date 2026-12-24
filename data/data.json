@@ -31094,37 +31094,42 @@
       "_id": "6a15aa27ac4186cff420efc3",
       "id": "wyyc2tAq",
       "name": "MIO Memories in Orbit",
-      "image": "1779804709849-5e0b9163.webp",
+      "image": "1798152614794-cd7bfe48.webp",
       "format": 8,
       "language": "Multi-Idioma",
       "genre": [
-        2,
-        3,
-        1,
         46,
+        1,
+        7,
         50,
         9
       ],
-      "size": "4.8 Gb",
+      "size": "4,8GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1HGlz-atmVcxEQk07i5YGDA",
-          "_id": "6a15aa27ac4186cff420efc4"
+          "_id": "6b2da1a82a191d23577a45cf"
         },
         {
           "type": "actualizacion",
           "link": "https://cuty.io/7Y9Tb3DmzGMh",
-          "_id": "6a15aa27ac4186cff420efc5"
+          "_id": "6b2da1a82a191d23577a45d0"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/msayIW",
+          "_id": "6b2da1a82a191d23577a45d1"
         }
       ],
       "emulatorId": 8,
-      "isUpdate": false,
+      "isUpdate": true,
       "captures": [],
       "createdAt": "2026-05-26T14:11:51.442Z",
-      "updatedAt": "2026-06-12T04:32:54.346Z",
+      "updatedAt": "2026-12-24T22:50:16.474Z",
       "__v": 0,
-      "oldImage": "1779804709849-5e0b9163.jpg"
+      "oldImage": "1779804709849-5e0b9163.jpg",
+      "gameplayLink": ""
     },
     {
       "_id": "6a15aa62ac4186cff420fd41",
