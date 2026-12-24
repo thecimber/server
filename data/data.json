@@ -9748,35 +9748,6 @@
       "gameplayLink": ""
     },
     {
-      "isUpdate": false,
-      "_id": "68e08df59e798a708ef8c64d",
-      "id": "BRCOOZb1",
-      "name": "Assassin's Creed The ezio collection (Europe)",
-      "image": "Assassin's Creed The ezio collection (Europe).webp",
-      "format": 2,
-      "language": "Multi-Idioma",
-      "genre": [
-        2,
-        3,
-        8,
-        12
-      ],
-      "size": "37 Gb",
-      "downloadMethods": [
-        {
-          "type": "terabox",
-          "link": "https://1024terabox.com/s/1eonobpREldPngI98e91mbw",
-          "_id": "68e08df59e798a708ef8c64e"
-        }
-      ],
-      "emulatorId": 8,
-      "captures": [],
-      "__v": 0,
-      "createdAt": "2025-10-04T03:01:09.421Z",
-      "updatedAt": "2026-06-12T04:32:54.344Z",
-      "oldImage": "Assassin's Creed The ezio collection (Europe).webp"
-    },
-    {
       "_id": "68e08df59e798a708ef8c651",
       "id": "TXzjP7WH",
       "name": "Atelier Yumia: The Alchemist of Memories & the Envisioned Land",
@@ -9812,10 +9783,10 @@
       "gameplayLink": ""
     },
     {
-      "_id": "68e08df59e798a708ef8c655",
-      "id": "MWftFCAy",
-      "name": "Bayonetta 2",
-      "image": "1798128032628-ac85bcf2.webp",
+      "_id": "68e08df59e798a708ef8c653",
+      "id": "DOYR9CVu",
+      "name": "Bayonetta 1",
+      "image": "1798127843865-81212335.webp",
       "format": 8,
       "language": "Multi-Idioma",
       "genre": [
@@ -9823,25 +9794,59 @@
         27,
         3
       ],
-      "size": "1,5GB",
+      "size": "9,4 GB",
       "downloadMethods": [
         {
           "type": "terabox",
-          "link": "https://1024terabox.com/s/13PXICjjvDQmD-H9aZ_KccA",
-          "_id": "6b2d41a279c09e9284902e36"
+          "link": "https://1024terabox.com/s/1B-UUx_fQVQ8V3NmYfMDjGA",
+          "_id": "6b2d40e579c09e9284901f17"
         },
         {
           "type": "cutty",
-          "link": "https://cuty.io/JJH2yMJW1",
-          "_id": "6b2d41a279c09e9284902e37"
+          "link": "https://cuty.io/5yaqgJQvoDgz",
+          "_id": "6b2d40e579c09e9284901f18"
         }
       ],
       "emulatorId": 8,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:09.421Z",
-      "updatedAt": "2026-12-24T16:00:34.620Z",
-      "oldImage": "Bayonetta 2.webp",
+      "updatedAt": "2026-12-24T15:57:25.600Z",
+      "oldImage": "Bayonetta 1.webp",
+      "isUpdate": true,
+      "gameplayLink": ""
+    },
+    {
+      "_id": "68e08df59e798a708ef8c659",
+      "id": "QWzTYNJa",
+      "name": "Beyond the Ice Palace 2",
+      "image": "1798128215635-5a0f7860.webp",
+      "format": 8,
+      "language": "Multi-Idioma",
+      "genre": [
+        3,
+        49,
+        99
+      ],
+      "size": "750MB",
+      "downloadMethods": [
+        {
+          "type": "terabox",
+          "link": "https://1024terabox.com/s/12M56uao0DhTrQLnYMGGD1A",
+          "_id": "6b2d425979c09e9284904c7d"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/pb8FesB2XGH",
+          "_id": "6b2d425979c09e9284904c7e"
+        }
+      ],
+      "emulatorId": 8,
+      "captures": [],
+      "__v": 0,
+      "createdAt": "2025-10-04T03:01:09.421Z",
+      "updatedAt": "2026-12-24T16:03:37.373Z",
+      "oldImage": "Beyond the Ice Palace 2.webp",
       "isUpdate": true,
       "gameplayLink": ""
     },
@@ -10043,37 +10048,36 @@
       "gameplayLink": ""
     },
     {
-      "_id": "68e08df59e798a708ef8c667",
-      "id": "thbY3hxy",
-      "name": "Cuphead v1.3.7",
-      "image": "1798129249171-17035373.webp",
+      "_id": "68e08df59e798a708ef8c665",
+      "id": "jtCSZnPE",
+      "name": "CRYPT CUSTODIAN",
+      "image": "1798129163920-82279306.webp",
       "format": 8,
       "language": "Multi-Idioma",
       "genre": [
-        2,
-        1,
-        35,
-        137
+        58,
+        100,
+        2
       ],
-      "size": "5,8GB",
+      "size": "568MB",
       "downloadMethods": [
         {
           "type": "terabox",
-          "link": "https://1024terabox.com/s/1LbWfpe5Nhj2u8lKKYgPICg",
-          "_id": "6b2d466279c09e928490f8d4"
+          "link": "https://1024terabox.com/s/1l4l9UiZ6SYFbdhF8QoPYlA",
+          "_id": "6b2d460d79c09e928490e98e"
         },
         {
           "type": "cutty",
-          "link": "https://cuty.io/PxsVLw",
-          "_id": "6b2d466279c09e928490f8d5"
+          "link": "https://cuty.io/9qRU",
+          "_id": "6b2d460d79c09e928490e98f"
         }
       ],
       "emulatorId": 8,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:09.421Z",
-      "updatedAt": "2026-12-24T16:20:50.925Z",
-      "oldImage": "Cuphead.webp",
+      "updatedAt": "2026-12-24T16:19:25.787Z",
+      "oldImage": "CRYPT CUSTODIAN.webp",
       "isUpdate": true,
       "gameplayLink": ""
     },
@@ -10218,44 +10222,10 @@
       "gameplayLink": ""
     },
     {
-      "_id": "68e08df59e798a708ef8c659",
-      "id": "QWzTYNJa",
-      "name": "Beyond the Ice Palace 2",
-      "image": "1798128215635-5a0f7860.webp",
-      "format": 8,
-      "language": "Multi-Idioma",
-      "genre": [
-        3,
-        49,
-        99
-      ],
-      "size": "750MB",
-      "downloadMethods": [
-        {
-          "type": "terabox",
-          "link": "https://1024terabox.com/s/12M56uao0DhTrQLnYMGGD1A",
-          "_id": "6b2d425979c09e9284904c7d"
-        },
-        {
-          "type": "cutty",
-          "link": "https://cuty.io/pb8FesB2XGH",
-          "_id": "6b2d425979c09e9284904c7e"
-        }
-      ],
-      "emulatorId": 8,
-      "captures": [],
-      "__v": 0,
-      "createdAt": "2025-10-04T03:01:09.421Z",
-      "updatedAt": "2026-12-24T16:03:37.373Z",
-      "oldImage": "Beyond the Ice Palace 2.webp",
-      "isUpdate": true,
-      "gameplayLink": ""
-    },
-    {
-      "_id": "68e08df59e798a708ef8c653",
-      "id": "DOYR9CVu",
-      "name": "Bayonetta 1",
-      "image": "1798127843865-81212335.webp",
+      "_id": "68e08df59e798a708ef8c655",
+      "id": "MWftFCAy",
+      "name": "Bayonetta 2",
+      "image": "1798128032628-ac85bcf2.webp",
       "format": 8,
       "language": "Multi-Idioma",
       "genre": [
@@ -10263,59 +10233,60 @@
         27,
         3
       ],
-      "size": "9,4 GB",
+      "size": "1,5GB",
       "downloadMethods": [
         {
           "type": "terabox",
-          "link": "https://1024terabox.com/s/1B-UUx_fQVQ8V3NmYfMDjGA",
-          "_id": "6b2d40e579c09e9284901f17"
+          "link": "https://1024terabox.com/s/13PXICjjvDQmD-H9aZ_KccA",
+          "_id": "6b2d41a279c09e9284902e36"
         },
         {
           "type": "cutty",
-          "link": "https://cuty.io/5yaqgJQvoDgz",
-          "_id": "6b2d40e579c09e9284901f18"
+          "link": "https://cuty.io/JJH2yMJW1",
+          "_id": "6b2d41a279c09e9284902e37"
         }
       ],
       "emulatorId": 8,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:09.421Z",
-      "updatedAt": "2026-12-24T15:57:25.600Z",
-      "oldImage": "Bayonetta 1.webp",
+      "updatedAt": "2026-12-24T16:00:34.620Z",
+      "oldImage": "Bayonetta 2.webp",
       "isUpdate": true,
       "gameplayLink": ""
     },
     {
-      "_id": "68e08df59e798a708ef8c665",
-      "id": "jtCSZnPE",
-      "name": "CRYPT CUSTODIAN",
-      "image": "1798129163920-82279306.webp",
+      "_id": "68e08df59e798a708ef8c667",
+      "id": "thbY3hxy",
+      "name": "Cuphead v1.3.7",
+      "image": "1798129249171-17035373.webp",
       "format": 8,
       "language": "Multi-Idioma",
       "genre": [
-        58,
-        100,
-        2
+        2,
+        1,
+        35,
+        137
       ],
-      "size": "568MB",
+      "size": "5,8GB",
       "downloadMethods": [
         {
           "type": "terabox",
-          "link": "https://1024terabox.com/s/1l4l9UiZ6SYFbdhF8QoPYlA",
-          "_id": "6b2d460d79c09e928490e98e"
+          "link": "https://1024terabox.com/s/1LbWfpe5Nhj2u8lKKYgPICg",
+          "_id": "6b2d466279c09e928490f8d4"
         },
         {
           "type": "cutty",
-          "link": "https://cuty.io/9qRU",
-          "_id": "6b2d460d79c09e928490e98f"
+          "link": "https://cuty.io/PxsVLw",
+          "_id": "6b2d466279c09e928490f8d5"
         }
       ],
       "emulatorId": 8,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:09.421Z",
-      "updatedAt": "2026-12-24T16:19:25.787Z",
-      "oldImage": "CRYPT CUSTODIAN.webp",
+      "updatedAt": "2026-12-24T16:20:50.925Z",
+      "oldImage": "Cuphead.webp",
       "isUpdate": true,
       "gameplayLink": ""
     },
@@ -16570,6 +16541,33 @@
     },
     {
       "isUpdate": false,
+      "_id": "68e08df79e798a708ef8c8a0",
+      "id": "TER9vN94",
+      "name": "Project Zomboid v42.7.0",
+      "image": "Project Zomboid v42.4.1.webp",
+      "format": 3,
+      "language": "Multi-Idioma",
+      "genre": [
+        14,
+        21
+      ],
+      "size": "5.8 Gb",
+      "downloadMethods": [
+        {
+          "type": "Terabox",
+          "link": "https://1024terabox.com/s/1r0Mep5CdHUsz2GXCSb8LxA",
+          "_id": "68e08df79e798a708ef8c8a1"
+        }
+      ],
+      "emulatorId": 2,
+      "captures": [],
+      "__v": 0,
+      "createdAt": "2025-10-04T03:01:11.293Z",
+      "updatedAt": "2026-06-12T04:32:54.345Z",
+      "oldImage": "Project Zomboid v42.4.1.webp"
+    },
+    {
+      "isUpdate": false,
       "_id": "68e08df79e798a708ef8c896",
       "id": "1zgoqTrI",
       "name": "Planet Crafter ",
@@ -16596,33 +16594,6 @@
       "createdAt": "2025-10-04T03:01:11.293Z",
       "updatedAt": "2026-06-12T04:32:54.345Z",
       "oldImage": "Planet Crafter.webp"
-    },
-    {
-      "isUpdate": false,
-      "_id": "68e08df79e798a708ef8c8a0",
-      "id": "TER9vN94",
-      "name": "Project Zomboid v42.7.0",
-      "image": "Project Zomboid v42.4.1.webp",
-      "format": 3,
-      "language": "Multi-Idioma",
-      "genre": [
-        14,
-        21
-      ],
-      "size": "5.8 Gb",
-      "downloadMethods": [
-        {
-          "type": "Terabox",
-          "link": "https://1024terabox.com/s/1r0Mep5CdHUsz2GXCSb8LxA",
-          "_id": "68e08df79e798a708ef8c8a1"
-        }
-      ],
-      "emulatorId": 2,
-      "captures": [],
-      "__v": 0,
-      "createdAt": "2025-10-04T03:01:11.293Z",
-      "updatedAt": "2026-06-12T04:32:54.345Z",
-      "oldImage": "Project Zomboid v42.4.1.webp"
     },
     {
       "_id": "68e08df79e798a708ef8c89e",
@@ -16913,24 +16884,25 @@
     },
     {
       "isUpdate": false,
-      "_id": "68e08df79e798a708ef8c8be",
-      "id": "2PC5MXyS",
-      "name": "Resident evil village",
-      "image": "Resident evil village.webp",
+      "_id": "68e08df79e798a708ef8c8bc",
+      "id": "Kq4leJwy",
+      "name": "Resident Evil Biohazard",
+      "image": "Resident Evil Biohazard.webp",
       "format": 3,
       "language": "Multi-Idioma",
       "genre": [
         2,
+        31,
         21,
-        114,
-        48
+        48,
+        114
       ],
-      "size": "34.2 Gb",
+      "size": "35.1 Gb",
       "downloadMethods": [
         {
           "type": "terabox",
-          "link": "https://1024terabox.com/s/14MN2ZHOInqsE7bLLMJh8NQ",
-          "_id": "68e08df79e798a708ef8c8bf"
+          "link": "https://1024terabox.com/s/1aekQYTJ2BnzeYV-jKZyQKQ",
+          "_id": "68e08df79e798a708ef8c8bd"
         }
       ],
       "emulatorId": 2,
@@ -16938,7 +16910,7 @@
       "__v": 0,
       "createdAt": "2025-10-04T03:01:11.293Z",
       "updatedAt": "2026-06-12T04:32:54.345Z",
-      "oldImage": "Resident evil village.webp"
+      "oldImage": "Resident Evil Biohazard.webp"
     },
     {
       "isUpdate": false,
@@ -17025,25 +16997,24 @@
     },
     {
       "isUpdate": false,
-      "_id": "68e08df79e798a708ef8c8bc",
-      "id": "Kq4leJwy",
-      "name": "Resident Evil Biohazard",
-      "image": "Resident Evil Biohazard.webp",
+      "_id": "68e08df79e798a708ef8c8be",
+      "id": "2PC5MXyS",
+      "name": "Resident evil village",
+      "image": "Resident evil village.webp",
       "format": 3,
       "language": "Multi-Idioma",
       "genre": [
         2,
-        31,
         21,
-        48,
-        114
+        114,
+        48
       ],
-      "size": "35.1 Gb",
+      "size": "34.2 Gb",
       "downloadMethods": [
         {
           "type": "terabox",
-          "link": "https://1024terabox.com/s/1aekQYTJ2BnzeYV-jKZyQKQ",
-          "_id": "68e08df79e798a708ef8c8bd"
+          "link": "https://1024terabox.com/s/14MN2ZHOInqsE7bLLMJh8NQ",
+          "_id": "68e08df79e798a708ef8c8bf"
         }
       ],
       "emulatorId": 2,
@@ -17051,7 +17022,7 @@
       "__v": 0,
       "createdAt": "2025-10-04T03:01:11.293Z",
       "updatedAt": "2026-06-12T04:32:54.345Z",
-      "oldImage": "Resident Evil Biohazard.webp"
+      "oldImage": "Resident evil village.webp"
     },
     {
       "_id": "68e08df79e798a708ef8c892",
