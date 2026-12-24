@@ -10715,8 +10715,8 @@
       "_id": "68e08df59e798a708ef8c6c2",
       "id": "UGea305V",
       "name": "Metroid Dread",
-      "image": "Metroid Dread.webp",
-      "format": 2,
+      "image": "1798152462666-75cd70b5.webp",
+      "format": 9,
       "language": "Multi-Idioma",
       "genre": [
         2,
@@ -10724,21 +10724,27 @@
         46,
         50
       ],
-      "size": "4.6 Gb",
+      "size": "4,6GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1iCxP-J0z3e1JJwSD5jdPYg",
-          "_id": "68e08df59e798a708ef8c6c3"
+          "_id": "6b2da1102a191d23577a0aed"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/pXHM6p9e0sz",
+          "_id": "6b2da1102a191d23577a0aee"
         }
       ],
       "emulatorId": 8,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:09.425Z",
-      "updatedAt": "2026-06-12T04:32:54.344Z",
+      "updatedAt": "2026-12-24T22:47:44.422Z",
       "oldImage": "Metroid Dread.webp",
-      "isUpdate": true
+      "isUpdate": true,
+      "gameplayLink": ""
     },
     {
       "_id": "68e08df59e798a708ef8c6c4",
