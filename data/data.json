@@ -8497,29 +8497,35 @@
       "_id": "68e08df59e798a708ef8c677",
       "id": "byPGnlLg",
       "name": "DRAGON QUEST III HD-2D Remake",
-      "image": "DRAGON QUEST III HD-2D Remake.webp",
-      "format": 2,
+      "image": "1798131250886-6e416739.webp",
+      "format": 8,
       "language": "Multi-Idioma",
       "genre": [
-        3,
         57,
+        3,
         55
       ],
-      "size": "7.5 Gb",
+      "size": "7,5GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1zdbACvXXwFkvRUotN0ZNoQ",
-          "_id": "68e08df59e798a708ef8c678"
+          "_id": "6b2d4e3479c09e928491d410"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/xDvFs6gV",
+          "_id": "6b2d4e3479c09e928491d411"
         }
       ],
       "emulatorId": 8,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:09.421Z",
-      "updatedAt": "2026-06-12T04:32:54.344Z",
+      "updatedAt": "2026-12-24T16:54:12.875Z",
       "oldImage": "DRAGON QUEST III HD-2D Remake.webp",
-      "isUpdate": true
+      "isUpdate": true,
+      "gameplayLink": ""
     },
     {
       "_id": "68e08df59e798a708ef8c633",
