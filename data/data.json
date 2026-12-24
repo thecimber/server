@@ -9350,30 +9350,36 @@
       "_id": "68e08df59e798a708ef8c6a8",
       "id": "H1u6nqVm",
       "name": "Magical Bakery",
-      "image": "Magical Bakery.webp",
-      "format": 2,
+      "image": "1798151666879-3923a728.webp",
+      "format": 8,
       "language": "Multi-Idioma",
       "genre": [
         19,
-        51,
         158,
+        51,
         159
       ],
-      "size": "1.3 Gb",
+      "size": "1,3GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1Ziiq70TznTV2uUVE-P4cEQ",
-          "_id": "68e08df59e798a708ef8c6a9"
+          "_id": "6b2d9df42a191d235778f160"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/HscU4Z3Xx",
+          "_id": "6b2d9df42a191d235778f161"
         }
       ],
       "emulatorId": 8,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:09.421Z",
-      "updatedAt": "2026-06-12T04:32:54.344Z",
+      "updatedAt": "2026-12-24T22:34:28.624Z",
       "oldImage": "Magical Bakery.webp",
-      "isUpdate": true
+      "isUpdate": true,
+      "gameplayLink": ""
     },
     {
       "_id": "68e08df59e798a708ef8c6aa",
