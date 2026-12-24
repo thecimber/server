@@ -8248,22 +8248,23 @@
       "oldImage": "repo.webp"
     },
     {
-      "_id": "68e08df59e798a708ef8c629",
-      "id": "3v-EJtv1",
-      "name": "Sonic Maps",
-      "image": "Sonic Maps.webp",
+      "_id": "68e08df59e798a708ef8c627",
+      "id": "zjYRYr9P",
+      "name": "Sonic Mania Plus v5.2.2",
+      "image": "Sonic Mania Plus v5.2.2.webp",
       "format": 6,
       "language": "Multi-Idioma",
       "genre": [
         1,
-        32
+        32,
+        33
       ],
-      "size": "100 Mb",
+      "size": "236 Mb",
       "downloadMethods": [
         {
           "type": "terabox",
-          "link": "https://1024terabox.com/s/1lU23peTehxfFsy3mJId5gw",
-          "_id": "68e08df59e798a708ef8c62a"
+          "link": "https://1024terabox.com/s/1_kK80qW2LUbumWz-jmHI_Q",
+          "_id": "68e08df59e798a708ef8c628"
         }
       ],
       "emulatorId": 10,
@@ -8271,7 +8272,7 @@
       "__v": 0,
       "createdAt": "2025-10-04T03:01:09.420Z",
       "updatedAt": "2026-06-12T04:32:54.344Z",
-      "oldImage": "Sonic Maps.webp",
+      "oldImage": "Sonic Mania Plus v5.2.2.webp",
       "isUpdate": true
     },
     {
@@ -8383,23 +8384,22 @@
       "isUpdate": true
     },
     {
-      "_id": "68e08df59e798a708ef8c627",
-      "id": "zjYRYr9P",
-      "name": "Sonic Mania Plus v5.2.2",
-      "image": "Sonic Mania Plus v5.2.2.webp",
+      "_id": "68e08df59e798a708ef8c629",
+      "id": "3v-EJtv1",
+      "name": "Sonic Maps",
+      "image": "Sonic Maps.webp",
       "format": 6,
       "language": "Multi-Idioma",
       "genre": [
         1,
-        32,
-        33
+        32
       ],
-      "size": "236 Mb",
+      "size": "100 Mb",
       "downloadMethods": [
         {
           "type": "terabox",
-          "link": "https://1024terabox.com/s/1_kK80qW2LUbumWz-jmHI_Q",
-          "_id": "68e08df59e798a708ef8c628"
+          "link": "https://1024terabox.com/s/1lU23peTehxfFsy3mJId5gw",
+          "_id": "68e08df59e798a708ef8c62a"
         }
       ],
       "emulatorId": 10,
@@ -8407,62 +8407,7 @@
       "__v": 0,
       "createdAt": "2025-10-04T03:01:09.420Z",
       "updatedAt": "2026-06-12T04:32:54.344Z",
-      "oldImage": "Sonic Mania Plus v5.2.2.webp",
-      "isUpdate": true
-    },
-    {
-      "_id": "68e08df59e798a708ef8c625",
-      "id": "52VWjqNJ",
-      "name": "Sonic GT",
-      "image": "Sonic GT.webp",
-      "format": 6,
-      "language": "Multi-Idioma",
-      "genre": [
-        13,
-        42
-      ],
-      "size": "1.5 Gb",
-      "downloadMethods": [
-        {
-          "type": "terabox",
-          "link": "https://1024terabox.com/s/10z2s6UGE_10ZVhuL_8uTvw",
-          "_id": "68e08df59e798a708ef8c626"
-        }
-      ],
-      "emulatorId": 10,
-      "captures": [],
-      "__v": 0,
-      "createdAt": "2025-10-04T03:01:09.420Z",
-      "updatedAt": "2026-06-12T04:32:54.344Z",
-      "oldImage": "Sonic GT.webp",
-      "isUpdate": true
-    },
-    {
-      "_id": "68e08df59e798a708ef8c623",
-      "id": "PTp-CLyH",
-      "name": "Sonic 3 A.I.R [AIR]",
-      "image": "Sonic 3 A.I.R [AIR].webp",
-      "format": 6,
-      "language": "Multi-Idioma",
-      "genre": [
-        1,
-        32,
-        33
-      ],
-      "size": "170 Mb",
-      "downloadMethods": [
-        {
-          "type": "terabox",
-          "link": "https://1024terabox.com/s/1ryv1bcCJyUonyOW4qr1ChQ",
-          "_id": "68e08df59e798a708ef8c624"
-        }
-      ],
-      "emulatorId": 10,
-      "captures": [],
-      "__v": 0,
-      "createdAt": "2025-10-04T03:01:09.420Z",
-      "updatedAt": "2026-06-12T04:32:54.344Z",
-      "oldImage": "Sonic 3 A.I.R [AIR].webp",
+      "oldImage": "Sonic Maps.webp",
       "isUpdate": true
     },
     {
@@ -8494,39 +8439,65 @@
       "oldImage": "Resident Evil 4 Mobile Edition.webp"
     },
     {
-      "_id": "68e08df59e798a708ef8c691",
-      "id": "oalyg0op",
-      "name": "Gift",
-      "image": "Gift.webp",
-      "format": 8,
+      "_id": "68e08df59e798a708ef8c623",
+      "id": "PTp-CLyH",
+      "name": "Sonic 3 A.I.R [AIR]",
+      "image": "Sonic 3 A.I.R [AIR].webp",
+      "format": 6,
       "language": "Multi-Idioma",
       "genre": [
-        3,
         1,
-        49,
-        99
+        32,
+        33
       ],
-      "size": "1,3 Gb",
+      "size": "170 Mb",
       "downloadMethods": [
         {
           "type": "terabox",
-          "link": "https://1024terabox.com/s/1AG11jVlIqRSljiY7RsqVgg",
-          "_id": "68e08df59e798a708ef8c692"
+          "link": "https://1024terabox.com/s/1ryv1bcCJyUonyOW4qr1ChQ",
+          "_id": "68e08df59e798a708ef8c624"
         }
       ],
-      "emulatorId": 8,
+      "emulatorId": 10,
       "captures": [],
       "__v": 0,
-      "createdAt": "2025-10-04T03:01:09.421Z",
+      "createdAt": "2025-10-04T03:01:09.420Z",
       "updatedAt": "2026-06-12T04:32:54.344Z",
-      "oldImage": "Gift.webp",
+      "oldImage": "Sonic 3 A.I.R [AIR].webp",
       "isUpdate": true
     },
     {
-      "_id": "68e08df59e798a708ef8c675",
-      "id": "kJO-OWDH",
-      "name": "DRAGON QUEST BUILDERS 2",
-      "image": "DRAGON QUEST BUILDERS 2.webp",
+      "_id": "68e08df59e798a708ef8c625",
+      "id": "52VWjqNJ",
+      "name": "Sonic GT",
+      "image": "Sonic GT.webp",
+      "format": 6,
+      "language": "Multi-Idioma",
+      "genre": [
+        13,
+        42
+      ],
+      "size": "1.5 Gb",
+      "downloadMethods": [
+        {
+          "type": "terabox",
+          "link": "https://1024terabox.com/s/10z2s6UGE_10ZVhuL_8uTvw",
+          "_id": "68e08df59e798a708ef8c626"
+        }
+      ],
+      "emulatorId": 10,
+      "captures": [],
+      "__v": 0,
+      "createdAt": "2025-10-04T03:01:09.420Z",
+      "updatedAt": "2026-06-12T04:32:54.344Z",
+      "oldImage": "Sonic GT.webp",
+      "isUpdate": true
+    },
+    {
+      "_id": "68e08df59e798a708ef8c677",
+      "id": "byPGnlLg",
+      "name": "DRAGON QUEST III HD-2D Remake",
+      "image": "DRAGON QUEST III HD-2D Remake.webp",
       "format": 2,
       "language": "Multi-Idioma",
       "genre": [
@@ -8534,12 +8505,12 @@
         57,
         55
       ],
-      "size": "1.8 Gb",
+      "size": "7.5 Gb",
       "downloadMethods": [
         {
           "type": "terabox",
-          "link": "https://1024terabox.com/s/1nD0luCyE5AkgTD3xUZJxnA",
-          "_id": "68e08df59e798a708ef8c676"
+          "link": "https://1024terabox.com/s/1zdbACvXXwFkvRUotN0ZNoQ",
+          "_id": "68e08df59e798a708ef8c678"
         }
       ],
       "emulatorId": 8,
@@ -8547,144 +8518,55 @@
       "__v": 0,
       "createdAt": "2025-10-04T03:01:09.421Z",
       "updatedAt": "2026-06-12T04:32:54.344Z",
-      "oldImage": "DRAGON QUEST BUILDERS 2.webp",
+      "oldImage": "DRAGON QUEST III HD-2D Remake.webp",
       "isUpdate": true
     },
     {
-      "_id": "68e08df59e798a708ef8c68f",
-      "id": "xI3ZSNJo",
-      "name": "Fire Emblem Warriors Three Hopes",
-      "image": "Fire Emblem Warriors Three Hopes.webp",
-      "format": 2,
+      "_id": "68e08df59e798a708ef8c633",
+      "id": "JgKaio8Z",
+      "name": "Sonic The Hedgehog 2 Classic v2.0.2",
+      "image": "Sonic The Hedgehog 2 Classic v2.0.2.webp",
+      "format": 6,
       "language": "Multi-Idioma",
       "genre": [
-        28,
-        57,
-        83,
-        55
+        1,
+        32,
+        33
       ],
-      "size": "14.4 Gb",
+      "size": "103 Mb",
       "downloadMethods": [
         {
           "type": "terabox",
-          "link": "https://1024terabox.com/s/1b3uI1zzobN_e2T0X2cp6IQ",
-          "_id": "68e08df59e798a708ef8c690"
+          "link": "https://1024terabox.com/s/1X3BWpMYkkC81lHR4WO7shA",
+          "_id": "68e08df59e798a708ef8c634"
         }
       ],
-      "emulatorId": 8,
+      "emulatorId": 10,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:09.421Z",
       "updatedAt": "2026-06-12T04:32:54.344Z",
-      "oldImage": "Fire Emblem Warriors Three Hopes.webp",
+      "oldImage": "Sonic The Hedgehog 2 Classic v2.0.2.webp",
       "isUpdate": true
     },
     {
-      "_id": "68e08df59e798a708ef8c68d",
-      "id": "6Wao1fqu",
-      "name": "Fire Emblem Warriors",
-      "image": "Fire Emblem Warriors.webp",
-      "format": 2,
-      "language": "Multi-Idioma",
-      "genre": [
-        28,
-        57,
-        83,
-        55
-      ],
-      "size": "14.5 Gb",
-      "downloadMethods": [
-        {
-          "type": "terabox",
-          "link": "https://1024terabox.com/s/15V5ArRqk4JlLXBBaplEmfg",
-          "_id": "68e08df59e798a708ef8c68e"
-        }
-      ],
-      "emulatorId": 8,
-      "captures": [],
-      "__v": 0,
-      "createdAt": "2025-10-04T03:01:09.421Z",
-      "updatedAt": "2026-06-12T04:32:54.344Z",
-      "oldImage": "Fire Emblem Warriors.webp",
-      "isUpdate": true
-    },
-    {
-      "_id": "68e08df59e798a708ef8c68b",
-      "id": "8xhttJTv",
-      "name": "Fire Emblem Three houses",
-      "image": "Fire Emblem Three houses.webp",
-      "format": 2,
-      "language": "Multi-Idioma",
-      "genre": [
-        28,
-        57,
-        83,
-        55
-      ],
-      "size": "13.3 Gb",
-      "downloadMethods": [
-        {
-          "type": "terabox",
-          "link": "https://1024terabox.com/s/190CQa9yIpP91hpuDOKLICg",
-          "_id": "68e08df59e798a708ef8c68c"
-        }
-      ],
-      "emulatorId": 8,
-      "captures": [],
-      "__v": 0,
-      "createdAt": "2025-10-04T03:01:09.421Z",
-      "updatedAt": "2026-06-12T04:32:54.344Z",
-      "oldImage": "Fire Emblem Three houses.webp",
-      "isUpdate": true
-    },
-    {
-      "_id": "68e08df59e798a708ef8c689",
-      "id": "FDVKa85o",
-      "name": "Fire Emblem Engage",
-      "image": "Fire Emblem Engage.webp",
-      "format": 2,
-      "language": "Multi-Idioma",
-      "genre": [
-        28,
-        57,
-        83,
-        55
-      ],
-      "size": "17.8 Gb",
-      "downloadMethods": [
-        {
-          "type": "terabox",
-          "link": "https://1024terabox.com/s/1luVyWlW0i0hBWhM1rYGF1A",
-          "_id": "68e08df59e798a708ef8c68a"
-        }
-      ],
-      "emulatorId": 8,
-      "captures": [],
-      "__v": 0,
-      "createdAt": "2025-10-04T03:01:09.421Z",
-      "updatedAt": "2026-06-12T04:32:54.344Z",
-      "oldImage": "Fire Emblem Engage.webp",
-      "isUpdate": true
-    },
-    {
-      "_id": "68e08df59e798a708ef8c687",
-      "id": "HV4hEmJy",
-      "name": "FAIRY TAIL 2",
-      "image": "FAIRY TAIL 2.webp",
+      "_id": "68e08df59e798a708ef8c679",
+      "id": "t_o8ia2A",
+      "name": "DRAGON QUEST MONSTERS: The Dark Prince",
+      "image": "DRAGON QUEST MONSTERS: The Dark Prince.webp",
       "format": 2,
       "language": "Multi-Idioma",
       "genre": [
         2,
-        3,
         57,
-        22
+        55
       ],
       "size": "5.0 Gb",
       "downloadMethods": [
         {
           "type": "terabox",
-          "link": "https://1024terabox.com/s/1cnCZx08y681Hufg53TKWQg",
-          "_id": "68e08df59e798a708ef8c688"
+          "link": "https://1024terabox.com/s/1JQGeMtp7N5ZUDFteyIAsBQ",
+          "_id": "68e08df59e798a708ef8c67a"
         }
       ],
       "emulatorId": 8,
@@ -8692,28 +8574,27 @@
       "__v": 0,
       "createdAt": "2025-10-04T03:01:09.421Z",
       "updatedAt": "2026-06-12T04:32:54.344Z",
-      "oldImage": "FAIRY TAIL 2.webp",
+      "oldImage": "DRAGON QUEST MONSTERS: The Dark Prince.webp",
       "isUpdate": true
     },
     {
-      "_id": "68e08df59e798a708ef8c685",
-      "id": "H5_5GGJo",
-      "name": "Factorio",
-      "image": "Factorio.webp",
+      "_id": "68e08df59e798a708ef8c67b",
+      "id": "qqjRYNUK",
+      "name": "EA SPORTS FC 24",
+      "image": "EA SPORTS FC 24.webp",
       "format": 2,
       "language": "Multi-Idioma",
       "genre": [
-        28,
-        40,
-        64,
-        102
+        6,
+        4,
+        154
       ],
-      "size": "2.7 Gb",
+      "size": "25.7 Gb",
       "downloadMethods": [
         {
           "type": "terabox",
-          "link": "https://1024terabox.com/s/1AnncPajxUrV3OzDyaTk8Ow",
-          "_id": "68e08df59e798a708ef8c686"
+          "link": "https://1024terabox.com/s/19qa8LE9ttaJ-uAPohFedcQ",
+          "_id": "68e08df59e798a708ef8c67c"
         }
       ],
       "emulatorId": 8,
@@ -8721,28 +8602,27 @@
       "__v": 0,
       "createdAt": "2025-10-04T03:01:09.421Z",
       "updatedAt": "2026-06-12T04:32:54.344Z",
-      "oldImage": "Factorio.webp",
+      "oldImage": "EA SPORTS FC 24.webp",
       "isUpdate": true
     },
     {
-      "_id": "68e08df59e798a708ef8c683",
-      "id": "WtHjlQJf",
-      "name": "Exographer",
-      "image": "Exographer.webp",
+      "_id": "68e08df59e798a708ef8c67d",
+      "id": "mcFOwDnA",
+      "name": "EA SPORTS FC 25",
+      "image": "EA SPORTS FC 25.webp",
       "format": 2,
       "language": "Multi-Idioma",
       "genre": [
-        1,
-        9,
-        49,
-        50
+        6,
+        4,
+        154
       ],
-      "size": "800 Mb",
+      "size": "32.7 Gb",
       "downloadMethods": [
         {
           "type": "terabox",
-          "link": "https://1024terabox.com/s/1FkuHbarK1QidboThimJi-A",
-          "_id": "68e08df59e798a708ef8c684"
+          "link": "https://1024terabox.com/s/1Y7trO0RUMq0FWb2W2dknqw",
+          "_id": "68e08df59e798a708ef8c67e"
         }
       ],
       "emulatorId": 8,
@@ -8750,36 +8630,7 @@
       "__v": 0,
       "createdAt": "2025-10-04T03:01:09.421Z",
       "updatedAt": "2026-06-12T04:32:54.344Z",
-      "oldImage": "Exographer.webp",
-      "isUpdate": true
-    },
-    {
-      "_id": "68e08df59e798a708ef8c681",
-      "id": "tz2aCBrJ",
-      "name": "Exhausted Man",
-      "image": "Exhausted Man.webp",
-      "format": 2,
-      "language": "Multi-Idioma",
-      "genre": [
-        2,
-        3,
-        52,
-        54
-      ],
-      "size": "800 Mb",
-      "downloadMethods": [
-        {
-          "type": "terabox",
-          "link": "https://1024terabox.com/s/1hpYDEK1cs_Pvj8CYjKeW_Q",
-          "_id": "68e08df59e798a708ef8c682"
-        }
-      ],
-      "emulatorId": 8,
-      "captures": [],
-      "__v": 0,
-      "createdAt": "2025-10-04T03:01:09.421Z",
-      "updatedAt": "2026-06-12T04:32:54.344Z",
-      "oldImage": "Exhausted Man.webp",
+      "oldImage": "EA SPORTS FC 25.webp",
       "isUpdate": true
     },
     {
@@ -8812,23 +8663,24 @@
       "isUpdate": true
     },
     {
-      "_id": "68e08df59e798a708ef8c67b",
-      "id": "qqjRYNUK",
-      "name": "EA SPORTS FC 24",
-      "image": "EA SPORTS FC 24.webp",
+      "_id": "68e08df59e798a708ef8c681",
+      "id": "tz2aCBrJ",
+      "name": "Exhausted Man",
+      "image": "Exhausted Man.webp",
       "format": 2,
       "language": "Multi-Idioma",
       "genre": [
-        6,
-        4,
-        154
+        2,
+        3,
+        52,
+        54
       ],
-      "size": "25.7 Gb",
+      "size": "800 Mb",
       "downloadMethods": [
         {
           "type": "terabox",
-          "link": "https://1024terabox.com/s/19qa8LE9ttaJ-uAPohFedcQ",
-          "_id": "68e08df59e798a708ef8c67c"
+          "link": "https://1024terabox.com/s/1hpYDEK1cs_Pvj8CYjKeW_Q",
+          "_id": "68e08df59e798a708ef8c682"
         }
       ],
       "emulatorId": 8,
@@ -8836,27 +8688,86 @@
       "__v": 0,
       "createdAt": "2025-10-04T03:01:09.421Z",
       "updatedAt": "2026-06-12T04:32:54.344Z",
-      "oldImage": "EA SPORTS FC 24.webp",
+      "oldImage": "Exhausted Man.webp",
       "isUpdate": true
     },
     {
-      "_id": "68e08df59e798a708ef8c679",
-      "id": "t_o8ia2A",
-      "name": "DRAGON QUEST MONSTERS: The Dark Prince",
-      "image": "DRAGON QUEST MONSTERS: The Dark Prince.webp",
+      "_id": "68e08df59e798a708ef8c683",
+      "id": "WtHjlQJf",
+      "name": "Exographer",
+      "image": "Exographer.webp",
+      "format": 2,
+      "language": "Multi-Idioma",
+      "genre": [
+        1,
+        9,
+        49,
+        50
+      ],
+      "size": "800 Mb",
+      "downloadMethods": [
+        {
+          "type": "terabox",
+          "link": "https://1024terabox.com/s/1FkuHbarK1QidboThimJi-A",
+          "_id": "68e08df59e798a708ef8c684"
+        }
+      ],
+      "emulatorId": 8,
+      "captures": [],
+      "__v": 0,
+      "createdAt": "2025-10-04T03:01:09.421Z",
+      "updatedAt": "2026-06-12T04:32:54.344Z",
+      "oldImage": "Exographer.webp",
+      "isUpdate": true
+    },
+    {
+      "_id": "68e08df59e798a708ef8c685",
+      "id": "H5_5GGJo",
+      "name": "Factorio",
+      "image": "Factorio.webp",
+      "format": 2,
+      "language": "Multi-Idioma",
+      "genre": [
+        28,
+        40,
+        64,
+        102
+      ],
+      "size": "2.7 Gb",
+      "downloadMethods": [
+        {
+          "type": "terabox",
+          "link": "https://1024terabox.com/s/1AnncPajxUrV3OzDyaTk8Ow",
+          "_id": "68e08df59e798a708ef8c686"
+        }
+      ],
+      "emulatorId": 8,
+      "captures": [],
+      "__v": 0,
+      "createdAt": "2025-10-04T03:01:09.421Z",
+      "updatedAt": "2026-06-12T04:32:54.344Z",
+      "oldImage": "Factorio.webp",
+      "isUpdate": true
+    },
+    {
+      "_id": "68e08df59e798a708ef8c687",
+      "id": "HV4hEmJy",
+      "name": "FAIRY TAIL 2",
+      "image": "FAIRY TAIL 2.webp",
       "format": 2,
       "language": "Multi-Idioma",
       "genre": [
         2,
+        3,
         57,
-        55
+        22
       ],
       "size": "5.0 Gb",
       "downloadMethods": [
         {
           "type": "terabox",
-          "link": "https://1024terabox.com/s/1JQGeMtp7N5ZUDFteyIAsBQ",
-          "_id": "68e08df59e798a708ef8c67a"
+          "link": "https://1024terabox.com/s/1cnCZx08y681Hufg53TKWQg",
+          "_id": "68e08df59e798a708ef8c688"
         }
       ],
       "emulatorId": 8,
@@ -8864,27 +8775,144 @@
       "__v": 0,
       "createdAt": "2025-10-04T03:01:09.421Z",
       "updatedAt": "2026-06-12T04:32:54.344Z",
-      "oldImage": "DRAGON QUEST MONSTERS: The Dark Prince.webp",
+      "oldImage": "FAIRY TAIL 2.webp",
       "isUpdate": true
     },
     {
-      "_id": "68e08df59e798a708ef8c677",
-      "id": "byPGnlLg",
-      "name": "DRAGON QUEST III HD-2D Remake",
-      "image": "DRAGON QUEST III HD-2D Remake.webp",
+      "_id": "68e08df59e798a708ef8c689",
+      "id": "FDVKa85o",
+      "name": "Fire Emblem Engage",
+      "image": "Fire Emblem Engage.webp",
       "format": 2,
+      "language": "Multi-Idioma",
+      "genre": [
+        28,
+        57,
+        83,
+        55
+      ],
+      "size": "17.8 Gb",
+      "downloadMethods": [
+        {
+          "type": "terabox",
+          "link": "https://1024terabox.com/s/1luVyWlW0i0hBWhM1rYGF1A",
+          "_id": "68e08df59e798a708ef8c68a"
+        }
+      ],
+      "emulatorId": 8,
+      "captures": [],
+      "__v": 0,
+      "createdAt": "2025-10-04T03:01:09.421Z",
+      "updatedAt": "2026-06-12T04:32:54.344Z",
+      "oldImage": "Fire Emblem Engage.webp",
+      "isUpdate": true
+    },
+    {
+      "_id": "68e08df59e798a708ef8c68b",
+      "id": "8xhttJTv",
+      "name": "Fire Emblem Three houses",
+      "image": "Fire Emblem Three houses.webp",
+      "format": 2,
+      "language": "Multi-Idioma",
+      "genre": [
+        28,
+        57,
+        83,
+        55
+      ],
+      "size": "13.3 Gb",
+      "downloadMethods": [
+        {
+          "type": "terabox",
+          "link": "https://1024terabox.com/s/190CQa9yIpP91hpuDOKLICg",
+          "_id": "68e08df59e798a708ef8c68c"
+        }
+      ],
+      "emulatorId": 8,
+      "captures": [],
+      "__v": 0,
+      "createdAt": "2025-10-04T03:01:09.421Z",
+      "updatedAt": "2026-06-12T04:32:54.344Z",
+      "oldImage": "Fire Emblem Three houses.webp",
+      "isUpdate": true
+    },
+    {
+      "_id": "68e08df59e798a708ef8c68d",
+      "id": "6Wao1fqu",
+      "name": "Fire Emblem Warriors",
+      "image": "Fire Emblem Warriors.webp",
+      "format": 2,
+      "language": "Multi-Idioma",
+      "genre": [
+        28,
+        57,
+        83,
+        55
+      ],
+      "size": "14.5 Gb",
+      "downloadMethods": [
+        {
+          "type": "terabox",
+          "link": "https://1024terabox.com/s/15V5ArRqk4JlLXBBaplEmfg",
+          "_id": "68e08df59e798a708ef8c68e"
+        }
+      ],
+      "emulatorId": 8,
+      "captures": [],
+      "__v": 0,
+      "createdAt": "2025-10-04T03:01:09.421Z",
+      "updatedAt": "2026-06-12T04:32:54.344Z",
+      "oldImage": "Fire Emblem Warriors.webp",
+      "isUpdate": true
+    },
+    {
+      "_id": "68e08df59e798a708ef8c68f",
+      "id": "xI3ZSNJo",
+      "name": "Fire Emblem Warriors Three Hopes",
+      "image": "Fire Emblem Warriors Three Hopes.webp",
+      "format": 2,
+      "language": "Multi-Idioma",
+      "genre": [
+        28,
+        57,
+        83,
+        55
+      ],
+      "size": "14.4 Gb",
+      "downloadMethods": [
+        {
+          "type": "terabox",
+          "link": "https://1024terabox.com/s/1b3uI1zzobN_e2T0X2cp6IQ",
+          "_id": "68e08df59e798a708ef8c690"
+        }
+      ],
+      "emulatorId": 8,
+      "captures": [],
+      "__v": 0,
+      "createdAt": "2025-10-04T03:01:09.421Z",
+      "updatedAt": "2026-06-12T04:32:54.344Z",
+      "oldImage": "Fire Emblem Warriors Three Hopes.webp",
+      "isUpdate": true
+    },
+    {
+      "_id": "68e08df59e798a708ef8c691",
+      "id": "oalyg0op",
+      "name": "Gift",
+      "image": "Gift.webp",
+      "format": 8,
       "language": "Multi-Idioma",
       "genre": [
         3,
-        57,
-        55
+        1,
+        49,
+        99
       ],
-      "size": "7.5 Gb",
+      "size": "1,3 Gb",
       "downloadMethods": [
         {
           "type": "terabox",
-          "link": "https://1024terabox.com/s/1zdbACvXXwFkvRUotN0ZNoQ",
-          "_id": "68e08df59e798a708ef8c678"
+          "link": "https://1024terabox.com/s/1AG11jVlIqRSljiY7RsqVgg",
+          "_id": "68e08df59e798a708ef8c692"
         }
       ],
       "emulatorId": 8,
@@ -8892,35 +8920,7 @@
       "__v": 0,
       "createdAt": "2025-10-04T03:01:09.421Z",
       "updatedAt": "2026-06-12T04:32:54.344Z",
-      "oldImage": "DRAGON QUEST III HD-2D Remake.webp",
-      "isUpdate": true
-    },
-    {
-      "_id": "68e08df59e798a708ef8c67d",
-      "id": "mcFOwDnA",
-      "name": "EA SPORTS FC 25",
-      "image": "EA SPORTS FC 25.webp",
-      "format": 2,
-      "language": "Multi-Idioma",
-      "genre": [
-        6,
-        4,
-        154
-      ],
-      "size": "32.7 Gb",
-      "downloadMethods": [
-        {
-          "type": "terabox",
-          "link": "https://1024terabox.com/s/1Y7trO0RUMq0FWb2W2dknqw",
-          "_id": "68e08df59e798a708ef8c67e"
-        }
-      ],
-      "emulatorId": 8,
-      "captures": [],
-      "__v": 0,
-      "createdAt": "2025-10-04T03:01:09.421Z",
-      "updatedAt": "2026-06-12T04:32:54.344Z",
-      "oldImage": "EA SPORTS FC 25.webp",
+      "oldImage": "Gift.webp",
       "isUpdate": true
     },
     {
@@ -9361,23 +9361,25 @@
       "oldImage": "Mario and Sonic at the Olympic Games Tokyo.webp"
     },
     {
-      "_id": "68e08df59e798a708ef8c671",
-      "id": "BCFEBRxZ",
-      "name": "Donkey Kong Country Tropical Freeze",
-      "image": "Donkey Kong Country Tropical Freeze.webp",
+      "_id": "68e08df59e798a708ef8c673",
+      "id": "shbHnvvc",
+      "name": "Dragon Ball FighterZ 1.50",
+      "image": "Dragon Ball FighterZ.webp",
       "format": 2,
       "language": "Multi-Idioma",
       "genre": [
-        1,
-        3,
-        2
+        22,
+        24,
+        65,
+        118,
+        32
       ],
-      "size": "7.2 Gb",
+      "size": "10.7 Gb",
       "downloadMethods": [
         {
           "type": "terabox",
-          "link": "https://1024terabox.com/s/1TmTBMu-6tIxb0nlqHVCgsw",
-          "_id": "68e08df59e798a708ef8c672"
+          "link": "https://terabox.com/s/1_FmDC7rDMHf0KgbtbQutnA",
+          "_id": "68e08df59e798a708ef8c674"
         }
       ],
       "emulatorId": 8,
@@ -9385,35 +9387,7 @@
       "__v": 0,
       "createdAt": "2025-10-04T03:01:09.421Z",
       "updatedAt": "2026-06-12T04:32:54.344Z",
-      "oldImage": "Donkey Kong Country Tropical Freeze.webp",
-      "isUpdate": true
-    },
-    {
-      "_id": "68e08df59e798a708ef8c633",
-      "id": "JgKaio8Z",
-      "name": "Sonic The Hedgehog 2 Classic v2.0.2",
-      "image": "Sonic The Hedgehog 2 Classic v2.0.2.webp",
-      "format": 6,
-      "language": "Multi-Idioma",
-      "genre": [
-        1,
-        32,
-        33
-      ],
-      "size": "103 Mb",
-      "downloadMethods": [
-        {
-          "type": "terabox",
-          "link": "https://1024terabox.com/s/1X3BWpMYkkC81lHR4WO7shA",
-          "_id": "68e08df59e798a708ef8c634"
-        }
-      ],
-      "emulatorId": 10,
-      "captures": [],
-      "__v": 0,
-      "createdAt": "2025-10-04T03:01:09.421Z",
-      "updatedAt": "2026-06-12T04:32:54.344Z",
-      "oldImage": "Sonic The Hedgehog 2 Classic v2.0.2.webp",
+      "oldImage": "Dragon Ball FighterZ.webp",
       "isUpdate": true
     },
     {
@@ -9803,39 +9777,45 @@
       "oldImage": "Assassin's Creed The ezio collection (Europe).webp"
     },
     {
-      "_id": "68e08df59e798a708ef8c64f",
-      "id": "TzilDgho",
-      "name": "Assassin's Creed The Rebel Collection (Europe)",
-      "image": "Assassin's Creed The Rebel Collection (Europe).webp",
-      "format": 9,
+      "_id": "68e08df59e798a708ef8c651",
+      "id": "TXzjP7WH",
+      "name": "Atelier Yumia: The Alchemist of Memories & the Envisioned Land",
+      "image": "1798127680684-ab2fe228.webp",
+      "format": 8,
       "language": "Multi-Idioma",
       "genre": [
-        2,
+        57,
         3,
-        8,
-        12
+        98,
+        55
       ],
-      "size": "24.0 Gb",
+      "size": "4GB",
       "downloadMethods": [
         {
           "type": "terabox",
-          "link": "https://1024terabox.com/s/1jg0VCImBxeF8b-XVin9E-g",
-          "_id": "68e08df59e798a708ef8c650"
+          "link": "https://1024terabox.com/s/1VpKz6mquavESJhLBa2lg8Q",
+          "_id": "6b2d404279c09e92849000de"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/f99nZc",
+          "_id": "6b2d404279c09e92849000df"
         }
       ],
       "emulatorId": 8,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:09.421Z",
-      "updatedAt": "2026-06-12T04:32:54.344Z",
-      "oldImage": "Assassin's Creed The Rebel Collection (Europe).webp",
-      "isUpdate": true
+      "updatedAt": "2026-12-24T15:54:42.434Z",
+      "oldImage": "Atelier Yumia: The Alchemist of Memories & the Envisioned Land.webp",
+      "isUpdate": true,
+      "gameplayLink": ""
     },
     {
-      "_id": "68e08df59e798a708ef8c653",
-      "id": "DOYR9CVu",
-      "name": "Bayonetta 1",
-      "image": "1798127843865-81212335.webp",
+      "_id": "68e08df59e798a708ef8c655",
+      "id": "MWftFCAy",
+      "name": "Bayonetta 2",
+      "image": "1798128032628-ac85bcf2.webp",
       "format": 8,
       "language": "Multi-Idioma",
       "genre": [
@@ -9843,48 +9823,46 @@
         27,
         3
       ],
-      "size": "9,4 GB",
+      "size": "1,5GB",
       "downloadMethods": [
         {
           "type": "terabox",
-          "link": "https://1024terabox.com/s/1B-UUx_fQVQ8V3NmYfMDjGA",
-          "_id": "6b2d40e579c09e9284901f17"
+          "link": "https://1024terabox.com/s/13PXICjjvDQmD-H9aZ_KccA",
+          "_id": "6b2d41a279c09e9284902e36"
         },
         {
           "type": "cutty",
-          "link": "https://cuty.io/5yaqgJQvoDgz",
-          "_id": "6b2d40e579c09e9284901f18"
+          "link": "https://cuty.io/JJH2yMJW1",
+          "_id": "6b2d41a279c09e9284902e37"
         }
       ],
       "emulatorId": 8,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:09.421Z",
-      "updatedAt": "2026-12-24T15:57:25.600Z",
-      "oldImage": "Bayonetta 1.webp",
+      "updatedAt": "2026-12-24T16:00:34.620Z",
+      "oldImage": "Bayonetta 2.webp",
       "isUpdate": true,
       "gameplayLink": ""
     },
     {
-      "_id": "68e08df59e798a708ef8c673",
-      "id": "shbHnvvc",
-      "name": "Dragon Ball FighterZ 1.50",
-      "image": "Dragon Ball FighterZ.webp",
+      "_id": "68e08df59e798a708ef8c675",
+      "id": "kJO-OWDH",
+      "name": "DRAGON QUEST BUILDERS 2",
+      "image": "DRAGON QUEST BUILDERS 2.webp",
       "format": 2,
       "language": "Multi-Idioma",
       "genre": [
-        22,
-        24,
-        65,
-        118,
-        32
+        3,
+        57,
+        55
       ],
-      "size": "10.7 Gb",
+      "size": "1.8 Gb",
       "downloadMethods": [
         {
           "type": "terabox",
-          "link": "https://terabox.com/s/1_FmDC7rDMHf0KgbtbQutnA",
-          "_id": "68e08df59e798a708ef8c674"
+          "link": "https://1024terabox.com/s/1nD0luCyE5AkgTD3xUZJxnA",
+          "_id": "68e08df59e798a708ef8c676"
         }
       ],
       "emulatorId": 8,
@@ -9892,7 +9870,35 @@
       "__v": 0,
       "createdAt": "2025-10-04T03:01:09.421Z",
       "updatedAt": "2026-06-12T04:32:54.344Z",
-      "oldImage": "Dragon Ball FighterZ.webp",
+      "oldImage": "DRAGON QUEST BUILDERS 2.webp",
+      "isUpdate": true
+    },
+    {
+      "_id": "68e08df59e798a708ef8c671",
+      "id": "BCFEBRxZ",
+      "name": "Donkey Kong Country Tropical Freeze",
+      "image": "Donkey Kong Country Tropical Freeze.webp",
+      "format": 2,
+      "language": "Multi-Idioma",
+      "genre": [
+        1,
+        3,
+        2
+      ],
+      "size": "7.2 Gb",
+      "downloadMethods": [
+        {
+          "type": "terabox",
+          "link": "https://1024terabox.com/s/1TmTBMu-6tIxb0nlqHVCgsw",
+          "_id": "68e08df59e798a708ef8c672"
+        }
+      ],
+      "emulatorId": 8,
+      "captures": [],
+      "__v": 0,
+      "createdAt": "2025-10-04T03:01:09.421Z",
+      "updatedAt": "2026-06-12T04:32:54.344Z",
+      "oldImage": "Donkey Kong Country Tropical Freeze.webp",
       "isUpdate": true
     },
     {
@@ -10072,36 +10078,37 @@
       "gameplayLink": ""
     },
     {
-      "_id": "68e08df59e798a708ef8c665",
-      "id": "jtCSZnPE",
-      "name": "CRYPT CUSTODIAN",
-      "image": "1798129163920-82279306.webp",
+      "_id": "68e08df59e798a708ef8c663",
+      "id": "nSRTzCWc",
+      "name": "Caravan SandWitch",
+      "image": "1798129044650-f1de2ead.webp",
       "format": 8,
       "language": "Multi-Idioma",
       "genre": [
-        58,
-        100,
-        2
+        3,
+        99,
+        9,
+        21
       ],
-      "size": "568MB",
+      "size": "1,2GB",
       "downloadMethods": [
         {
           "type": "terabox",
-          "link": "https://1024terabox.com/s/1l4l9UiZ6SYFbdhF8QoPYlA",
-          "_id": "6b2d460d79c09e928490e98e"
+          "link": "https://1024terabox.com/s/1mTL_bn__scZjnpi8on0gQQ",
+          "_id": "6b2d459679c09e928490cb0d"
         },
         {
           "type": "cutty",
-          "link": "https://cuty.io/9qRU",
-          "_id": "6b2d460d79c09e928490e98f"
+          "link": "https://cuty.io/2k89",
+          "_id": "6b2d459679c09e928490cb0e"
         }
       ],
       "emulatorId": 8,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:09.421Z",
-      "updatedAt": "2026-12-24T16:19:25.787Z",
-      "oldImage": "CRYPT CUSTODIAN.webp",
+      "updatedAt": "2026-12-24T16:17:26.499Z",
+      "oldImage": "Caravan SandWitch.webp",
       "isUpdate": true,
       "gameplayLink": ""
     },
@@ -10176,41 +10183,6 @@
       "gameplayLink": ""
     },
     {
-      "_id": "68e08df59e798a708ef8c651",
-      "id": "TXzjP7WH",
-      "name": "Atelier Yumia: The Alchemist of Memories & the Envisioned Land",
-      "image": "1798127680684-ab2fe228.webp",
-      "format": 8,
-      "language": "Multi-Idioma",
-      "genre": [
-        57,
-        3,
-        98,
-        55
-      ],
-      "size": "4GB",
-      "downloadMethods": [
-        {
-          "type": "terabox",
-          "link": "https://1024terabox.com/s/1VpKz6mquavESJhLBa2lg8Q",
-          "_id": "6b2d404279c09e92849000de"
-        },
-        {
-          "type": "cutty",
-          "link": "https://cuty.io/f99nZc",
-          "_id": "6b2d404279c09e92849000df"
-        }
-      ],
-      "emulatorId": 8,
-      "captures": [],
-      "__v": 0,
-      "createdAt": "2025-10-04T03:01:09.421Z",
-      "updatedAt": "2026-12-24T15:54:42.434Z",
-      "oldImage": "Atelier Yumia: The Alchemist of Memories & the Envisioned Land.webp",
-      "isUpdate": true,
-      "gameplayLink": ""
-    },
-    {
       "_id": "68e08df59e798a708ef8c65b",
       "id": "ooLu_6Ek",
       "name": "Blasphemous",
@@ -10280,10 +10252,10 @@
       "gameplayLink": ""
     },
     {
-      "_id": "68e08df59e798a708ef8c655",
-      "id": "MWftFCAy",
-      "name": "Bayonetta 2",
-      "image": "1798128032628-ac85bcf2.webp",
+      "_id": "68e08df59e798a708ef8c653",
+      "id": "DOYR9CVu",
+      "name": "Bayonetta 1",
+      "image": "1798127843865-81212335.webp",
       "format": 8,
       "language": "Multi-Idioma",
       "genre": [
@@ -10291,80 +10263,79 @@
         27,
         3
       ],
-      "size": "1,5GB",
+      "size": "9,4 GB",
       "downloadMethods": [
         {
           "type": "terabox",
-          "link": "https://1024terabox.com/s/13PXICjjvDQmD-H9aZ_KccA",
-          "_id": "6b2d41a279c09e9284902e36"
+          "link": "https://1024terabox.com/s/1B-UUx_fQVQ8V3NmYfMDjGA",
+          "_id": "6b2d40e579c09e9284901f17"
         },
         {
           "type": "cutty",
-          "link": "https://cuty.io/JJH2yMJW1",
-          "_id": "6b2d41a279c09e9284902e37"
+          "link": "https://cuty.io/5yaqgJQvoDgz",
+          "_id": "6b2d40e579c09e9284901f18"
         }
       ],
       "emulatorId": 8,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:09.421Z",
-      "updatedAt": "2026-12-24T16:00:34.620Z",
-      "oldImage": "Bayonetta 2.webp",
+      "updatedAt": "2026-12-24T15:57:25.600Z",
+      "oldImage": "Bayonetta 1.webp",
       "isUpdate": true,
       "gameplayLink": ""
     },
     {
-      "_id": "68e08df59e798a708ef8c663",
-      "id": "nSRTzCWc",
-      "name": "Caravan SandWitch",
-      "image": "1798129044650-f1de2ead.webp",
+      "_id": "68e08df59e798a708ef8c665",
+      "id": "jtCSZnPE",
+      "name": "CRYPT CUSTODIAN",
+      "image": "1798129163920-82279306.webp",
       "format": 8,
       "language": "Multi-Idioma",
       "genre": [
-        3,
-        99,
-        9,
-        21
+        58,
+        100,
+        2
       ],
-      "size": "1,2GB",
+      "size": "568MB",
       "downloadMethods": [
         {
           "type": "terabox",
-          "link": "https://1024terabox.com/s/1mTL_bn__scZjnpi8on0gQQ",
-          "_id": "6b2d459679c09e928490cb0d"
+          "link": "https://1024terabox.com/s/1l4l9UiZ6SYFbdhF8QoPYlA",
+          "_id": "6b2d460d79c09e928490e98e"
         },
         {
           "type": "cutty",
-          "link": "https://cuty.io/2k89",
-          "_id": "6b2d459679c09e928490cb0e"
+          "link": "https://cuty.io/9qRU",
+          "_id": "6b2d460d79c09e928490e98f"
         }
       ],
       "emulatorId": 8,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:09.421Z",
-      "updatedAt": "2026-12-24T16:17:26.499Z",
-      "oldImage": "Caravan SandWitch.webp",
+      "updatedAt": "2026-12-24T16:19:25.787Z",
+      "oldImage": "CRYPT CUSTODIAN.webp",
       "isUpdate": true,
       "gameplayLink": ""
     },
     {
-      "_id": "68e08df59e798a708ef8c6b8",
-      "id": "7xrpJg0P",
-      "name": "Mario Strikers Battle League",
-      "image": "Mario Strikers Battle League.webp",
+      "_id": "68e08df59e798a708ef8c6b6",
+      "id": "yTR1nj-V",
+      "name": "Mario Party Superstars",
+      "image": "Mario Party Superstars .webp",
       "format": 2,
       "language": "Multi-Idioma",
       "genre": [
-        4,
-        6
+        25,
+        19
       ],
-      "size": "3.00 Gb",
+      "size": "3.1 Gb",
       "downloadMethods": [
         {
           "type": "terabox",
-          "link": "https://1024terabox.com/s/1spXoLu2tsQpMsRmePWluaQ",
-          "_id": "68e08df59e798a708ef8c6b9"
+          "link": "https://1024terabox.com/s/1Iymlvez8gLL9WCVt0gJYDA",
+          "_id": "68e08df59e798a708ef8c6b7"
         }
       ],
       "emulatorId": 8,
@@ -10373,7 +10344,7 @@
       "createdAt": "2025-10-04T03:01:09.422Z",
       "updatedAt": "2026-06-12T04:32:54.344Z",
       "isUpdate": true,
-      "oldImage": "Mario Strikers Battle League.webp"
+      "oldImage": "Mario Party Superstars .webp"
     },
     {
       "_id": "68e08df59e798a708ef8c6ba",
@@ -10403,22 +10374,22 @@
       "oldImage": "Mario Tennis Aces.webp"
     },
     {
-      "_id": "68e08df59e798a708ef8c6b6",
-      "id": "yTR1nj-V",
-      "name": "Mario Party Superstars",
-      "image": "Mario Party Superstars .webp",
+      "_id": "68e08df59e798a708ef8c6b8",
+      "id": "7xrpJg0P",
+      "name": "Mario Strikers Battle League",
+      "image": "Mario Strikers Battle League.webp",
       "format": 2,
       "language": "Multi-Idioma",
       "genre": [
-        25,
-        19
+        4,
+        6
       ],
-      "size": "3.1 Gb",
+      "size": "3.00 Gb",
       "downloadMethods": [
         {
           "type": "terabox",
-          "link": "https://1024terabox.com/s/1Iymlvez8gLL9WCVt0gJYDA",
-          "_id": "68e08df59e798a708ef8c6b7"
+          "link": "https://1024terabox.com/s/1spXoLu2tsQpMsRmePWluaQ",
+          "_id": "68e08df59e798a708ef8c6b9"
         }
       ],
       "emulatorId": 8,
@@ -10427,7 +10398,7 @@
       "createdAt": "2025-10-04T03:01:09.422Z",
       "updatedAt": "2026-06-12T04:32:54.344Z",
       "isUpdate": true,
-      "oldImage": "Mario Party Superstars .webp"
+      "oldImage": "Mario Strikers Battle League.webp"
     },
     {
       "_id": "68e08df59e798a708ef8c6b4",
@@ -10656,6 +10627,34 @@
       "oldImage": "1779319775796-682b4bbe.jpg"
     },
     {
+      "_id": "68e08df59e798a708ef8c6cd",
+      "id": "KLgJFJAY",
+      "name": "Mortal Kombat 11 Ultimate ",
+      "image": "Mortal Kombat 11 Ultimate.webp",
+      "format": 2,
+      "language": "Multi-Idioma",
+      "genre": [
+        24,
+        65,
+        118
+      ],
+      "size": "35.01 Gb",
+      "downloadMethods": [
+        {
+          "type": "terabox",
+          "link": "https://1024terabox.com/s/16PNkYv4-Tr6BeeveDN1_lg",
+          "_id": "68e08df59e798a708ef8c6ce"
+        }
+      ],
+      "emulatorId": 8,
+      "captures": [],
+      "__v": 0,
+      "createdAt": "2025-10-04T03:01:09.886Z",
+      "updatedAt": "2026-06-12T04:32:54.344Z",
+      "isUpdate": true,
+      "oldImage": "Mortal Kombat 11 Ultimate.webp"
+    },
+    {
       "_id": "68e08df59e798a708ef8c6cb",
       "id": "NlL5QfPS",
       "name": "Mortal Kombat 1",
@@ -10683,34 +10682,6 @@
       "updatedAt": "2026-06-12T04:32:54.344Z",
       "oldImage": "Mortal Kombat 1.webp",
       "isUpdate": true
-    },
-    {
-      "_id": "68e08df59e798a708ef8c6cd",
-      "id": "KLgJFJAY",
-      "name": "Mortal Kombat 11 Ultimate ",
-      "image": "Mortal Kombat 11 Ultimate.webp",
-      "format": 2,
-      "language": "Multi-Idioma",
-      "genre": [
-        24,
-        65,
-        118
-      ],
-      "size": "35.01 Gb",
-      "downloadMethods": [
-        {
-          "type": "terabox",
-          "link": "https://1024terabox.com/s/16PNkYv4-Tr6BeeveDN1_lg",
-          "_id": "68e08df59e798a708ef8c6ce"
-        }
-      ],
-      "emulatorId": 8,
-      "captures": [],
-      "__v": 0,
-      "createdAt": "2025-10-04T03:01:09.886Z",
-      "updatedAt": "2026-06-12T04:32:54.344Z",
-      "isUpdate": true,
-      "oldImage": "Mortal Kombat 11 Ultimate.webp"
     },
     {
       "_id": "68e08df59e798a708ef8c6c9",
@@ -11216,34 +11187,6 @@
       "isUpdate": true
     },
     {
-      "isUpdate": false,
-      "_id": "68e08df59e798a708ef8c6cf",
-      "id": "xdHTEBar",
-      "name": "Naruto Shippuden ultimate ninja Storm",
-      "image": "Naruto Shippuden ultimate ninja Storm.webp",
-      "format": 2,
-      "language": "Multi-Idioma",
-      "genre": [
-        10,
-        22,
-        24
-      ],
-      "size": "4.0 Gb",
-      "downloadMethods": [
-        {
-          "type": "Mediafire",
-          "link": "https://cuty.io/EdVsnLdJdV",
-          "_id": "68e08df59e798a708ef8c6d0"
-        }
-      ],
-      "emulatorId": 8,
-      "captures": [],
-      "__v": 0,
-      "createdAt": "2025-10-04T03:01:09.887Z",
-      "updatedAt": "2026-06-12T04:32:54.344Z",
-      "oldImage": "Naruto Shippuden ultimate ninja Storm.webp"
-    },
-    {
       "_id": "68e08df59e798a708ef8c735",
       "id": "ymO-tivN",
       "name": "Super Mario 3D World Bowser's Fury ",
@@ -11694,6 +11637,267 @@
       "isUpdate": true
     },
     {
+      "_id": "68e08df59e798a708ef8c6df",
+      "id": "GSIyKLKd",
+      "name": "Nekopara Volumen 3",
+      "image": "Nekopara Volumen 3.webp",
+      "format": 2,
+      "language": "Multi-Idioma",
+      "genre": [
+        22,
+        23,
+        96,
+        125
+      ],
+      "size": "2.8 Gb",
+      "downloadMethods": [
+        {
+          "type": "terabox",
+          "link": "https://1024terabox.com/s/1y37kg4Uox87xlYkHvCg6LA",
+          "_id": "68e08df59e798a708ef8c6e0"
+        }
+      ],
+      "emulatorId": 8,
+      "captures": [],
+      "__v": 0,
+      "createdAt": "2025-10-04T03:01:09.887Z",
+      "updatedAt": "2026-06-12T04:32:54.344Z",
+      "oldImage": "Nekopara Volumen 3.webp",
+      "isUpdate": true
+    },
+    {
+      "_id": "68e08df59e798a708ef8c6ef",
+      "id": "e2IV1n03",
+      "name": "Pikmin 3 Deluxe",
+      "image": "Pikmin 3 Deluxe.webp",
+      "format": 2,
+      "language": "Multi-Idioma",
+      "genre": [
+        3,
+        9,
+        28,
+        126
+      ],
+      "size": "7.01 Gb",
+      "downloadMethods": [
+        {
+          "type": "terabox",
+          "link": "https://1024terabox.com/s/15PaT8jtRf46wVWghQv0UEQ",
+          "_id": "68e08df59e798a708ef8c6f0"
+        }
+      ],
+      "emulatorId": 8,
+      "captures": [],
+      "__v": 0,
+      "createdAt": "2025-10-04T03:01:09.887Z",
+      "updatedAt": "2026-06-12T04:32:54.344Z",
+      "oldImage": "Pikmin 3 Deluxe.webp",
+      "isUpdate": true
+    },
+    {
+      "_id": "68e08df59e798a708ef8c6ed",
+      "id": "9QsXNnds",
+      "name": "Pikmin 2 ",
+      "image": "Pikmin 2.webp",
+      "format": 2,
+      "language": "Multi-Idioma",
+      "genre": [
+        2,
+        3,
+        9,
+        28,
+        126
+      ],
+      "size": "1.1 Gb",
+      "downloadMethods": [
+        {
+          "type": "terabox",
+          "link": "https://1024terabox.com/s/1cjRkV03O7Bw7RIfyIO-uuA",
+          "_id": "68e08df59e798a708ef8c6ee"
+        }
+      ],
+      "emulatorId": 8,
+      "captures": [],
+      "__v": 0,
+      "createdAt": "2025-10-04T03:01:09.887Z",
+      "updatedAt": "2026-06-12T04:32:54.344Z",
+      "oldImage": "Pikmin 2.webp",
+      "isUpdate": true
+    },
+    {
+      "_id": "68e08df59e798a708ef8c6eb",
+      "id": "1lXxfmol",
+      "name": "Pikmin 1",
+      "image": "Pikmin 1.webp",
+      "format": 2,
+      "language": "Multi-Idioma",
+      "genre": [
+        3,
+        9,
+        28,
+        126
+      ],
+      "size": "1.2 Gb",
+      "downloadMethods": [
+        {
+          "type": "terabox",
+          "link": "https://1024terabox.com/s/11N7nEYHDxyrrIHIQg6-p7A",
+          "_id": "68e08df59e798a708ef8c6ec"
+        }
+      ],
+      "emulatorId": 8,
+      "captures": [],
+      "__v": 0,
+      "createdAt": "2025-10-04T03:01:09.887Z",
+      "updatedAt": "2026-06-12T04:32:54.344Z",
+      "oldImage": "Pikmin 1.webp",
+      "isUpdate": true
+    },
+    {
+      "_id": "68e08df59e798a708ef8c6e9",
+      "id": "Ob2KzJ-6",
+      "name": "Paper Mario The Origami King",
+      "image": "Paper Mario The Origami King.webp",
+      "format": 2,
+      "language": "Multi-Idioma",
+      "genre": [
+        3,
+        7,
+        41
+      ],
+      "size": "8.01 Gb",
+      "downloadMethods": [
+        {
+          "type": "terabox",
+          "link": "https://1024terabox.com/s/1qILiWmXgkeJYqHrUCs7UxQ",
+          "_id": "68e08df59e798a708ef8c6ea"
+        }
+      ],
+      "emulatorId": 8,
+      "captures": [],
+      "__v": 0,
+      "createdAt": "2025-10-04T03:01:09.887Z",
+      "updatedAt": "2026-06-12T04:32:54.344Z",
+      "isUpdate": true,
+      "oldImage": "Paper Mario The Origami King.webp"
+    },
+    {
+      "isUpdate": false,
+      "_id": "68e08df59e798a708ef8c6e7",
+      "id": "ozcLtyhT",
+      "name": "Outlast 2",
+      "image": "Outlast 2.webp",
+      "format": 2,
+      "language": "Multi-Idioma",
+      "genre": [
+        31,
+        21,
+        8,
+        114
+      ],
+      "size": "10.4 Gb",
+      "downloadMethods": [
+        {
+          "type": "terabox",
+          "link": "https://1024terabox.com/s/1fbz_RFl99R12ZzVh5xG3gA",
+          "_id": "68e08df59e798a708ef8c6e8"
+        }
+      ],
+      "emulatorId": 8,
+      "captures": [],
+      "__v": 0,
+      "createdAt": "2025-10-04T03:01:09.887Z",
+      "updatedAt": "2026-06-12T04:32:54.344Z",
+      "oldImage": "Outlast 2.webp"
+    },
+    {
+      "_id": "68e08df59e798a708ef8c6e5",
+      "id": "Ykr7I2Cw",
+      "name": "Outlast",
+      "image": "Outlast.webp",
+      "format": 2,
+      "language": "Multi-Idioma",
+      "genre": [
+        31,
+        21,
+        8,
+        114
+      ],
+      "size": "6.1 Gb",
+      "downloadMethods": [
+        {
+          "type": "terabox",
+          "link": "https://1024terabox.com/s/1YQrepXtNT3yE8PC6Ih76Zg",
+          "_id": "68e08df59e798a708ef8c6e6"
+        }
+      ],
+      "emulatorId": 8,
+      "captures": [],
+      "__v": 0,
+      "createdAt": "2025-10-04T03:01:09.887Z",
+      "updatedAt": "2026-06-12T04:32:54.344Z",
+      "oldImage": "Outlast.webp",
+      "isUpdate": true
+    },
+    {
+      "_id": "68e08df59e798a708ef8c6e3",
+      "id": "ml4rNq07",
+      "name": "Neva",
+      "image": "Neva.webp",
+      "format": 2,
+      "language": "Multi-Idioma",
+      "genre": [
+        1,
+        3,
+        99,
+        55
+      ],
+      "size": "6.0 Gb",
+      "downloadMethods": [
+        {
+          "type": "terabox",
+          "link": "https://1024terabox.com/s/17qUJ2g_jws0aRzVIMaKtJQ",
+          "_id": "68e08df59e798a708ef8c6e4"
+        }
+      ],
+      "emulatorId": 8,
+      "captures": [],
+      "__v": 0,
+      "createdAt": "2025-10-04T03:01:09.887Z",
+      "updatedAt": "2026-06-12T04:32:54.344Z",
+      "oldImage": "Neva.webp",
+      "isUpdate": true
+    },
+    {
+      "_id": "68e08df59e798a708ef8c6e1",
+      "id": "-JqbjqC5",
+      "name": "Nekopara Volumen 4",
+      "image": "Nekopara Volumen 4.webp",
+      "format": 2,
+      "language": "Multi-Idioma",
+      "genre": [
+        22,
+        23,
+        96,
+        125
+      ],
+      "size": "2.5 Gb",
+      "downloadMethods": [
+        {
+          "type": "terabox",
+          "link": "https://1024terabox.com/s/1xZV_9ponVFWcP5pdo62t8w",
+          "_id": "68e08df59e798a708ef8c6e2"
+        }
+      ],
+      "emulatorId": 8,
+      "captures": [],
+      "__v": 0,
+      "createdAt": "2025-10-04T03:01:09.887Z",
+      "updatedAt": "2026-06-12T04:32:54.344Z",
+      "oldImage": "Nekopara Volumen 4.webp",
+      "isUpdate": true
+    },
+    {
       "_id": "68e08df59e798a708ef8c710",
       "id": "6zV-EARS",
       "name": "Resident Evil 6",
@@ -11724,60 +11928,24 @@
       "isUpdate": true
     },
     {
-      "_id": "68e08df59e798a708ef8c6d1",
-      "id": "OveoK8c2",
-      "name": "Naruto Shippuden ultimate ninja Storm 2",
-      "image": "Naruto Shippuden ultimate ninja Storm 2.webp",
-      "format": 2,
-      "language": "5.0 Gb",
-      "genre": [
-        2,
-        22,
-        24,
-        65,
-        78
-      ],
-      "size": "7.8 Gb",
-      "downloadMethods": [
-        {
-          "type": "terabox",
-          "link": "https://1024terabox.com/s/1n_Es4UThzOd6H4yghbLnug",
-          "_id": "68e08df59e798a708ef8c6d2"
-        }
-      ],
-      "emulatorId": 8,
-      "captures": [],
-      "__v": 0,
-      "createdAt": "2025-10-04T03:01:09.887Z",
-      "updatedAt": "2026-06-12T04:32:54.344Z",
-      "oldImage": "Naruto Shippuden ultimate ninja Storm 2.webp",
-      "isUpdate": true
-    },
-    {
-      "_id": "68e08df59e798a708ef8c6d3",
-      "id": "dLxUn-Zf",
-      "name": "Naruto Ultimate Ninja storm 3",
-      "image": "Naruto Ultimate Ninja storm 3.webp",
+      "_id": "68e08df59e798a708ef8c6dd",
+      "id": "JD29BF45",
+      "name": "Nekopara Volumen 2",
+      "image": "Nekopara Volumen 2.webp",
       "format": 2,
       "language": "Multi-Idioma",
       "genre": [
-        2,
         22,
-        24,
-        65,
-        78
+        96,
+        124,
+        125
       ],
-      "size": "7 Gb",
+      "size": "2.3 Gb",
       "downloadMethods": [
         {
           "type": "terabox",
-          "link": "https://1024terabox.com/s/15AH3BMpUhEW7OTJPwUcdOQ",
-          "_id": "68e08df59e798a708ef8c6d4"
-        },
-        {
-          "type": "actualizacion",
-          "link": "https://cuty.io/2836U3Ml",
-          "_id": "68e08df59e798a708ef8c6d5"
+          "link": "https://1024terabox.com/s/1k3EDJfoS3vDhAR8bwz2LtA",
+          "_id": "68e08df59e798a708ef8c6de"
         }
       ],
       "emulatorId": 8,
@@ -11785,29 +11953,25 @@
       "__v": 0,
       "createdAt": "2025-10-04T03:01:09.887Z",
       "updatedAt": "2026-06-12T04:32:54.344Z",
-      "oldImage": "Naruto Ultimate Ninja storm 3.webp",
+      "oldImage": "Nekopara Volumen 2.webp",
       "isUpdate": true
     },
     {
-      "_id": "68e08df59e798a708ef8c6d6",
-      "id": "AFSR-rFH",
-      "name": "Naruto Ultimate Ninja Storm 4",
-      "image": "Naruto Ultimate Ninja Storm 4.webp",
+      "_id": "68e08df59e798a708ef8c6db",
+      "id": "_Oibue1K",
+      "name": "Nekopara vol.1",
+      "image": "gikAoXMT_K.webp",
       "format": 2,
       "language": "Multi-Idioma",
       "genre": [
-        2,
-        22,
-        24,
-        65,
-        78
+        124
       ],
-      "size": "14 Gb",
+      "size": "2.3 Gb",
       "downloadMethods": [
         {
           "type": "terabox",
-          "link": "https://1024terabox.com/s/1pxbqldEweYdtAVucTtU4yg",
-          "_id": "68e08df59e798a708ef8c6d7"
+          "link": "https://1024terabox.com/s/1DBlc644q06rq0TJDLYF0Ow",
+          "_id": "68e08df59e798a708ef8c6dc"
         }
       ],
       "emulatorId": 8,
@@ -11815,7 +11979,7 @@
       "__v": 0,
       "createdAt": "2025-10-04T03:01:09.887Z",
       "updatedAt": "2026-06-12T04:32:54.344Z",
-      "oldImage": "Naruto Ultimate Ninja Storm 4.webp",
+      "oldImage": "gikAoXMT_K.webp",
       "isUpdate": true
     },
     {
@@ -11854,282 +12018,25 @@
       "isUpdate": true
     },
     {
-      "_id": "68e08df59e798a708ef8c6db",
-      "id": "_Oibue1K",
-      "name": "Nekopara vol.1",
-      "image": "gikAoXMT_K.webp",
-      "format": 2,
-      "language": "Multi-Idioma",
-      "genre": [
-        124
-      ],
-      "size": "2.3 Gb",
-      "downloadMethods": [
-        {
-          "type": "terabox",
-          "link": "https://1024terabox.com/s/1DBlc644q06rq0TJDLYF0Ow",
-          "_id": "68e08df59e798a708ef8c6dc"
-        }
-      ],
-      "emulatorId": 8,
-      "captures": [],
-      "__v": 0,
-      "createdAt": "2025-10-04T03:01:09.887Z",
-      "updatedAt": "2026-06-12T04:32:54.344Z",
-      "oldImage": "gikAoXMT_K.webp",
-      "isUpdate": true
-    },
-    {
-      "_id": "68e08df59e798a708ef8c6dd",
-      "id": "JD29BF45",
-      "name": "Nekopara Volumen 2",
-      "image": "Nekopara Volumen 2.webp",
-      "format": 2,
-      "language": "Multi-Idioma",
-      "genre": [
-        22,
-        96,
-        124,
-        125
-      ],
-      "size": "2.3 Gb",
-      "downloadMethods": [
-        {
-          "type": "terabox",
-          "link": "https://1024terabox.com/s/1k3EDJfoS3vDhAR8bwz2LtA",
-          "_id": "68e08df59e798a708ef8c6de"
-        }
-      ],
-      "emulatorId": 8,
-      "captures": [],
-      "__v": 0,
-      "createdAt": "2025-10-04T03:01:09.887Z",
-      "updatedAt": "2026-06-12T04:32:54.344Z",
-      "oldImage": "Nekopara Volumen 2.webp",
-      "isUpdate": true
-    },
-    {
-      "_id": "68e08df59e798a708ef8c6df",
-      "id": "GSIyKLKd",
-      "name": "Nekopara Volumen 3",
-      "image": "Nekopara Volumen 3.webp",
-      "format": 2,
-      "language": "Multi-Idioma",
-      "genre": [
-        22,
-        23,
-        96,
-        125
-      ],
-      "size": "2.8 Gb",
-      "downloadMethods": [
-        {
-          "type": "terabox",
-          "link": "https://1024terabox.com/s/1y37kg4Uox87xlYkHvCg6LA",
-          "_id": "68e08df59e798a708ef8c6e0"
-        }
-      ],
-      "emulatorId": 8,
-      "captures": [],
-      "__v": 0,
-      "createdAt": "2025-10-04T03:01:09.887Z",
-      "updatedAt": "2026-06-12T04:32:54.344Z",
-      "oldImage": "Nekopara Volumen 3.webp",
-      "isUpdate": true
-    },
-    {
-      "_id": "68e08df59e798a708ef8c6e1",
-      "id": "-JqbjqC5",
-      "name": "Nekopara Volumen 4",
-      "image": "Nekopara Volumen 4.webp",
-      "format": 2,
-      "language": "Multi-Idioma",
-      "genre": [
-        22,
-        23,
-        96,
-        125
-      ],
-      "size": "2.5 Gb",
-      "downloadMethods": [
-        {
-          "type": "terabox",
-          "link": "https://1024terabox.com/s/1xZV_9ponVFWcP5pdo62t8w",
-          "_id": "68e08df59e798a708ef8c6e2"
-        }
-      ],
-      "emulatorId": 8,
-      "captures": [],
-      "__v": 0,
-      "createdAt": "2025-10-04T03:01:09.887Z",
-      "updatedAt": "2026-06-12T04:32:54.344Z",
-      "oldImage": "Nekopara Volumen 4.webp",
-      "isUpdate": true
-    },
-    {
-      "_id": "68e08df59e798a708ef8c6e3",
-      "id": "ml4rNq07",
-      "name": "Neva",
-      "image": "Neva.webp",
-      "format": 2,
-      "language": "Multi-Idioma",
-      "genre": [
-        1,
-        3,
-        99,
-        55
-      ],
-      "size": "6.0 Gb",
-      "downloadMethods": [
-        {
-          "type": "terabox",
-          "link": "https://1024terabox.com/s/17qUJ2g_jws0aRzVIMaKtJQ",
-          "_id": "68e08df59e798a708ef8c6e4"
-        }
-      ],
-      "emulatorId": 8,
-      "captures": [],
-      "__v": 0,
-      "createdAt": "2025-10-04T03:01:09.887Z",
-      "updatedAt": "2026-06-12T04:32:54.344Z",
-      "oldImage": "Neva.webp",
-      "isUpdate": true
-    },
-    {
-      "_id": "68e08df59e798a708ef8c6e5",
-      "id": "Ykr7I2Cw",
-      "name": "Outlast",
-      "image": "Outlast.webp",
-      "format": 2,
-      "language": "Multi-Idioma",
-      "genre": [
-        31,
-        21,
-        8,
-        114
-      ],
-      "size": "6.1 Gb",
-      "downloadMethods": [
-        {
-          "type": "terabox",
-          "link": "https://1024terabox.com/s/1YQrepXtNT3yE8PC6Ih76Zg",
-          "_id": "68e08df59e798a708ef8c6e6"
-        }
-      ],
-      "emulatorId": 8,
-      "captures": [],
-      "__v": 0,
-      "createdAt": "2025-10-04T03:01:09.887Z",
-      "updatedAt": "2026-06-12T04:32:54.344Z",
-      "oldImage": "Outlast.webp",
-      "isUpdate": true
-    },
-    {
-      "isUpdate": false,
-      "_id": "68e08df59e798a708ef8c6e7",
-      "id": "ozcLtyhT",
-      "name": "Outlast 2",
-      "image": "Outlast 2.webp",
-      "format": 2,
-      "language": "Multi-Idioma",
-      "genre": [
-        31,
-        21,
-        8,
-        114
-      ],
-      "size": "10.4 Gb",
-      "downloadMethods": [
-        {
-          "type": "terabox",
-          "link": "https://1024terabox.com/s/1fbz_RFl99R12ZzVh5xG3gA",
-          "_id": "68e08df59e798a708ef8c6e8"
-        }
-      ],
-      "emulatorId": 8,
-      "captures": [],
-      "__v": 0,
-      "createdAt": "2025-10-04T03:01:09.887Z",
-      "updatedAt": "2026-06-12T04:32:54.344Z",
-      "oldImage": "Outlast 2.webp"
-    },
-    {
-      "_id": "68e08df59e798a708ef8c6e9",
-      "id": "Ob2KzJ-6",
-      "name": "Paper Mario The Origami King",
-      "image": "Paper Mario The Origami King.webp",
-      "format": 2,
-      "language": "Multi-Idioma",
-      "genre": [
-        3,
-        7,
-        41
-      ],
-      "size": "8.01 Gb",
-      "downloadMethods": [
-        {
-          "type": "terabox",
-          "link": "https://1024terabox.com/s/1qILiWmXgkeJYqHrUCs7UxQ",
-          "_id": "68e08df59e798a708ef8c6ea"
-        }
-      ],
-      "emulatorId": 8,
-      "captures": [],
-      "__v": 0,
-      "createdAt": "2025-10-04T03:01:09.887Z",
-      "updatedAt": "2026-06-12T04:32:54.344Z",
-      "isUpdate": true,
-      "oldImage": "Paper Mario The Origami King.webp"
-    },
-    {
-      "_id": "68e08df59e798a708ef8c6eb",
-      "id": "1lXxfmol",
-      "name": "Pikmin 1",
-      "image": "Pikmin 1.webp",
-      "format": 2,
-      "language": "Multi-Idioma",
-      "genre": [
-        3,
-        9,
-        28,
-        126
-      ],
-      "size": "1.2 Gb",
-      "downloadMethods": [
-        {
-          "type": "terabox",
-          "link": "https://1024terabox.com/s/11N7nEYHDxyrrIHIQg6-p7A",
-          "_id": "68e08df59e798a708ef8c6ec"
-        }
-      ],
-      "emulatorId": 8,
-      "captures": [],
-      "__v": 0,
-      "createdAt": "2025-10-04T03:01:09.887Z",
-      "updatedAt": "2026-06-12T04:32:54.344Z",
-      "oldImage": "Pikmin 1.webp",
-      "isUpdate": true
-    },
-    {
-      "_id": "68e08df59e798a708ef8c6ed",
-      "id": "9QsXNnds",
-      "name": "Pikmin 2 ",
-      "image": "Pikmin 2.webp",
+      "_id": "68e08df59e798a708ef8c6d6",
+      "id": "AFSR-rFH",
+      "name": "Naruto Ultimate Ninja Storm 4",
+      "image": "Naruto Ultimate Ninja Storm 4.webp",
       "format": 2,
       "language": "Multi-Idioma",
       "genre": [
         2,
-        3,
-        9,
-        28,
-        126
+        22,
+        24,
+        65,
+        78
       ],
-      "size": "1.1 Gb",
+      "size": "14 Gb",
       "downloadMethods": [
         {
           "type": "terabox",
-          "link": "https://1024terabox.com/s/1cjRkV03O7Bw7RIfyIO-uuA",
-          "_id": "68e08df59e798a708ef8c6ee"
+          "link": "https://1024terabox.com/s/1pxbqldEweYdtAVucTtU4yg",
+          "_id": "68e08df59e798a708ef8c6d7"
         }
       ],
       "emulatorId": 8,
@@ -12137,28 +12044,34 @@
       "__v": 0,
       "createdAt": "2025-10-04T03:01:09.887Z",
       "updatedAt": "2026-06-12T04:32:54.344Z",
-      "oldImage": "Pikmin 2.webp",
+      "oldImage": "Naruto Ultimate Ninja Storm 4.webp",
       "isUpdate": true
     },
     {
-      "_id": "68e08df59e798a708ef8c6ef",
-      "id": "e2IV1n03",
-      "name": "Pikmin 3 Deluxe",
-      "image": "Pikmin 3 Deluxe.webp",
+      "_id": "68e08df59e798a708ef8c6d3",
+      "id": "dLxUn-Zf",
+      "name": "Naruto Ultimate Ninja storm 3",
+      "image": "Naruto Ultimate Ninja storm 3.webp",
       "format": 2,
       "language": "Multi-Idioma",
       "genre": [
-        3,
-        9,
-        28,
-        126
+        2,
+        22,
+        24,
+        65,
+        78
       ],
-      "size": "7.01 Gb",
+      "size": "7 Gb",
       "downloadMethods": [
         {
           "type": "terabox",
-          "link": "https://1024terabox.com/s/15PaT8jtRf46wVWghQv0UEQ",
-          "_id": "68e08df59e798a708ef8c6f0"
+          "link": "https://1024terabox.com/s/15AH3BMpUhEW7OTJPwUcdOQ",
+          "_id": "68e08df59e798a708ef8c6d4"
+        },
+        {
+          "type": "actualizacion",
+          "link": "https://cuty.io/2836U3Ml",
+          "_id": "68e08df59e798a708ef8c6d5"
         }
       ],
       "emulatorId": 8,
@@ -12166,8 +12079,66 @@
       "__v": 0,
       "createdAt": "2025-10-04T03:01:09.887Z",
       "updatedAt": "2026-06-12T04:32:54.344Z",
-      "oldImage": "Pikmin 3 Deluxe.webp",
+      "oldImage": "Naruto Ultimate Ninja storm 3.webp",
       "isUpdate": true
+    },
+    {
+      "_id": "68e08df59e798a708ef8c6d1",
+      "id": "OveoK8c2",
+      "name": "Naruto Shippuden ultimate ninja Storm 2",
+      "image": "Naruto Shippuden ultimate ninja Storm 2.webp",
+      "format": 2,
+      "language": "5.0 Gb",
+      "genre": [
+        2,
+        22,
+        24,
+        65,
+        78
+      ],
+      "size": "7.8 Gb",
+      "downloadMethods": [
+        {
+          "type": "terabox",
+          "link": "https://1024terabox.com/s/1n_Es4UThzOd6H4yghbLnug",
+          "_id": "68e08df59e798a708ef8c6d2"
+        }
+      ],
+      "emulatorId": 8,
+      "captures": [],
+      "__v": 0,
+      "createdAt": "2025-10-04T03:01:09.887Z",
+      "updatedAt": "2026-06-12T04:32:54.344Z",
+      "oldImage": "Naruto Shippuden ultimate ninja Storm 2.webp",
+      "isUpdate": true
+    },
+    {
+      "isUpdate": false,
+      "_id": "68e08df59e798a708ef8c6cf",
+      "id": "xdHTEBar",
+      "name": "Naruto Shippuden ultimate ninja Storm",
+      "image": "Naruto Shippuden ultimate ninja Storm.webp",
+      "format": 2,
+      "language": "Multi-Idioma",
+      "genre": [
+        10,
+        22,
+        24
+      ],
+      "size": "4.0 Gb",
+      "downloadMethods": [
+        {
+          "type": "Mediafire",
+          "link": "https://cuty.io/EdVsnLdJdV",
+          "_id": "68e08df59e798a708ef8c6d0"
+        }
+      ],
+      "emulatorId": 8,
+      "captures": [],
+      "__v": 0,
+      "createdAt": "2025-10-04T03:01:09.887Z",
+      "updatedAt": "2026-06-12T04:32:54.344Z",
+      "oldImage": "Naruto Shippuden ultimate ninja Storm.webp"
     },
     {
       "_id": "68e08df59e798a708ef8c6f3",
@@ -12404,6 +12375,34 @@
       "isUpdate": true
     },
     {
+      "_id": "68e08df59e798a708ef8c702",
+      "id": "ossct0fn",
+      "name": "Pokemon shield",
+      "image": "Pokemon Escudo.webp",
+      "format": 2,
+      "language": "Multi-Idioma",
+      "genre": [
+        12,
+        122,
+        22
+      ],
+      "size": "13.3 Gb",
+      "downloadMethods": [
+        {
+          "type": "terabox",
+          "link": "https://1024terabox.com/s/14XS2GBxA3RePQj38wx72LA",
+          "_id": "68e08df59e798a708ef8c703"
+        }
+      ],
+      "emulatorId": 8,
+      "captures": [],
+      "__v": 0,
+      "createdAt": "2025-10-04T03:01:09.887Z",
+      "updatedAt": "2026-06-12T04:32:54.344Z",
+      "oldImage": "Pokemon Escudo.webp",
+      "isUpdate": true
+    },
+    {
       "_id": "68e08df59e798a708ef8c700",
       "id": "e6WrtOrq",
       "name": "Pokemon Mystery Dungeon Rescue Team DX ",
@@ -12609,34 +12608,6 @@
       "createdAt": "2025-10-04T03:01:09.887Z",
       "updatedAt": "2026-06-12T04:32:54.344Z",
       "oldImage": "Pikmin 4.webp",
-      "isUpdate": true
-    },
-    {
-      "_id": "68e08df59e798a708ef8c702",
-      "id": "ossct0fn",
-      "name": "Pokemon shield",
-      "image": "Pokemon Escudo.webp",
-      "format": 2,
-      "language": "Multi-Idioma",
-      "genre": [
-        12,
-        122,
-        22
-      ],
-      "size": "13.3 Gb",
-      "downloadMethods": [
-        {
-          "type": "terabox",
-          "link": "https://1024terabox.com/s/14XS2GBxA3RePQj38wx72LA",
-          "_id": "68e08df59e798a708ef8c703"
-        }
-      ],
-      "emulatorId": 8,
-      "captures": [],
-      "__v": 0,
-      "createdAt": "2025-10-04T03:01:09.887Z",
-      "updatedAt": "2026-06-12T04:32:54.344Z",
-      "oldImage": "Pokemon Escudo.webp",
       "isUpdate": true
     },
     {
@@ -12923,24 +12894,25 @@
       "oldImage": "Assassins-Creed-Chronicles-Russia .webp"
     },
     {
-      "_id": "68e08df59e798a708ef8c762",
-      "id": "C7JKOMWy",
-      "name": "Windbound",
-      "image": "Windbound.webp",
-      "format": 2,
+      "_id": "68e08df59e798a708ef8c757",
+      "id": "oNSZHl0Z",
+      "name": "TRIANGLE STRATEGY ",
+      "image": "TRIANGLE STRATEGY.webp",
+      "format": 9,
       "language": "Multi-Idioma",
       "genre": [
-        3,
-        9,
-        21,
-        107
+        28,
+        55,
+        57,
+        83,
+        144
       ],
-      "size": "1.4 Gb",
+      "size": "7.5 Gb",
       "downloadMethods": [
         {
           "type": "terabox",
-          "link": "https://1024terabox.com/s/18LJfihqjHTfRjmKZd0zchQ",
-          "_id": "68e08df59e798a708ef8c763"
+          "link": "https://1024terabox.com/s/1WYdKrn6sSMeUefPLvIcMqw",
+          "_id": "68e08df59e798a708ef8c758"
         }
       ],
       "emulatorId": 8,
@@ -12948,7 +12920,7 @@
       "__v": 0,
       "createdAt": "2025-10-04T03:01:09.891Z",
       "updatedAt": "2026-06-12T04:32:54.344Z",
-      "oldImage": "Windbound.webp",
+      "oldImage": "TRIANGLE STRATEGY.webp",
       "isUpdate": true
     },
     {
@@ -12981,93 +12953,33 @@
       "isUpdate": true
     },
     {
-      "_id": "68e08df59e798a708ef8c768",
-      "id": "GKT6YUZe",
-      "name": "XIII",
-      "image": "XIII.webp",
-      "format": 8,
+      "isUpdate": false,
+      "_id": "68e08df59e798a708ef8c76c",
+      "id": "tq2y2LLk",
+      "name": "Abiotic Factor ",
+      "image": "Abiotic Factor.webp",
+      "format": 3,
       "language": "Multi-Idioma",
       "genre": [
-        2,
-        35,
-        8,
-        142
+        21,
+        107,
+        113,
+        50
       ],
-      "size": "7.7 Gb",
+      "size": "1.6 Gb",
       "downloadMethods": [
         {
           "type": "terabox",
-          "link": "https://1024terabox.com/s/1MXv8JqRiaqJCOitx_plAgQ",
-          "_id": "68e08df59e798a708ef8c769"
+          "link": "https://1024terabox.com/s/1ZRprSx8yqj3R1NrWNY0fQw",
+          "_id": "68e08df59e798a708ef8c76d"
         }
       ],
-      "emulatorId": 8,
+      "emulatorId": 2,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:09.891Z",
       "updatedAt": "2026-06-12T04:32:54.344Z",
-      "oldImage": "XIII.webp",
-      "isUpdate": true
-    },
-    {
-      "_id": "68e08df59e798a708ef8c766",
-      "id": "cSm3YeBG",
-      "name": "Xenoverse 2 v1.26.00 (83 DLC+ Future Chapter)",
-      "image": "Xenoverse 2.webp",
-      "format": 2,
-      "language": "Multi-Idioma",
-      "genre": [
-        22,
-        24,
-        57,
-        65,
-        78
-      ],
-      "size": "15 Gb",
-      "downloadMethods": [
-        {
-          "type": "terabox",
-          "link": "https://1024terabox.com/s/1G-ZgVik_ICfLnM-hYY2YOA",
-          "_id": "68e08df59e798a708ef8c767"
-        }
-      ],
-      "emulatorId": 8,
-      "captures": [],
-      "__v": 0,
-      "createdAt": "2025-10-04T03:01:09.891Z",
-      "updatedAt": "2026-07-09T16:08:53.711Z",
-      "oldImage": "Xenoverse 2.webp",
-      "isUpdate": true,
-      "gameplayLink": ""
-    },
-    {
-      "_id": "68e08df59e798a708ef8c764",
-      "id": "32Ob4lFX",
-      "name": "Xenoblade Chronicles X Definitive Edition",
-      "image": "Xenoblade Chronicles X Definitive Edition.webp",
-      "format": 2,
-      "language": "Multi-Idioma",
-      "genre": [
-        2,
-        57,
-        127,
-        136
-      ],
-      "size": "15.0 Gb",
-      "downloadMethods": [
-        {
-          "type": "terabox",
-          "link": "https://1024terabox.com/s/1fwhQWgG2kF0DpegpLXOy8A",
-          "_id": "68e08df59e798a708ef8c765"
-        }
-      ],
-      "emulatorId": 8,
-      "captures": [],
-      "__v": 0,
-      "createdAt": "2025-10-04T03:01:09.891Z",
-      "updatedAt": "2026-06-12T04:32:54.344Z",
-      "oldImage": "Xenoblade Chronicles X Definitive Edition.webp",
-      "isUpdate": true
+      "oldImage": "Abiotic Factor.webp"
     },
     {
       "_id": "68e08df59e798a708ef8c755",
@@ -13097,94 +13009,6 @@
       "createdAt": "2025-10-04T03:01:09.891Z",
       "updatedAt": "2026-06-12T04:32:54.344Z",
       "oldImage": "Touhou Spell Carnival.webp",
-      "isUpdate": true
-    },
-    {
-      "_id": "68e08df59e798a708ef8c760",
-      "id": "cjBPpuea",
-      "name": "Wild Bastards",
-      "image": "Wild Bastards.webp",
-      "format": 9,
-      "language": "Multi-Idioma",
-      "genre": [
-        28,
-        35,
-        58,
-        50
-      ],
-      "size": "2.4 Gb",
-      "downloadMethods": [
-        {
-          "type": "terabox",
-          "link": "https://1024terabox.com/s/1LsYC-lovpFpRBLsBtkyskA",
-          "_id": "68e08df59e798a708ef8c761"
-        }
-      ],
-      "emulatorId": 8,
-      "captures": [],
-      "__v": 0,
-      "createdAt": "2025-10-04T03:01:09.891Z",
-      "updatedAt": "2026-06-12T04:32:54.344Z",
-      "oldImage": "Wild Bastards.webp",
-      "isUpdate": true
-    },
-    {
-      "_id": "68e08df59e798a708ef8c75e",
-      "id": "h0WyZDG5",
-      "name": "Virche Evermore -ErroR: Salvation",
-      "image": "Virche Evermore -ErroR: Salvation.webp",
-      "format": 8,
-      "language": "Multi-Idioma",
-      "genre": [
-        41,
-        23,
-        96,
-        140,
-        95
-      ],
-      "size": "7.2 Gb",
-      "downloadMethods": [
-        {
-          "type": "terabox",
-          "link": "https://1024terabox.com/s/1AshraMTq-DMZhcKyHWXHgA",
-          "_id": "68e08df59e798a708ef8c75f"
-        }
-      ],
-      "emulatorId": 8,
-      "captures": [],
-      "__v": 0,
-      "createdAt": "2025-10-04T03:01:09.891Z",
-      "updatedAt": "2026-06-12T04:32:54.344Z",
-      "oldImage": "Virche Evermore -ErroR: Salvation.webp",
-      "isUpdate": true
-    },
-    {
-      "_id": "68e08df59e798a708ef8c75c",
-      "id": "B6Bb5InW",
-      "name": "Virche Evermore -EpiC Lycoris",
-      "image": "Virche Evermore -EpiC Lycoris.webp",
-      "format": 2,
-      "language": "Multi-Idioma",
-      "genre": [
-        23,
-        96,
-        140,
-        95
-      ],
-      "size": "16 GB",
-      "downloadMethods": [
-        {
-          "type": "terabox",
-          "link": "https://1024terabox.com/s/1jdGd4xpogw6iDfBWVQyaJA",
-          "_id": "68e08df59e798a708ef8c75d"
-        }
-      ],
-      "emulatorId": 8,
-      "captures": [],
-      "__v": 0,
-      "createdAt": "2025-10-04T03:01:09.891Z",
-      "updatedAt": "2026-06-12T04:32:54.344Z",
-      "oldImage": "Virche Evermore -EpiC Lycoris.webp",
       "isUpdate": true
     },
     {
@@ -13223,25 +13047,24 @@
       "isUpdate": true
     },
     {
-      "_id": "68e08df59e798a708ef8c757",
-      "id": "oNSZHl0Z",
-      "name": "TRIANGLE STRATEGY ",
-      "image": "TRIANGLE STRATEGY.webp",
-      "format": 9,
+      "_id": "68e08df59e798a708ef8c75c",
+      "id": "B6Bb5InW",
+      "name": "Virche Evermore -EpiC Lycoris",
+      "image": "Virche Evermore -EpiC Lycoris.webp",
+      "format": 2,
       "language": "Multi-Idioma",
       "genre": [
-        28,
-        55,
-        57,
-        83,
-        144
+        23,
+        96,
+        140,
+        95
       ],
-      "size": "7.5 Gb",
+      "size": "16 GB",
       "downloadMethods": [
         {
           "type": "terabox",
-          "link": "https://1024terabox.com/s/1WYdKrn6sSMeUefPLvIcMqw",
-          "_id": "68e08df59e798a708ef8c758"
+          "link": "https://1024terabox.com/s/1jdGd4xpogw6iDfBWVQyaJA",
+          "_id": "68e08df59e798a708ef8c75d"
         }
       ],
       "emulatorId": 8,
@@ -13249,97 +13072,185 @@
       "__v": 0,
       "createdAt": "2025-10-04T03:01:09.891Z",
       "updatedAt": "2026-06-12T04:32:54.344Z",
-      "oldImage": "TRIANGLE STRATEGY.webp",
+      "oldImage": "Virche Evermore -EpiC Lycoris.webp",
       "isUpdate": true
     },
     {
-      "isUpdate": false,
-      "_id": "68e08df59e798a708ef8c76c",
-      "id": "tq2y2LLk",
-      "name": "Abiotic Factor ",
-      "image": "Abiotic Factor.webp",
-      "format": 3,
+      "_id": "68e08df59e798a708ef8c75e",
+      "id": "h0WyZDG5",
+      "name": "Virche Evermore -ErroR: Salvation",
+      "image": "Virche Evermore -ErroR: Salvation.webp",
+      "format": 8,
       "language": "Multi-Idioma",
       "genre": [
-        21,
-        107,
-        113,
-        50
+        41,
+        23,
+        96,
+        140,
+        95
       ],
-      "size": "1.6 Gb",
+      "size": "7.2 Gb",
       "downloadMethods": [
         {
           "type": "terabox",
-          "link": "https://1024terabox.com/s/1ZRprSx8yqj3R1NrWNY0fQw",
-          "_id": "68e08df59e798a708ef8c76d"
+          "link": "https://1024terabox.com/s/1AshraMTq-DMZhcKyHWXHgA",
+          "_id": "68e08df59e798a708ef8c75f"
         }
       ],
-      "emulatorId": 2,
+      "emulatorId": 8,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:09.891Z",
       "updatedAt": "2026-06-12T04:32:54.344Z",
-      "oldImage": "Abiotic Factor.webp"
+      "oldImage": "Virche Evermore -ErroR: Salvation.webp",
+      "isUpdate": true
     },
     {
-      "isUpdate": false,
-      "_id": "68e08df59e798a708ef8c78e",
-      "id": "N3keaVAF",
-      "name": "Batman Arkham City ",
-      "image": "Batman Arkham City.webp",
-      "format": 3,
+      "_id": "68e08df59e798a708ef8c762",
+      "id": "C7JKOMWy",
+      "name": "Windbound",
+      "image": "Windbound.webp",
+      "format": 2,
       "language": "Multi-Idioma",
       "genre": [
-        2,
         3,
-        8,
-        12,
-        45
+        9,
+        21,
+        107
       ],
-      "size": "16.2 Gb",
+      "size": "1.4 Gb",
       "downloadMethods": [
         {
           "type": "terabox",
-          "link": "https://1024terabox.com/s/16OUDbYpi9OmpskmNNFkmzQ",
-          "_id": "68e08df59e798a708ef8c78f"
+          "link": "https://1024terabox.com/s/18LJfihqjHTfRjmKZd0zchQ",
+          "_id": "68e08df59e798a708ef8c763"
         }
       ],
-      "emulatorId": 2,
+      "emulatorId": 8,
       "captures": [],
       "__v": 0,
-      "createdAt": "2025-10-04T03:01:09.892Z",
-      "updatedAt": "2026-06-12T04:32:54.345Z",
-      "oldImage": "Batman Arkham City.webp"
+      "createdAt": "2025-10-04T03:01:09.891Z",
+      "updatedAt": "2026-06-12T04:32:54.344Z",
+      "oldImage": "Windbound.webp",
+      "isUpdate": true
     },
     {
-      "isUpdate": false,
-      "_id": "68e08df59e798a708ef8c794",
-      "id": "P68MNAWw",
-      "name": "Batman The Enemy Within ",
-      "image": "Batman The Enemy Within .webp",
-      "format": 3,
+      "_id": "68e08df59e798a708ef8c764",
+      "id": "32Ob4lFX",
+      "name": "Xenoblade Chronicles X Definitive Edition",
+      "image": "Xenoblade Chronicles X Definitive Edition.webp",
+      "format": 2,
       "language": "Multi-Idioma",
       "genre": [
         2,
-        3,
-        8,
-        12,
-        45
+        57,
+        127,
+        136
       ],
-      "size": "34.9 Gb",
+      "size": "15.0 Gb",
       "downloadMethods": [
         {
           "type": "terabox",
-          "link": "https://1024terabox.com/s/16M2Iv0xAE8yNN7tYZsVXag",
-          "_id": "68e08df59e798a708ef8c795"
+          "link": "https://1024terabox.com/s/1fwhQWgG2kF0DpegpLXOy8A",
+          "_id": "68e08df59e798a708ef8c765"
         }
       ],
-      "emulatorId": 2,
+      "emulatorId": 8,
       "captures": [],
       "__v": 0,
-      "createdAt": "2025-10-04T03:01:09.892Z",
-      "updatedAt": "2026-06-12T04:32:54.345Z",
-      "oldImage": "Batman The Enemy Within .webp"
+      "createdAt": "2025-10-04T03:01:09.891Z",
+      "updatedAt": "2026-06-12T04:32:54.344Z",
+      "oldImage": "Xenoblade Chronicles X Definitive Edition.webp",
+      "isUpdate": true
+    },
+    {
+      "_id": "68e08df59e798a708ef8c766",
+      "id": "cSm3YeBG",
+      "name": "Xenoverse 2 v1.26.00 (83 DLC+ Future Chapter)",
+      "image": "Xenoverse 2.webp",
+      "format": 2,
+      "language": "Multi-Idioma",
+      "genre": [
+        22,
+        24,
+        57,
+        65,
+        78
+      ],
+      "size": "15 Gb",
+      "downloadMethods": [
+        {
+          "type": "terabox",
+          "link": "https://1024terabox.com/s/1G-ZgVik_ICfLnM-hYY2YOA",
+          "_id": "68e08df59e798a708ef8c767"
+        }
+      ],
+      "emulatorId": 8,
+      "captures": [],
+      "__v": 0,
+      "createdAt": "2025-10-04T03:01:09.891Z",
+      "updatedAt": "2026-07-09T16:08:53.711Z",
+      "oldImage": "Xenoverse 2.webp",
+      "isUpdate": true,
+      "gameplayLink": ""
+    },
+    {
+      "_id": "68e08df59e798a708ef8c768",
+      "id": "GKT6YUZe",
+      "name": "XIII",
+      "image": "XIII.webp",
+      "format": 8,
+      "language": "Multi-Idioma",
+      "genre": [
+        2,
+        35,
+        8,
+        142
+      ],
+      "size": "7.7 Gb",
+      "downloadMethods": [
+        {
+          "type": "terabox",
+          "link": "https://1024terabox.com/s/1MXv8JqRiaqJCOitx_plAgQ",
+          "_id": "68e08df59e798a708ef8c769"
+        }
+      ],
+      "emulatorId": 8,
+      "captures": [],
+      "__v": 0,
+      "createdAt": "2025-10-04T03:01:09.891Z",
+      "updatedAt": "2026-06-12T04:32:54.344Z",
+      "oldImage": "XIII.webp",
+      "isUpdate": true
+    },
+    {
+      "_id": "68e08df59e798a708ef8c760",
+      "id": "cjBPpuea",
+      "name": "Wild Bastards",
+      "image": "Wild Bastards.webp",
+      "format": 9,
+      "language": "Multi-Idioma",
+      "genre": [
+        28,
+        35,
+        58,
+        50
+      ],
+      "size": "2.4 Gb",
+      "downloadMethods": [
+        {
+          "type": "terabox",
+          "link": "https://1024terabox.com/s/1LsYC-lovpFpRBLsBtkyskA",
+          "_id": "68e08df59e798a708ef8c761"
+        }
+      ],
+      "emulatorId": 8,
+      "captures": [],
+      "__v": 0,
+      "createdAt": "2025-10-04T03:01:09.891Z",
+      "updatedAt": "2026-06-12T04:32:54.344Z",
+      "oldImage": "Wild Bastards.webp",
+      "isUpdate": true
     },
     {
       "isUpdate": false,
@@ -13373,6 +13284,36 @@
     },
     {
       "isUpdate": false,
+      "_id": "68e08df59e798a708ef8c794",
+      "id": "P68MNAWw",
+      "name": "Batman The Enemy Within ",
+      "image": "Batman The Enemy Within .webp",
+      "format": 3,
+      "language": "Multi-Idioma",
+      "genre": [
+        2,
+        3,
+        8,
+        12,
+        45
+      ],
+      "size": "34.9 Gb",
+      "downloadMethods": [
+        {
+          "type": "terabox",
+          "link": "https://1024terabox.com/s/16M2Iv0xAE8yNN7tYZsVXag",
+          "_id": "68e08df59e798a708ef8c795"
+        }
+      ],
+      "emulatorId": 2,
+      "captures": [],
+      "__v": 0,
+      "createdAt": "2025-10-04T03:01:09.892Z",
+      "updatedAt": "2026-06-12T04:32:54.345Z",
+      "oldImage": "Batman The Enemy Within .webp"
+    },
+    {
+      "isUpdate": false,
       "_id": "68e08df59e798a708ef8c790",
       "id": "wzTqK0gR",
       "name": "Batman Arkham Knight ",
@@ -13400,6 +13341,63 @@
       "createdAt": "2025-10-04T03:01:09.892Z",
       "updatedAt": "2026-06-12T04:32:54.345Z",
       "oldImage": "Batman Arkham Knight .webp"
+    },
+    {
+      "isUpdate": false,
+      "_id": "68e08df59e798a708ef8c78e",
+      "id": "N3keaVAF",
+      "name": "Batman Arkham City ",
+      "image": "Batman Arkham City.webp",
+      "format": 3,
+      "language": "Multi-Idioma",
+      "genre": [
+        2,
+        3,
+        8,
+        12,
+        45
+      ],
+      "size": "16.2 Gb",
+      "downloadMethods": [
+        {
+          "type": "terabox",
+          "link": "https://1024terabox.com/s/16OUDbYpi9OmpskmNNFkmzQ",
+          "_id": "68e08df59e798a708ef8c78f"
+        }
+      ],
+      "emulatorId": 2,
+      "captures": [],
+      "__v": 0,
+      "createdAt": "2025-10-04T03:01:09.892Z",
+      "updatedAt": "2026-06-12T04:32:54.345Z",
+      "oldImage": "Batman Arkham City.webp"
+    },
+    {
+      "isUpdate": false,
+      "_id": "68e08df59e798a708ef8c78c",
+      "id": "JidwcSBR",
+      "name": "Barony v4.3.1",
+      "image": "LzIAbFEmZR.webp",
+      "format": 3,
+      "language": "Multi-Idioma",
+      "genre": [
+        16,
+        41
+      ],
+      "size": "643 Mb",
+      "downloadMethods": [
+        {
+          "type": "Terabox",
+          "link": "ttps://1024terabox.com/s/1Dp30oB56RENsCw5k7qOopA",
+          "_id": "68e08df59e798a708ef8c78d"
+        }
+      ],
+      "emulatorId": 2,
+      "captures": [],
+      "__v": 0,
+      "createdAt": "2025-10-04T03:01:09.892Z",
+      "updatedAt": "2026-06-12T04:32:54.345Z",
+      "oldImage": "LzIAbFEmZR.webp"
     },
     {
       "_id": "68e08df59e798a708ef8c78a",
@@ -13517,30 +13515,85 @@
     },
     {
       "isUpdate": false,
-      "_id": "68e08df59e798a708ef8c78c",
-      "id": "JidwcSBR",
-      "name": "Barony v4.3.1",
-      "image": "LzIAbFEmZR.webp",
+      "_id": "68e08df69e798a708ef8c7c7",
+      "id": "MueosqFw",
+      "name": "Day Z",
+      "image": "Day Z.webp",
       "format": 3,
       "language": "Multi-Idioma",
       "genre": [
-        16,
-        41
+        21,
+        31
       ],
-      "size": "643 Mb",
+      "size": "19.7 Gb",
       "downloadMethods": [
         {
           "type": "Terabox",
-          "link": "ttps://1024terabox.com/s/1Dp30oB56RENsCw5k7qOopA",
-          "_id": "68e08df59e798a708ef8c78d"
+          "link": "https://1024terabox.com/s/1s3ggNcP4-EpOr_X5mCRL6w",
+          "_id": "68e08df69e798a708ef8c7c8"
         }
       ],
       "emulatorId": 2,
       "captures": [],
       "__v": 0,
-      "createdAt": "2025-10-04T03:01:09.892Z",
+      "createdAt": "2025-10-04T03:01:10.635Z",
       "updatedAt": "2026-06-12T04:32:54.345Z",
-      "oldImage": "LzIAbFEmZR.webp"
+      "oldImage": "Day Z.webp"
+    },
+    {
+      "_id": "68e08df69e798a708ef8c7b9",
+      "id": "J7JLzopc",
+      "name": "Cataclismo",
+      "image": "uTwVzRjOBO.webp",
+      "format": 3,
+      "language": "Multi-Idioma",
+      "genre": [
+        28,
+        41
+      ],
+      "size": "2.4 Gb",
+      "downloadMethods": [
+        {
+          "type": "terabox",
+          "link": "https://terabox.com/s/1-QzK9aiXilgoWHSEISbFKw",
+          "_id": "68e08df69e798a708ef8c7ba"
+        }
+      ],
+      "emulatorId": 2,
+      "captures": [],
+      "__v": 0,
+      "createdAt": "2025-10-04T03:01:10.635Z",
+      "updatedAt": "2026-06-12T04:32:54.345Z",
+      "isUpdate": true,
+      "oldImage": "uTwVzRjOBO.webp"
+    },
+    {
+      "isUpdate": false,
+      "_id": "68e08df69e798a708ef8c7c9",
+      "id": "qu2y1ejx",
+      "name": "Dead Rising ",
+      "image": "Dead Rising.webp",
+      "format": 3,
+      "language": "Multi-Idioma",
+      "genre": [
+        2,
+        14,
+        21
+      ],
+      "size": "8.0 Gb",
+      "downloadMethods": [
+        {
+          "type": "Terabox",
+          "link": "https://1024terabox.com/s/1bCXYi6xYqGb9t7GJPkEUTg",
+          "_id": "68e08df69e798a708ef8c7ca"
+        }
+      ],
+      "emulatorId": 2,
+      "captures": [],
+      "__v": 0,
+      "createdAt": "2025-10-04T03:01:10.635Z",
+      "updatedAt": "2026-06-12T04:32:54.345Z",
+      "oldImage": "Dead Rising.webp"
     },
     {
       "_id": "68e08df69e798a708ef8c7cb",
@@ -13571,25 +13624,23 @@
       "oldImage": "Dead Space .webp"
     },
     {
-      "isUpdate": false,
-      "_id": "68e08df69e798a708ef8c7db",
-      "id": "0pEIkPrt",
-      "name": "Devil May Cry 5 ",
-      "image": "Devil May Cry 5.webp",
+      "_id": "68e08df69e798a708ef8c7cd",
+      "id": "Xs043bzC",
+      "name": "Dead Space 2",
+      "image": "Dead Space 2.webp",
       "format": 3,
       "language": "Multi-Idioma",
       "genre": [
         2,
-        3,
-        27,
-        117
+        14,
+        31
       ],
-      "size": "42.9 Gb",
+      "size": "6.7 Gb",
       "downloadMethods": [
         {
           "type": "terabox",
-          "link": "https://1024terabox.com/s/1jXNfyZUadqaL0wmK_le3yQ",
-          "_id": "68e08df69e798a708ef8c7dc"
+          "link": "https://1024terabox.com/s/1fPn_-rQKTIhGP9ev4E_Icw",
+          "_id": "68e08df69e798a708ef8c7ce"
         }
       ],
       "emulatorId": 2,
@@ -13597,7 +13648,148 @@
       "__v": 0,
       "createdAt": "2025-10-04T03:01:10.635Z",
       "updatedAt": "2026-06-12T04:32:54.345Z",
-      "oldImage": "Devil May Cry 5.webp"
+      "isUpdate": true,
+      "oldImage": "Dead Space 2.webp"
+    },
+    {
+      "isUpdate": false,
+      "_id": "68e08df69e798a708ef8c7cf",
+      "id": "GrtAs9Kx",
+      "name": "Dead Space 3",
+      "image": "Dead Space 3.webp",
+      "format": 3,
+      "language": "Multi-Idioma",
+      "genre": [
+        2,
+        14,
+        31
+      ],
+      "size": "8.7 Gb",
+      "downloadMethods": [
+        {
+          "type": "Terabox",
+          "link": "https://1024terabox.com/s/1TkJZtFfhmKKVz6t8frejsg",
+          "_id": "68e08df69e798a708ef8c7d0"
+        }
+      ],
+      "emulatorId": 2,
+      "captures": [],
+      "__v": 0,
+      "createdAt": "2025-10-04T03:01:10.635Z",
+      "updatedAt": "2026-06-12T04:32:54.345Z",
+      "oldImage": "Dead Space 3.webp"
+    },
+    {
+      "isUpdate": false,
+      "_id": "68e08df69e798a708ef8c7d1",
+      "id": "A2I3i89X",
+      "name": "Deadpool",
+      "image": "Deadpool.webp",
+      "format": 3,
+      "language": "Multi-Idioma",
+      "genre": [
+        2,
+        3,
+        27,
+        54
+      ],
+      "size": "6.0 Gb",
+      "downloadMethods": [
+        {
+          "type": "terabox",
+          "link": "https://1024terabox.com/s/1l8RawxKYWMVsV2ZT3V9_rQ",
+          "_id": "68e08df69e798a708ef8c7d2"
+        }
+      ],
+      "emulatorId": 2,
+      "captures": [],
+      "__v": 0,
+      "createdAt": "2025-10-04T03:01:10.635Z",
+      "updatedAt": "2026-06-12T04:32:54.345Z",
+      "oldImage": "Deadpool.webp"
+    },
+    {
+      "_id": "68e08df69e798a708ef8c7d3",
+      "id": "XaWPU2Nf",
+      "name": "Death Must Die v0.8.1",
+      "image": "p_qe44UsF2.webp",
+      "format": 3,
+      "language": "Multi-Idioma",
+      "genre": [
+        16,
+        36
+      ],
+      "size": "527.0 Mb",
+      "downloadMethods": [
+        {
+          "type": "terabox",
+          "link": "https://1024terabox.com/s/1JMJ-crsPU3cXwfZ0xOrTtg",
+          "_id": "68e08df69e798a708ef8c7d4"
+        }
+      ],
+      "emulatorId": 2,
+      "captures": [],
+      "__v": 0,
+      "createdAt": "2025-10-04T03:01:10.635Z",
+      "updatedAt": "2026-06-12T04:32:54.345Z",
+      "isUpdate": true,
+      "oldImage": "p_qe44UsF2.webp"
+    },
+    {
+      "_id": "68e08df69e798a708ef8c7d5",
+      "id": "FgNI4fN6",
+      "name": "Definitely Not Fried Chicken",
+      "image": "Definitely Not Fried Chicken.webp",
+      "format": 3,
+      "language": "Multi-Idioma",
+      "genre": [
+        19,
+        40
+      ],
+      "size": "462 Mb",
+      "downloadMethods": [
+        {
+          "type": "terabox",
+          "link": "https://1024terabox.com/s/18GR9KzE_QPSltc00WIisLg",
+          "_id": "68e08df69e798a708ef8c7d6"
+        }
+      ],
+      "emulatorId": 2,
+      "captures": [],
+      "__v": 0,
+      "createdAt": "2025-10-04T03:01:10.635Z",
+      "updatedAt": "2026-06-12T04:32:54.345Z",
+      "isUpdate": true,
+      "oldImage": "Definitely Not Fried Chicken.webp"
+    },
+    {
+      "isUpdate": false,
+      "_id": "68e08df69e798a708ef8c7d7",
+      "id": "a3hNal6i",
+      "name": "Devil May Cry 3",
+      "image": "Devil May Cry 3.webp",
+      "format": 3,
+      "language": "Multi-Idioma",
+      "genre": [
+        2,
+        27,
+        117,
+        3
+      ],
+      "size": "3.4 Gb",
+      "downloadMethods": [
+        {
+          "type": "terabox",
+          "link": "https://1024terabox.com/s/18nPvNCqKILizvIxi1UJP7A",
+          "_id": "68e08df69e798a708ef8c7d8"
+        }
+      ],
+      "emulatorId": 2,
+      "captures": [],
+      "__v": 0,
+      "createdAt": "2025-10-04T03:01:10.635Z",
+      "updatedAt": "2026-06-12T04:32:54.345Z",
+      "oldImage": "Devil May Cry 3.webp"
     },
     {
       "isUpdate": false,
@@ -13630,107 +13822,24 @@
     },
     {
       "isUpdate": false,
-      "_id": "68e08df69e798a708ef8c7d7",
-      "id": "a3hNal6i",
-      "name": "Devil May Cry 3",
-      "image": "Devil May Cry 3.webp",
-      "format": 3,
-      "language": "Multi-Idioma",
-      "genre": [
-        2,
-        27,
-        117,
-        3
-      ],
-      "size": "3.4 Gb",
-      "downloadMethods": [
-        {
-          "type": "terabox",
-          "link": "https://1024terabox.com/s/18nPvNCqKILizvIxi1UJP7A",
-          "_id": "68e08df69e798a708ef8c7d8"
-        }
-      ],
-      "emulatorId": 2,
-      "captures": [],
-      "__v": 0,
-      "createdAt": "2025-10-04T03:01:10.635Z",
-      "updatedAt": "2026-06-12T04:32:54.345Z",
-      "oldImage": "Devil May Cry 3.webp"
-    },
-    {
-      "_id": "68e08df69e798a708ef8c7d5",
-      "id": "FgNI4fN6",
-      "name": "Definitely Not Fried Chicken",
-      "image": "Definitely Not Fried Chicken.webp",
-      "format": 3,
-      "language": "Multi-Idioma",
-      "genre": [
-        19,
-        40
-      ],
-      "size": "462 Mb",
-      "downloadMethods": [
-        {
-          "type": "terabox",
-          "link": "https://1024terabox.com/s/18GR9KzE_QPSltc00WIisLg",
-          "_id": "68e08df69e798a708ef8c7d6"
-        }
-      ],
-      "emulatorId": 2,
-      "captures": [],
-      "__v": 0,
-      "createdAt": "2025-10-04T03:01:10.635Z",
-      "updatedAt": "2026-06-12T04:32:54.345Z",
-      "isUpdate": true,
-      "oldImage": "Definitely Not Fried Chicken.webp"
-    },
-    {
-      "_id": "68e08df69e798a708ef8c7d3",
-      "id": "XaWPU2Nf",
-      "name": "Death Must Die v0.8.1",
-      "image": "p_qe44UsF2.webp",
-      "format": 3,
-      "language": "Multi-Idioma",
-      "genre": [
-        16,
-        36
-      ],
-      "size": "527.0 Mb",
-      "downloadMethods": [
-        {
-          "type": "terabox",
-          "link": "https://1024terabox.com/s/1JMJ-crsPU3cXwfZ0xOrTtg",
-          "_id": "68e08df69e798a708ef8c7d4"
-        }
-      ],
-      "emulatorId": 2,
-      "captures": [],
-      "__v": 0,
-      "createdAt": "2025-10-04T03:01:10.635Z",
-      "updatedAt": "2026-06-12T04:32:54.345Z",
-      "isUpdate": true,
-      "oldImage": "p_qe44UsF2.webp"
-    },
-    {
-      "isUpdate": false,
-      "_id": "68e08df69e798a708ef8c7d1",
-      "id": "A2I3i89X",
-      "name": "Deadpool",
-      "image": "Deadpool.webp",
+      "_id": "68e08df69e798a708ef8c7db",
+      "id": "0pEIkPrt",
+      "name": "Devil May Cry 5 ",
+      "image": "Devil May Cry 5.webp",
       "format": 3,
       "language": "Multi-Idioma",
       "genre": [
         2,
         3,
         27,
-        54
+        117
       ],
-      "size": "6.0 Gb",
+      "size": "42.9 Gb",
       "downloadMethods": [
         {
           "type": "terabox",
-          "link": "https://1024terabox.com/s/1l8RawxKYWMVsV2ZT3V9_rQ",
-          "_id": "68e08df69e798a708ef8c7d2"
+          "link": "https://1024terabox.com/s/1jXNfyZUadqaL0wmK_le3yQ",
+          "_id": "68e08df69e798a708ef8c7dc"
         }
       ],
       "emulatorId": 2,
@@ -13738,146 +13847,7 @@
       "__v": 0,
       "createdAt": "2025-10-04T03:01:10.635Z",
       "updatedAt": "2026-06-12T04:32:54.345Z",
-      "oldImage": "Deadpool.webp"
-    },
-    {
-      "isUpdate": false,
-      "_id": "68e08df69e798a708ef8c7cf",
-      "id": "GrtAs9Kx",
-      "name": "Dead Space 3",
-      "image": "Dead Space 3.webp",
-      "format": 3,
-      "language": "Multi-Idioma",
-      "genre": [
-        2,
-        14,
-        31
-      ],
-      "size": "8.7 Gb",
-      "downloadMethods": [
-        {
-          "type": "Terabox",
-          "link": "https://1024terabox.com/s/1TkJZtFfhmKKVz6t8frejsg",
-          "_id": "68e08df69e798a708ef8c7d0"
-        }
-      ],
-      "emulatorId": 2,
-      "captures": [],
-      "__v": 0,
-      "createdAt": "2025-10-04T03:01:10.635Z",
-      "updatedAt": "2026-06-12T04:32:54.345Z",
-      "oldImage": "Dead Space 3.webp"
-    },
-    {
-      "_id": "68e08df69e798a708ef8c7cd",
-      "id": "Xs043bzC",
-      "name": "Dead Space 2",
-      "image": "Dead Space 2.webp",
-      "format": 3,
-      "language": "Multi-Idioma",
-      "genre": [
-        2,
-        14,
-        31
-      ],
-      "size": "6.7 Gb",
-      "downloadMethods": [
-        {
-          "type": "terabox",
-          "link": "https://1024terabox.com/s/1fPn_-rQKTIhGP9ev4E_Icw",
-          "_id": "68e08df69e798a708ef8c7ce"
-        }
-      ],
-      "emulatorId": 2,
-      "captures": [],
-      "__v": 0,
-      "createdAt": "2025-10-04T03:01:10.635Z",
-      "updatedAt": "2026-06-12T04:32:54.345Z",
-      "isUpdate": true,
-      "oldImage": "Dead Space 2.webp"
-    },
-    {
-      "isUpdate": false,
-      "_id": "68e08df69e798a708ef8c7c9",
-      "id": "qu2y1ejx",
-      "name": "Dead Rising ",
-      "image": "Dead Rising.webp",
-      "format": 3,
-      "language": "Multi-Idioma",
-      "genre": [
-        2,
-        14,
-        21
-      ],
-      "size": "8.0 Gb",
-      "downloadMethods": [
-        {
-          "type": "Terabox",
-          "link": "https://1024terabox.com/s/1bCXYi6xYqGb9t7GJPkEUTg",
-          "_id": "68e08df69e798a708ef8c7ca"
-        }
-      ],
-      "emulatorId": 2,
-      "captures": [],
-      "__v": 0,
-      "createdAt": "2025-10-04T03:01:10.635Z",
-      "updatedAt": "2026-06-12T04:32:54.345Z",
-      "oldImage": "Dead Rising.webp"
-    },
-    {
-      "_id": "68e08df69e798a708ef8c7bf",
-      "id": "jSlz9PnO",
-      "name": "Crossing Souls",
-      "image": "Crossing Souls.webp",
-      "format": 3,
-      "language": "Multi-Idioma",
-      "genre": [
-        3,
-        7,
-        32
-      ],
-      "size": "920 Mb",
-      "downloadMethods": [
-        {
-          "type": "terabox",
-          "link": "https://terabox.com/s/17j9RbzoDgvh3gcK28QFH-A",
-          "_id": "68e08df69e798a708ef8c7c0"
-        }
-      ],
-      "emulatorId": 2,
-      "captures": [],
-      "__v": 0,
-      "createdAt": "2025-10-04T03:01:10.635Z",
-      "updatedAt": "2026-06-12T04:32:54.345Z",
-      "isUpdate": true,
-      "oldImage": "Crossing Souls.webp"
-    },
-    {
-      "isUpdate": false,
-      "_id": "68e08df69e798a708ef8c7c7",
-      "id": "MueosqFw",
-      "name": "Day Z",
-      "image": "Day Z.webp",
-      "format": 3,
-      "language": "Multi-Idioma",
-      "genre": [
-        21,
-        31
-      ],
-      "size": "19.7 Gb",
-      "downloadMethods": [
-        {
-          "type": "Terabox",
-          "link": "https://1024terabox.com/s/1s3ggNcP4-EpOr_X5mCRL6w",
-          "_id": "68e08df69e798a708ef8c7c8"
-        }
-      ],
-      "emulatorId": 2,
-      "captures": [],
-      "__v": 0,
-      "createdAt": "2025-10-04T03:01:10.635Z",
-      "updatedAt": "2026-06-12T04:32:54.345Z",
-      "oldImage": "Day Z.webp"
+      "oldImage": "Devil May Cry 5.webp"
     },
     {
       "isUpdate": false,
@@ -14523,6 +14493,33 @@
     },
     {
       "isUpdate": false,
+      "_id": "68e08df69e798a708ef8c7ad",
+      "id": "KIciMSRh",
+      "name": "Call Of Duty Ghosts ",
+      "image": "Call Of Duty Ghosts .webp",
+      "format": 3,
+      "language": "Multi-Idioma",
+      "genre": [
+        2,
+        11
+      ],
+      "size": "30.6 Gb",
+      "downloadMethods": [
+        {
+          "type": "Terabox",
+          "link": "https://1024terabox.com/s/1rByx32Us-KQKAp-I8BoB6A",
+          "_id": "68e08df69e798a708ef8c7ae"
+        }
+      ],
+      "emulatorId": 2,
+      "captures": [],
+      "__v": 0,
+      "createdAt": "2025-10-04T03:01:10.635Z",
+      "updatedAt": "2026-06-12T04:32:54.345Z",
+      "oldImage": "Call Of Duty Ghosts .webp"
+    },
+    {
+      "isUpdate": false,
       "_id": "68e08df69e798a708ef8c7af",
       "id": "ps0RGXbb",
       "name": "Call Of Duty Modern Warfare ",
@@ -14603,33 +14600,6 @@
       "oldImage": "Call Of Duty Modern Warfare 3 bunble.webp"
     },
     {
-      "_id": "68e08df69e798a708ef8c7c5",
-      "id": "i0Wl4-ig",
-      "name": "DAVE THE DIVER ",
-      "image": "DAVE THE DIVER.webp",
-      "format": 3,
-      "language": "Multi-Idioma",
-      "genre": [
-        3,
-        39
-      ],
-      "size": "3.1 Gb",
-      "downloadMethods": [
-        {
-          "type": "terabox",
-          "link": "https://1024terabox.com/s/1mvO2uxBivclyAjOtK-eX2Q",
-          "_id": "68e08df69e798a708ef8c7c6"
-        }
-      ],
-      "emulatorId": 2,
-      "captures": [],
-      "__v": 0,
-      "createdAt": "2025-10-04T03:01:10.635Z",
-      "updatedAt": "2026-06-12T04:32:54.345Z",
-      "isUpdate": true,
-      "oldImage": "DAVE THE DIVER.webp"
-    },
-    {
       "isUpdate": false,
       "_id": "68e08df69e798a708ef8c7b5",
       "id": "6cAToSLm",
@@ -14682,33 +14652,6 @@
       "updatedAt": "2026-06-12T04:32:54.345Z",
       "isUpdate": true,
       "oldImage": "Card Shark.webp"
-    },
-    {
-      "_id": "68e08df69e798a708ef8c7b9",
-      "id": "J7JLzopc",
-      "name": "Cataclismo",
-      "image": "uTwVzRjOBO.webp",
-      "format": 3,
-      "language": "Multi-Idioma",
-      "genre": [
-        28,
-        41
-      ],
-      "size": "2.4 Gb",
-      "downloadMethods": [
-        {
-          "type": "terabox",
-          "link": "https://terabox.com/s/1-QzK9aiXilgoWHSEISbFKw",
-          "_id": "68e08df69e798a708ef8c7ba"
-        }
-      ],
-      "emulatorId": 2,
-      "captures": [],
-      "__v": 0,
-      "createdAt": "2025-10-04T03:01:10.635Z",
-      "updatedAt": "2026-06-12T04:32:54.345Z",
-      "isUpdate": true,
-      "oldImage": "uTwVzRjOBO.webp"
     },
     {
       "_id": "68e08df69e798a708ef8c7bb",
@@ -14765,6 +14708,34 @@
       "oldImage": "Cities Skylines Deluxe Edition.webp"
     },
     {
+      "_id": "68e08df69e798a708ef8c7bf",
+      "id": "jSlz9PnO",
+      "name": "Crossing Souls",
+      "image": "Crossing Souls.webp",
+      "format": 3,
+      "language": "Multi-Idioma",
+      "genre": [
+        3,
+        7,
+        32
+      ],
+      "size": "920 Mb",
+      "downloadMethods": [
+        {
+          "type": "terabox",
+          "link": "https://terabox.com/s/17j9RbzoDgvh3gcK28QFH-A",
+          "_id": "68e08df69e798a708ef8c7c0"
+        }
+      ],
+      "emulatorId": 2,
+      "captures": [],
+      "__v": 0,
+      "createdAt": "2025-10-04T03:01:10.635Z",
+      "updatedAt": "2026-06-12T04:32:54.345Z",
+      "isUpdate": true,
+      "oldImage": "Crossing Souls.webp"
+    },
+    {
       "_id": "68e08df69e798a708ef8c7c1",
       "id": "Lq37QdxC",
       "name": "Crusader Kings 3",
@@ -14792,23 +14763,22 @@
       "oldImage": "uMMJqDPvuh.webp"
     },
     {
-      "isUpdate": false,
-      "_id": "68e08df69e798a708ef8c7ad",
-      "id": "KIciMSRh",
-      "name": "Call Of Duty Ghosts ",
-      "image": "Call Of Duty Ghosts .webp",
+      "_id": "68e08df69e798a708ef8c7c5",
+      "id": "i0Wl4-ig",
+      "name": "DAVE THE DIVER ",
+      "image": "DAVE THE DIVER.webp",
       "format": 3,
       "language": "Multi-Idioma",
       "genre": [
-        2,
-        11
+        3,
+        39
       ],
-      "size": "30.6 Gb",
+      "size": "3.1 Gb",
       "downloadMethods": [
         {
-          "type": "Terabox",
-          "link": "https://1024terabox.com/s/1rByx32Us-KQKAp-I8BoB6A",
-          "_id": "68e08df69e798a708ef8c7ae"
+          "type": "terabox",
+          "link": "https://1024terabox.com/s/1mvO2uxBivclyAjOtK-eX2Q",
+          "_id": "68e08df69e798a708ef8c7c6"
         }
       ],
       "emulatorId": 2,
@@ -14816,35 +14786,8 @@
       "__v": 0,
       "createdAt": "2025-10-04T03:01:10.635Z",
       "updatedAt": "2026-06-12T04:32:54.345Z",
-      "oldImage": "Call Of Duty Ghosts .webp"
-    },
-    {
-      "_id": "68e08df69e798a708ef8c7f5",
-      "id": "dR5ytbtp",
-      "name": "Fabledom",
-      "image": "Fabledom.webp",
-      "format": 3,
-      "language": "Multi-Idioma",
-      "genre": [
-        19,
-        28,
-        40
-      ],
-      "size": "1.6 Gb",
-      "downloadMethods": [
-        {
-          "type": "terabox",
-          "link": "https://1024terabox.com/s/1lwtlEWp_WH3bBOHmlGKXKg",
-          "_id": "68e08df69e798a708ef8c7f6"
-        }
-      ],
-      "emulatorId": 2,
-      "captures": [],
-      "__v": 0,
-      "createdAt": "2025-10-04T03:01:10.636Z",
-      "updatedAt": "2026-06-12T04:32:54.345Z",
       "isUpdate": true,
-      "oldImage": "Fabledom.webp"
+      "oldImage": "DAVE THE DIVER.webp"
     },
     {
       "_id": "68e08df69e798a708ef8c7f9",
@@ -14873,6 +14816,34 @@
       "updatedAt": "2026-06-12T04:32:54.345Z",
       "isUpdate": true,
       "oldImage": "Fallout 1.webp"
+    },
+    {
+      "_id": "68e08df69e798a708ef8c7f5",
+      "id": "dR5ytbtp",
+      "name": "Fabledom",
+      "image": "Fabledom.webp",
+      "format": 3,
+      "language": "Multi-Idioma",
+      "genre": [
+        19,
+        28,
+        40
+      ],
+      "size": "1.6 Gb",
+      "downloadMethods": [
+        {
+          "type": "terabox",
+          "link": "https://1024terabox.com/s/1lwtlEWp_WH3bBOHmlGKXKg",
+          "_id": "68e08df69e798a708ef8c7f6"
+        }
+      ],
+      "emulatorId": 2,
+      "captures": [],
+      "__v": 0,
+      "createdAt": "2025-10-04T03:01:10.636Z",
+      "updatedAt": "2026-06-12T04:32:54.345Z",
+      "isUpdate": true,
+      "oldImage": "Fabledom.webp"
     },
     {
       "isUpdate": false,
@@ -14905,23 +14876,23 @@
     },
     {
       "isUpdate": false,
-      "_id": "68e08df69e798a708ef8c801",
-      "id": "K_G0S93v",
-      "name": "Finding Paradise",
-      "image": "bzpuFouX3-.webp",
+      "_id": "68e08df69e798a708ef8c81b",
+      "id": "5Ztkm0_z",
+      "name": "Grand Theft auto 5 [ GTA 5 , GTA V ]",
+      "image": "1764008300082-a560edef.webp",
       "format": 3,
       "language": "Multi-Idioma",
       "genre": [
-        3,
-        23,
-        34
+        2,
+        12,
+        39
       ],
-      "size": "334 Mb",
+      "size": "72 Gb",
       "downloadMethods": [
         {
-          "type": "Terabox",
-          "link": "https://1024terabox.com/s/1MIBaJBR_9RIIM88ACq-QFQ",
-          "_id": "68e08df69e798a708ef8c802"
+          "type": "terabox",
+          "link": "https://terabox.com/s/1-vbi4sDrrMNSSY3TPzLdpA",
+          "_id": "68e08df69e798a708ef8c81c"
         }
       ],
       "emulatorId": 2,
@@ -14929,7 +14900,37 @@
       "__v": 0,
       "createdAt": "2025-10-04T03:01:10.637Z",
       "updatedAt": "2026-06-12T04:32:54.345Z",
-      "oldImage": "bzpuFouX3-.webp"
+      "oldImage": "1764008300082-a560edef.webp",
+      "gameplayLink": "https://youtu.be/QkkoHAzjnUs?si=vr4yqzJvdRZn4YzY"
+    },
+    {
+      "_id": "68e08df69e798a708ef8c823",
+      "id": "G4Sc93og",
+      "name": "Grand Theft Auto Vice City [ GTA Vice City ]",
+      "image": "Grand Theft Auto Vice City.webp",
+      "format": 3,
+      "language": "Multi-Idioma",
+      "genre": [
+        2,
+        12,
+        39
+      ],
+      "size": "9.4 Gb",
+      "downloadMethods": [
+        {
+          "type": "terabox",
+          "link": "https://1024terabox.com/s/1-Ifv_Z5GnfmJn0pDUD8u-g",
+          "_id": "68e08df69e798a708ef8c824"
+        }
+      ],
+      "emulatorId": 2,
+      "captures": [],
+      "__v": 0,
+      "createdAt": "2025-10-04T03:01:10.637Z",
+      "updatedAt": "2026-06-12T04:32:54.345Z",
+      "isUpdate": false,
+      "oldImage": "Grand Theft Auto Vice City.webp",
+      "gameplayLink": ""
     },
     {
       "_id": "68e08df69e798a708ef8c821",
@@ -15016,64 +15017,6 @@
       "createdAt": "2025-10-04T03:01:10.637Z",
       "updatedAt": "2026-06-12T04:32:54.345Z",
       "oldImage": "CKPD9foI5F.webp",
-      "gameplayLink": "https://youtu.be/QkkoHAzjnUs?si=vr4yqzJvdRZn4YzY"
-    },
-    {
-      "_id": "68e08df69e798a708ef8c823",
-      "id": "G4Sc93og",
-      "name": "Grand Theft Auto Vice City [ GTA Vice City ]",
-      "image": "Grand Theft Auto Vice City.webp",
-      "format": 3,
-      "language": "Multi-Idioma",
-      "genre": [
-        2,
-        12,
-        39
-      ],
-      "size": "9.4 Gb",
-      "downloadMethods": [
-        {
-          "type": "terabox",
-          "link": "https://1024terabox.com/s/1-Ifv_Z5GnfmJn0pDUD8u-g",
-          "_id": "68e08df69e798a708ef8c824"
-        }
-      ],
-      "emulatorId": 2,
-      "captures": [],
-      "__v": 0,
-      "createdAt": "2025-10-04T03:01:10.637Z",
-      "updatedAt": "2026-06-12T04:32:54.345Z",
-      "isUpdate": false,
-      "oldImage": "Grand Theft Auto Vice City.webp",
-      "gameplayLink": ""
-    },
-    {
-      "isUpdate": false,
-      "_id": "68e08df69e798a708ef8c81b",
-      "id": "5Ztkm0_z",
-      "name": "Grand Theft auto 5 [ GTA 5 , GTA V ]",
-      "image": "1764008300082-a560edef.webp",
-      "format": 3,
-      "language": "Multi-Idioma",
-      "genre": [
-        2,
-        12,
-        39
-      ],
-      "size": "72 Gb",
-      "downloadMethods": [
-        {
-          "type": "terabox",
-          "link": "https://terabox.com/s/1-vbi4sDrrMNSSY3TPzLdpA",
-          "_id": "68e08df69e798a708ef8c81c"
-        }
-      ],
-      "emulatorId": 2,
-      "captures": [],
-      "__v": 0,
-      "createdAt": "2025-10-04T03:01:10.637Z",
-      "updatedAt": "2026-06-12T04:32:54.345Z",
-      "oldImage": "1764008300082-a560edef.webp",
       "gameplayLink": "https://youtu.be/QkkoHAzjnUs?si=vr4yqzJvdRZn4YzY"
     },
     {
@@ -15217,33 +15160,6 @@
       "oldImage": "Gibbon Beyond The Trees.webp"
     },
     {
-      "_id": "68e08df69e798a708ef8c80d",
-      "id": "58M9JL8I",
-      "name": "From Glory To Goo",
-      "image": "From Glory To Goo.webp",
-      "format": 3,
-      "language": "Multi-Idioma",
-      "genre": [
-        28,
-        39
-      ],
-      "size": "197 Mb",
-      "downloadMethods": [
-        {
-          "type": "terabox",
-          "link": "https://1024terabox.com/s/1MDZjgaEKIY0KWVbw43KEuA",
-          "_id": "68e08df69e798a708ef8c80e"
-        }
-      ],
-      "emulatorId": 2,
-      "captures": [],
-      "__v": 0,
-      "createdAt": "2025-10-04T03:01:10.637Z",
-      "updatedAt": "2026-06-12T04:32:54.345Z",
-      "isUpdate": true,
-      "oldImage": "From Glory To Goo.webp"
-    },
-    {
       "isUpdate": false,
       "_id": "68e08df69e798a708ef8c80f",
       "id": "czRaFfIW",
@@ -15271,6 +15187,34 @@
       "createdAt": "2025-10-04T03:01:10.637Z",
       "updatedAt": "2026-06-12T04:32:54.345Z",
       "oldImage": "Geometry Dash .webp"
+    },
+    {
+      "_id": "68e08df69e798a708ef8c80b",
+      "id": "wCHzTamN",
+      "name": "Foundation",
+      "image": "Foundation.webp",
+      "format": 3,
+      "language": "Multi-Idioma",
+      "genre": [
+        19,
+        28,
+        40
+      ],
+      "size": "2.5 Gb",
+      "downloadMethods": [
+        {
+          "type": "terabox",
+          "link": "https://1024terabox.com/s/1utFHze5d-GvN8GkqyoCrFg",
+          "_id": "68e08df69e798a708ef8c80c"
+        }
+      ],
+      "emulatorId": 2,
+      "captures": [],
+      "__v": 0,
+      "createdAt": "2025-10-04T03:01:10.637Z",
+      "updatedAt": "2026-06-12T04:32:54.345Z",
+      "isUpdate": true,
+      "oldImage": "Foundation.webp"
     },
     {
       "_id": "68e08df69e798a708ef8c7fb",
@@ -15356,6 +15300,61 @@
       "updatedAt": "2026-06-12T04:32:54.345Z",
       "isUpdate": true,
       "oldImage": "Fallout New Vegas.webp"
+    },
+    {
+      "isUpdate": false,
+      "_id": "68e08df69e798a708ef8c801",
+      "id": "K_G0S93v",
+      "name": "Finding Paradise",
+      "image": "bzpuFouX3-.webp",
+      "format": 3,
+      "language": "Multi-Idioma",
+      "genre": [
+        3,
+        23,
+        34
+      ],
+      "size": "334 Mb",
+      "downloadMethods": [
+        {
+          "type": "Terabox",
+          "link": "https://1024terabox.com/s/1MIBaJBR_9RIIM88ACq-QFQ",
+          "_id": "68e08df69e798a708ef8c802"
+        }
+      ],
+      "emulatorId": 2,
+      "captures": [],
+      "__v": 0,
+      "createdAt": "2025-10-04T03:01:10.637Z",
+      "updatedAt": "2026-06-12T04:32:54.345Z",
+      "oldImage": "bzpuFouX3-.webp"
+    },
+    {
+      "_id": "68e08df69e798a708ef8c80d",
+      "id": "58M9JL8I",
+      "name": "From Glory To Goo",
+      "image": "From Glory To Goo.webp",
+      "format": 3,
+      "language": "Multi-Idioma",
+      "genre": [
+        28,
+        39
+      ],
+      "size": "197 Mb",
+      "downloadMethods": [
+        {
+          "type": "terabox",
+          "link": "https://1024terabox.com/s/1MDZjgaEKIY0KWVbw43KEuA",
+          "_id": "68e08df69e798a708ef8c80e"
+        }
+      ],
+      "emulatorId": 2,
+      "captures": [],
+      "__v": 0,
+      "createdAt": "2025-10-04T03:01:10.637Z",
+      "updatedAt": "2026-06-12T04:32:54.345Z",
+      "isUpdate": true,
+      "oldImage": "From Glory To Goo.webp"
     },
     {
       "isUpdate": false,
@@ -15470,63 +15469,6 @@
       "createdAt": "2025-10-04T03:01:10.637Z",
       "updatedAt": "2026-06-12T04:32:54.345Z",
       "oldImage": "Fnaf sister location.webp"
-    },
-    {
-      "_id": "68e08df69e798a708ef8c80b",
-      "id": "wCHzTamN",
-      "name": "Foundation",
-      "image": "Foundation.webp",
-      "format": 3,
-      "language": "Multi-Idioma",
-      "genre": [
-        19,
-        28,
-        40
-      ],
-      "size": "2.5 Gb",
-      "downloadMethods": [
-        {
-          "type": "terabox",
-          "link": "https://1024terabox.com/s/1utFHze5d-GvN8GkqyoCrFg",
-          "_id": "68e08df69e798a708ef8c80c"
-        }
-      ],
-      "emulatorId": 2,
-      "captures": [],
-      "__v": 0,
-      "createdAt": "2025-10-04T03:01:10.637Z",
-      "updatedAt": "2026-06-12T04:32:54.345Z",
-      "isUpdate": true,
-      "oldImage": "Foundation.webp"
-    },
-    {
-      "_id": "68e08df69e798a708ef8c851",
-      "id": "6TU82Flq",
-      "name": "Lego Batman 3 Beyond Gotham ",
-      "image": "Lego Batman 3 Beyond Gotham.webp",
-      "format": 3,
-      "language": "Multi-Idioma",
-      "genre": [
-        3,
-        7,
-        44,
-        45
-      ],
-      "size": "8.0 Gb",
-      "downloadMethods": [
-        {
-          "type": "terabox",
-          "link": "https://1024terabox.com/s/1SrUQoj8WHQMXQvNMkRyU1g",
-          "_id": "68e08df69e798a708ef8c852"
-        }
-      ],
-      "emulatorId": 2,
-      "captures": [],
-      "__v": 0,
-      "createdAt": "2025-10-04T03:01:10.638Z",
-      "updatedAt": "2026-06-12T04:32:54.345Z",
-      "isUpdate": true,
-      "oldImage": "Lego Batman 3 Beyond Gotham.webp"
     },
     {
       "isUpdate": false,
@@ -15670,34 +15612,6 @@
       "oldImage": "Left 4 Dead 1.webp"
     },
     {
-      "_id": "68e08df69e798a708ef8c841",
-      "id": "XxJ0kcsN",
-      "name": "Intravenous 2",
-      "image": "Intravenous 2.webp",
-      "format": 3,
-      "language": "Multi-Idioma",
-      "genre": [
-        2,
-        8,
-        11
-      ],
-      "size": "1.7 Gb",
-      "downloadMethods": [
-        {
-          "type": "terabox",
-          "link": "https://1024terabox.com/s/1frn9qA4AJbLGGZh-PmUAng",
-          "_id": "68e08df69e798a708ef8c842"
-        }
-      ],
-      "emulatorId": 2,
-      "captures": [],
-      "__v": 0,
-      "createdAt": "2025-10-04T03:01:10.638Z",
-      "updatedAt": "2026-06-12T04:32:54.345Z",
-      "isUpdate": true,
-      "oldImage": "Intravenous 2.webp"
-    },
-    {
       "_id": "68e08df69e798a708ef8c84d",
       "id": "WZhxe600",
       "name": "Left 4 Dead 2 [ Todos los Mapas ]",
@@ -15753,6 +15667,35 @@
       "updatedAt": "2026-06-12T04:32:54.345Z",
       "isUpdate": true,
       "oldImage": "Lego Batman 2 Dc Super Heroes.webp"
+    },
+    {
+      "_id": "68e08df69e798a708ef8c851",
+      "id": "6TU82Flq",
+      "name": "Lego Batman 3 Beyond Gotham ",
+      "image": "Lego Batman 3 Beyond Gotham.webp",
+      "format": 3,
+      "language": "Multi-Idioma",
+      "genre": [
+        3,
+        7,
+        44,
+        45
+      ],
+      "size": "8.0 Gb",
+      "downloadMethods": [
+        {
+          "type": "terabox",
+          "link": "https://1024terabox.com/s/1SrUQoj8WHQMXQvNMkRyU1g",
+          "_id": "68e08df69e798a708ef8c852"
+        }
+      ],
+      "emulatorId": 2,
+      "captures": [],
+      "__v": 0,
+      "createdAt": "2025-10-04T03:01:10.638Z",
+      "updatedAt": "2026-06-12T04:32:54.345Z",
+      "isUpdate": true,
+      "oldImage": "Lego Batman 3 Beyond Gotham.webp"
     },
     {
       "isUpdate": false,
@@ -15925,23 +15868,23 @@
       "oldImage": "Manhunt 2.webp"
     },
     {
-      "_id": "68e08df69e798a708ef8c83d",
-      "id": "lpt2sQvJ",
-      "name": "Huntdown",
-      "image": "Huntdown.webp",
+      "_id": "68e08df69e798a708ef8c833",
+      "id": "cqQDnJmN",
+      "name": "Hero Siege",
+      "image": "Hero Siege.webp",
       "format": 3,
       "language": "Multi-Idioma",
       "genre": [
-        2,
-        32,
-        43
+        16,
+        27,
+        41
       ],
-      "size": "421 Mb",
+      "size": "2.4 Gb",
       "downloadMethods": [
         {
           "type": "terabox",
-          "link": "https://1024terabox.com/s/1EviW3d8mLy7SQ2vGgs3ZAA",
-          "_id": "68e08df69e798a708ef8c83e"
+          "link": "https://1024terabox.com/s/1Pd-mt6eYT9DyEmMMHlZeWw",
+          "_id": "68e08df69e798a708ef8c834"
         }
       ],
       "emulatorId": 2,
@@ -15949,8 +15892,8 @@
       "__v": 0,
       "createdAt": "2025-10-04T03:01:10.638Z",
       "updatedAt": "2026-06-12T04:32:54.345Z",
-      "oldImage": "Huntdown.webp",
-      "isUpdate": true
+      "isUpdate": true,
+      "oldImage": "Hero Siege.webp"
     },
     {
       "_id": "68e08df69e798a708ef8c83f",
@@ -16146,23 +16089,25 @@
       "oldImage": "Heavenly Bodies Cleanup dlc Edition.webp"
     },
     {
-      "_id": "68e08df69e798a708ef8c833",
-      "id": "cqQDnJmN",
-      "name": "Hero Siege",
-      "image": "Hero Siege.webp",
+      "isUpdate": false,
+      "_id": "68e08df69e798a708ef8c831",
+      "id": "h8fcFB8E",
+      "name": "Help Wanted ",
+      "image": "Help Wanted .webp",
       "format": 3,
       "language": "Multi-Idioma",
       "genre": [
-        16,
-        27,
-        41
+        3,
+        31,
+        21,
+        50
       ],
-      "size": "2.4 Gb",
+      "size": "10.7 Gb",
       "downloadMethods": [
         {
           "type": "terabox",
-          "link": "https://1024terabox.com/s/1Pd-mt6eYT9DyEmMMHlZeWw",
-          "_id": "68e08df69e798a708ef8c834"
+          "link": "https://1024terabox.com/s/1rAPFBRQRQKBQ5oBfZD5XRQ",
+          "_id": "68e08df69e798a708ef8c832"
         }
       ],
       "emulatorId": 2,
@@ -16170,8 +16115,7 @@
       "__v": 0,
       "createdAt": "2025-10-04T03:01:10.638Z",
       "updatedAt": "2026-06-12T04:32:54.345Z",
-      "isUpdate": true,
-      "oldImage": "Hero Siege.webp"
+      "oldImage": "Help Wanted .webp"
     },
     {
       "_id": "68e08df69e798a708ef8c835",
@@ -16285,25 +16229,23 @@
       "isUpdate": true
     },
     {
-      "isUpdate": false,
-      "_id": "68e08df69e798a708ef8c831",
-      "id": "h8fcFB8E",
-      "name": "Help Wanted ",
-      "image": "Help Wanted .webp",
+      "_id": "68e08df69e798a708ef8c83d",
+      "id": "lpt2sQvJ",
+      "name": "Huntdown",
+      "image": "Huntdown.webp",
       "format": 3,
       "language": "Multi-Idioma",
       "genre": [
-        3,
-        31,
-        21,
-        50
+        2,
+        32,
+        43
       ],
-      "size": "10.7 Gb",
+      "size": "421 Mb",
       "downloadMethods": [
         {
           "type": "terabox",
-          "link": "https://1024terabox.com/s/1rAPFBRQRQKBQ5oBfZD5XRQ",
-          "_id": "68e08df69e798a708ef8c832"
+          "link": "https://1024terabox.com/s/1EviW3d8mLy7SQ2vGgs3ZAA",
+          "_id": "68e08df69e798a708ef8c83e"
         }
       ],
       "emulatorId": 2,
@@ -16311,7 +16253,36 @@
       "__v": 0,
       "createdAt": "2025-10-04T03:01:10.638Z",
       "updatedAt": "2026-06-12T04:32:54.345Z",
-      "oldImage": "Help Wanted .webp"
+      "oldImage": "Huntdown.webp",
+      "isUpdate": true
+    },
+    {
+      "_id": "68e08df69e798a708ef8c841",
+      "id": "XxJ0kcsN",
+      "name": "Intravenous 2",
+      "image": "Intravenous 2.webp",
+      "format": 3,
+      "language": "Multi-Idioma",
+      "genre": [
+        2,
+        8,
+        11
+      ],
+      "size": "1.7 Gb",
+      "downloadMethods": [
+        {
+          "type": "terabox",
+          "link": "https://1024terabox.com/s/1frn9qA4AJbLGGZh-PmUAng",
+          "_id": "68e08df69e798a708ef8c842"
+        }
+      ],
+      "emulatorId": 2,
+      "captures": [],
+      "__v": 0,
+      "createdAt": "2025-10-04T03:01:10.638Z",
+      "updatedAt": "2026-06-12T04:32:54.345Z",
+      "isUpdate": true,
+      "oldImage": "Intravenous 2.webp"
     },
     {
       "_id": "68e08df79e798a708ef8c860",
@@ -16340,61 +16311,6 @@
       "updatedAt": "2026-06-12T04:32:54.345Z",
       "isUpdate": true,
       "oldImage": "Manhunt Collection 1&2.webp"
-    },
-    {
-      "_id": "68e08df79e798a708ef8c868",
-      "id": "vz4lVdLX",
-      "name": "Mind Over Magic",
-      "image": "Mind Over Magic.webp",
-      "format": 3,
-      "language": "Multi-Idioma",
-      "genre": [
-        19,
-        28,
-        40
-      ],
-      "size": "2.3 Gb",
-      "downloadMethods": [
-        {
-          "type": "terabox",
-          "link": "https://1024terabox.com/s/1fHOxPlNrsKnclyLcmEARrg",
-          "_id": "68e08df79e798a708ef8c869"
-        }
-      ],
-      "emulatorId": 2,
-      "captures": [],
-      "__v": 0,
-      "createdAt": "2025-10-04T03:01:11.292Z",
-      "updatedAt": "2026-06-12T04:32:54.345Z",
-      "isUpdate": true,
-      "oldImage": "Mind Over Magic.webp"
-    },
-    {
-      "isUpdate": false,
-      "_id": "68e08df79e798a708ef8c866",
-      "id": "WitqA4DJ",
-      "name": "MechaBellum",
-      "image": "MechaBellum.webp",
-      "format": 3,
-      "language": "Multi-Idioma",
-      "genre": [
-        2,
-        28
-      ],
-      "size": "5.1 Gb",
-      "downloadMethods": [
-        {
-          "type": "Terabox",
-          "link": "https://1024terabox.com/s/1aKJnDp1n-9-9KNYO_a_gPg",
-          "_id": "68e08df79e798a708ef8c867"
-        }
-      ],
-      "emulatorId": 2,
-      "captures": [],
-      "__v": 0,
-      "createdAt": "2025-10-04T03:01:11.292Z",
-      "updatedAt": "2026-06-12T04:32:54.345Z",
-      "oldImage": "MechaBellum.webp"
     },
     {
       "_id": "68e08df79e798a708ef8c864",
@@ -16426,250 +16342,77 @@
     },
     {
       "isUpdate": false,
-      "_id": "68e08df79e798a708ef8c896",
-      "id": "1zgoqTrI",
-      "name": "Planet Crafter ",
-      "image": "Planet Crafter.webp",
+      "_id": "68e08df79e798a708ef8c866",
+      "id": "WitqA4DJ",
+      "name": "MechaBellum",
+      "image": "MechaBellum.webp",
       "format": 3,
       "language": "Multi-Idioma",
       "genre": [
-        9,
-        21,
-        64,
-        50
-      ],
-      "size": "2.4 Gb",
-      "downloadMethods": [
-        {
-          "type": "terabox",
-          "link": "https://1024terabox.com/s/1Hh1HCR-bNokuEsGs_QSqSQ",
-          "_id": "68e08df79e798a708ef8c897"
-        }
-      ],
-      "emulatorId": 2,
-      "captures": [],
-      "__v": 0,
-      "createdAt": "2025-10-04T03:01:11.293Z",
-      "updatedAt": "2026-06-12T04:32:54.345Z",
-      "oldImage": "Planet Crafter.webp"
-    },
-    {
-      "_id": "68e08df79e798a708ef8c89a",
-      "id": "DgohfHWa",
-      "name": "Portal 2",
-      "image": "Portal 2.webp",
-      "format": 3,
-      "language": "Multi-Idioma",
-      "genre": [
-        3,
-        49,
-        50
-      ],
-      "size": "15.0 Gb",
-      "downloadMethods": [
-        {
-          "type": "terabox",
-          "link": "https://1024terabox.com/s/1-ts2_hgc_APHFPO9rQ7YIg",
-          "_id": "68e08df79e798a708ef8c89b"
-        }
-      ],
-      "emulatorId": 2,
-      "captures": [],
-      "__v": 0,
-      "createdAt": "2025-10-04T03:01:11.293Z",
-      "updatedAt": "2026-06-12T04:32:54.345Z",
-      "oldImage": "Portal 2.webp",
-      "isUpdate": true
-    },
-    {
-      "_id": "68e08df79e798a708ef8c89c",
-      "id": "oYBjrkpI",
-      "name": "Post Trauma",
-      "image": "KiywKuVlif.webp",
-      "format": 3,
-      "language": "ULTI-IDIOMA",
-      "genre": [
-        14,
-        20,
-        31
-      ],
-      "size": "10.0 Gb",
-      "downloadMethods": [
-        {
-          "type": "terabox",
-          "link": "https://1024terabox.com/s/1RGj7VjEGYJTbz575FZ9gzw",
-          "_id": "68e08df79e798a708ef8c89d"
-        }
-      ],
-      "emulatorId": 2,
-      "captures": [],
-      "__v": 0,
-      "createdAt": "2025-10-04T03:01:11.293Z",
-      "updatedAt": "2026-06-12T04:32:54.345Z",
-      "oldImage": "KiywKuVlif.webp",
-      "isUpdate": true
-    },
-    {
-      "_id": "68e08df79e798a708ef8c89e",
-      "id": "CrW9J-QP",
-      "name": "Project Hospital",
-      "image": "jFimIa2UgD.webp",
-      "format": 3,
-      "language": "Multi-Idioma",
-      "genre": [
-        40,
-        19,
+        2,
         28
       ],
-      "size": "213 Mb",
-      "downloadMethods": [
-        {
-          "type": "terabox",
-          "link": "https://1024terabox.com/s/14pi-Bo0lluGHQjy-9sjbZQ",
-          "_id": "68e08df79e798a708ef8c89f"
-        }
-      ],
-      "emulatorId": 2,
-      "captures": [],
-      "__v": 0,
-      "createdAt": "2025-10-04T03:01:11.293Z",
-      "updatedAt": "2026-06-12T04:32:54.345Z",
-      "oldImage": "jFimIa2UgD.webp",
-      "isUpdate": true
-    },
-    {
-      "isUpdate": false,
-      "_id": "68e08df79e798a708ef8c8a0",
-      "id": "TER9vN94",
-      "name": "Project Zomboid v42.7.0",
-      "image": "Project Zomboid v42.4.1.webp",
-      "format": 3,
-      "language": "Multi-Idioma",
-      "genre": [
-        14,
-        21
-      ],
-      "size": "5.8 Gb",
+      "size": "5.1 Gb",
       "downloadMethods": [
         {
           "type": "Terabox",
-          "link": "https://1024terabox.com/s/1r0Mep5CdHUsz2GXCSb8LxA",
-          "_id": "68e08df79e798a708ef8c8a1"
+          "link": "https://1024terabox.com/s/1aKJnDp1n-9-9KNYO_a_gPg",
+          "_id": "68e08df79e798a708ef8c867"
         }
       ],
       "emulatorId": 2,
       "captures": [],
       "__v": 0,
-      "createdAt": "2025-10-04T03:01:11.293Z",
+      "createdAt": "2025-10-04T03:01:11.292Z",
       "updatedAt": "2026-06-12T04:32:54.345Z",
-      "oldImage": "Project Zomboid v42.4.1.webp"
+      "oldImage": "MechaBellum.webp"
     },
     {
-      "_id": "68e08df79e798a708ef8c8a2",
-      "id": "SIVOhqb2",
-      "name": "Promise Mascot Agency",
-      "image": "Promise Mascot Agency.webp",
+      "_id": "68e08df79e798a708ef8c868",
+      "id": "vz4lVdLX",
+      "name": "Mind Over Magic",
+      "image": "Mind Over Magic.webp",
       "format": 3,
       "language": "Multi-Idioma",
       "genre": [
-        22,
-        40,
         19,
-        12
+        28,
+        40
       ],
-      "size": "5.5 Gb",
+      "size": "2.3 Gb",
       "downloadMethods": [
         {
           "type": "terabox",
-          "link": "https://1024terabox.com/s/1wVMBI0dA6JIXfVMr_OTEzA",
-          "_id": "68e08df79e798a708ef8c8a3"
+          "link": "https://1024terabox.com/s/1fHOxPlNrsKnclyLcmEARrg",
+          "_id": "68e08df79e798a708ef8c869"
         }
       ],
       "emulatorId": 2,
       "captures": [],
       "__v": 0,
-      "createdAt": "2025-10-04T03:01:11.293Z",
+      "createdAt": "2025-10-04T03:01:11.292Z",
       "updatedAt": "2026-06-12T04:32:54.345Z",
-      "oldImage": "Promise Mascot Agency.webp",
-      "isUpdate": true
+      "isUpdate": true,
+      "oldImage": "Mind Over Magic.webp"
     },
     {
-      "_id": "68e08df79e798a708ef8c8a4",
-      "id": "9Nz5zX2x",
-      "name": "Pushing it! Together - Sisyphus Co-op",
-      "image": "Pushing it! Together - Sisyphus Co-op.webp",
+      "_id": "68e08df79e798a708ef8c8ac",
+      "id": "cTjWAFuj",
+      "name": "Rayman Legends ",
+      "image": "Rayman Legends.webp",
       "format": 3,
       "language": "Multi-Idioma",
       "genre": [
-        17,
         1,
-        52,
-        53
-      ],
-      "size": "1.4 gb",
-      "downloadMethods": [
-        {
-          "type": "terabox",
-          "link": "https://1024terabox.com/s/1kZFkcU0o7_KbR7EVImYhNg",
-          "_id": "68e08df79e798a708ef8c8a5"
-        }
-      ],
-      "emulatorId": 2,
-      "captures": [],
-      "__v": 0,
-      "createdAt": "2025-10-04T03:01:11.293Z",
-      "updatedAt": "2026-06-12T04:32:54.345Z",
-      "oldImage": "Pushing it! Together - Sisyphus Co-op.webp",
-      "isUpdate": true
-    },
-    {
-      "isUpdate": false,
-      "_id": "68e08df79e798a708ef8c8a6",
-      "id": "6qAbRjJW",
-      "name": "R.E.P.O 1.0.2 [REPO]",
-      "image": "repo.webp",
-      "format": 3,
-      "language": "Multi-Idioma",
-      "genre": [
-        31,
-        21,
-        113,
-        115
-      ],
-      "size": "375.0 Mb",
-      "downloadMethods": [
-        {
-          "type": "terabox",
-          "link": "https://1024terabox.com/s/1QpC8xESTiaSfUvaeZSTMeQ",
-          "_id": "68e08df79e798a708ef8c8a7"
-        }
-      ],
-      "emulatorId": 2,
-      "captures": [],
-      "__v": 0,
-      "createdAt": "2025-10-04T03:01:11.293Z",
-      "updatedAt": "2026-06-12T04:32:54.345Z",
-      "oldImage": "repo.webp"
-    },
-    {
-      "_id": "68e08df79e798a708ef8c8a8",
-      "id": "5RZAukSX",
-      "name": "Rain On Your Parade ",
-      "image": "Rain On Your Parade.webp",
-      "format": 3,
-      "language": "Multi-Idioma",
-      "genre": [
         3,
-        39,
-        49,
-        54
+        32
       ],
-      "size": "314 MB",
+      "size": "4.0 Gb",
       "downloadMethods": [
         {
           "type": "terabox",
-          "link": "https://1024terabox.com/s/1N3LN4HJHPSW5pvo-ggHMXw",
-          "_id": "68e08df79e798a708ef8c8a9"
+          "link": "https://1024terabox.com/s/1jREBirUGqzukuu2YakbLpQ",
+          "_id": "68e08df79e798a708ef8c8ad"
         }
       ],
       "emulatorId": 2,
@@ -16677,7 +16420,7 @@
       "__v": 0,
       "createdAt": "2025-10-04T03:01:11.293Z",
       "updatedAt": "2026-06-12T04:32:54.345Z",
-      "oldImage": "Rain On Your Parade.webp",
+      "oldImage": "Rayman Legends.webp",
       "isUpdate": true
     },
     {
@@ -16710,23 +16453,24 @@
       "isUpdate": true
     },
     {
-      "_id": "68e08df79e798a708ef8c8ac",
-      "id": "cTjWAFuj",
-      "name": "Rayman Legends ",
-      "image": "Rayman Legends.webp",
+      "_id": "68e08df79e798a708ef8c8a8",
+      "id": "5RZAukSX",
+      "name": "Rain On Your Parade ",
+      "image": "Rain On Your Parade.webp",
       "format": 3,
       "language": "Multi-Idioma",
       "genre": [
-        1,
         3,
-        32
+        39,
+        49,
+        54
       ],
-      "size": "4.0 Gb",
+      "size": "314 MB",
       "downloadMethods": [
         {
           "type": "terabox",
-          "link": "https://1024terabox.com/s/1jREBirUGqzukuu2YakbLpQ",
-          "_id": "68e08df79e798a708ef8c8ad"
+          "link": "https://1024terabox.com/s/1N3LN4HJHPSW5pvo-ggHMXw",
+          "_id": "68e08df79e798a708ef8c8a9"
         }
       ],
       "emulatorId": 2,
@@ -16734,7 +16478,234 @@
       "__v": 0,
       "createdAt": "2025-10-04T03:01:11.293Z",
       "updatedAt": "2026-06-12T04:32:54.345Z",
-      "oldImage": "Rayman Legends.webp",
+      "oldImage": "Rain On Your Parade.webp",
+      "isUpdate": true
+    },
+    {
+      "isUpdate": false,
+      "_id": "68e08df79e798a708ef8c8a6",
+      "id": "6qAbRjJW",
+      "name": "R.E.P.O 1.0.2 [REPO]",
+      "image": "repo.webp",
+      "format": 3,
+      "language": "Multi-Idioma",
+      "genre": [
+        31,
+        21,
+        113,
+        115
+      ],
+      "size": "375.0 Mb",
+      "downloadMethods": [
+        {
+          "type": "terabox",
+          "link": "https://1024terabox.com/s/1QpC8xESTiaSfUvaeZSTMeQ",
+          "_id": "68e08df79e798a708ef8c8a7"
+        }
+      ],
+      "emulatorId": 2,
+      "captures": [],
+      "__v": 0,
+      "createdAt": "2025-10-04T03:01:11.293Z",
+      "updatedAt": "2026-06-12T04:32:54.345Z",
+      "oldImage": "repo.webp"
+    },
+    {
+      "_id": "68e08df79e798a708ef8c8a4",
+      "id": "9Nz5zX2x",
+      "name": "Pushing it! Together - Sisyphus Co-op",
+      "image": "Pushing it! Together - Sisyphus Co-op.webp",
+      "format": 3,
+      "language": "Multi-Idioma",
+      "genre": [
+        17,
+        1,
+        52,
+        53
+      ],
+      "size": "1.4 gb",
+      "downloadMethods": [
+        {
+          "type": "terabox",
+          "link": "https://1024terabox.com/s/1kZFkcU0o7_KbR7EVImYhNg",
+          "_id": "68e08df79e798a708ef8c8a5"
+        }
+      ],
+      "emulatorId": 2,
+      "captures": [],
+      "__v": 0,
+      "createdAt": "2025-10-04T03:01:11.293Z",
+      "updatedAt": "2026-06-12T04:32:54.345Z",
+      "oldImage": "Pushing it! Together - Sisyphus Co-op.webp",
+      "isUpdate": true
+    },
+    {
+      "_id": "68e08df79e798a708ef8c8a2",
+      "id": "SIVOhqb2",
+      "name": "Promise Mascot Agency",
+      "image": "Promise Mascot Agency.webp",
+      "format": 3,
+      "language": "Multi-Idioma",
+      "genre": [
+        22,
+        40,
+        19,
+        12
+      ],
+      "size": "5.5 Gb",
+      "downloadMethods": [
+        {
+          "type": "terabox",
+          "link": "https://1024terabox.com/s/1wVMBI0dA6JIXfVMr_OTEzA",
+          "_id": "68e08df79e798a708ef8c8a3"
+        }
+      ],
+      "emulatorId": 2,
+      "captures": [],
+      "__v": 0,
+      "createdAt": "2025-10-04T03:01:11.293Z",
+      "updatedAt": "2026-06-12T04:32:54.345Z",
+      "oldImage": "Promise Mascot Agency.webp",
+      "isUpdate": true
+    },
+    {
+      "isUpdate": false,
+      "_id": "68e08df79e798a708ef8c896",
+      "id": "1zgoqTrI",
+      "name": "Planet Crafter ",
+      "image": "Planet Crafter.webp",
+      "format": 3,
+      "language": "Multi-Idioma",
+      "genre": [
+        9,
+        21,
+        64,
+        50
+      ],
+      "size": "2.4 Gb",
+      "downloadMethods": [
+        {
+          "type": "terabox",
+          "link": "https://1024terabox.com/s/1Hh1HCR-bNokuEsGs_QSqSQ",
+          "_id": "68e08df79e798a708ef8c897"
+        }
+      ],
+      "emulatorId": 2,
+      "captures": [],
+      "__v": 0,
+      "createdAt": "2025-10-04T03:01:11.293Z",
+      "updatedAt": "2026-06-12T04:32:54.345Z",
+      "oldImage": "Planet Crafter.webp"
+    },
+    {
+      "isUpdate": false,
+      "_id": "68e08df79e798a708ef8c8a0",
+      "id": "TER9vN94",
+      "name": "Project Zomboid v42.7.0",
+      "image": "Project Zomboid v42.4.1.webp",
+      "format": 3,
+      "language": "Multi-Idioma",
+      "genre": [
+        14,
+        21
+      ],
+      "size": "5.8 Gb",
+      "downloadMethods": [
+        {
+          "type": "Terabox",
+          "link": "https://1024terabox.com/s/1r0Mep5CdHUsz2GXCSb8LxA",
+          "_id": "68e08df79e798a708ef8c8a1"
+        }
+      ],
+      "emulatorId": 2,
+      "captures": [],
+      "__v": 0,
+      "createdAt": "2025-10-04T03:01:11.293Z",
+      "updatedAt": "2026-06-12T04:32:54.345Z",
+      "oldImage": "Project Zomboid v42.4.1.webp"
+    },
+    {
+      "_id": "68e08df79e798a708ef8c89e",
+      "id": "CrW9J-QP",
+      "name": "Project Hospital",
+      "image": "jFimIa2UgD.webp",
+      "format": 3,
+      "language": "Multi-Idioma",
+      "genre": [
+        40,
+        19,
+        28
+      ],
+      "size": "213 Mb",
+      "downloadMethods": [
+        {
+          "type": "terabox",
+          "link": "https://1024terabox.com/s/14pi-Bo0lluGHQjy-9sjbZQ",
+          "_id": "68e08df79e798a708ef8c89f"
+        }
+      ],
+      "emulatorId": 2,
+      "captures": [],
+      "__v": 0,
+      "createdAt": "2025-10-04T03:01:11.293Z",
+      "updatedAt": "2026-06-12T04:32:54.345Z",
+      "oldImage": "jFimIa2UgD.webp",
+      "isUpdate": true
+    },
+    {
+      "_id": "68e08df79e798a708ef8c89c",
+      "id": "oYBjrkpI",
+      "name": "Post Trauma",
+      "image": "KiywKuVlif.webp",
+      "format": 3,
+      "language": "ULTI-IDIOMA",
+      "genre": [
+        14,
+        20,
+        31
+      ],
+      "size": "10.0 Gb",
+      "downloadMethods": [
+        {
+          "type": "terabox",
+          "link": "https://1024terabox.com/s/1RGj7VjEGYJTbz575FZ9gzw",
+          "_id": "68e08df79e798a708ef8c89d"
+        }
+      ],
+      "emulatorId": 2,
+      "captures": [],
+      "__v": 0,
+      "createdAt": "2025-10-04T03:01:11.293Z",
+      "updatedAt": "2026-06-12T04:32:54.345Z",
+      "oldImage": "KiywKuVlif.webp",
+      "isUpdate": true
+    },
+    {
+      "_id": "68e08df79e798a708ef8c89a",
+      "id": "DgohfHWa",
+      "name": "Portal 2",
+      "image": "Portal 2.webp",
+      "format": 3,
+      "language": "Multi-Idioma",
+      "genre": [
+        3,
+        49,
+        50
+      ],
+      "size": "15.0 Gb",
+      "downloadMethods": [
+        {
+          "type": "terabox",
+          "link": "https://1024terabox.com/s/1-ts2_hgc_APHFPO9rQ7YIg",
+          "_id": "68e08df79e798a708ef8c89b"
+        }
+      ],
+      "emulatorId": 2,
+      "captures": [],
+      "__v": 0,
+      "createdAt": "2025-10-04T03:01:11.293Z",
+      "updatedAt": "2026-06-12T04:32:54.345Z",
+      "oldImage": "Portal 2.webp",
       "isUpdate": true
     },
     {
@@ -16942,36 +16913,6 @@
     },
     {
       "isUpdate": false,
-      "_id": "68e08df79e798a708ef8c8bc",
-      "id": "Kq4leJwy",
-      "name": "Resident Evil Biohazard",
-      "image": "Resident Evil Biohazard.webp",
-      "format": 3,
-      "language": "Multi-Idioma",
-      "genre": [
-        2,
-        31,
-        21,
-        48,
-        114
-      ],
-      "size": "35.1 Gb",
-      "downloadMethods": [
-        {
-          "type": "terabox",
-          "link": "https://1024terabox.com/s/1aekQYTJ2BnzeYV-jKZyQKQ",
-          "_id": "68e08df79e798a708ef8c8bd"
-        }
-      ],
-      "emulatorId": 2,
-      "captures": [],
-      "__v": 0,
-      "createdAt": "2025-10-04T03:01:11.293Z",
-      "updatedAt": "2026-06-12T04:32:54.345Z",
-      "oldImage": "Resident Evil Biohazard.webp"
-    },
-    {
-      "isUpdate": false,
       "_id": "68e08df79e798a708ef8c8be",
       "id": "2PC5MXyS",
       "name": "Resident evil village",
@@ -17081,6 +17022,36 @@
       "createdAt": "2025-10-04T03:01:11.293Z",
       "updatedAt": "2026-06-12T04:32:54.345Z",
       "oldImage": "txnwcfLKOQ.webp"
+    },
+    {
+      "isUpdate": false,
+      "_id": "68e08df79e798a708ef8c8bc",
+      "id": "Kq4leJwy",
+      "name": "Resident Evil Biohazard",
+      "image": "Resident Evil Biohazard.webp",
+      "format": 3,
+      "language": "Multi-Idioma",
+      "genre": [
+        2,
+        31,
+        21,
+        48,
+        114
+      ],
+      "size": "35.1 Gb",
+      "downloadMethods": [
+        {
+          "type": "terabox",
+          "link": "https://1024terabox.com/s/1aekQYTJ2BnzeYV-jKZyQKQ",
+          "_id": "68e08df79e798a708ef8c8bd"
+        }
+      ],
+      "emulatorId": 2,
+      "captures": [],
+      "__v": 0,
+      "createdAt": "2025-10-04T03:01:11.293Z",
+      "updatedAt": "2026-06-12T04:32:54.345Z",
+      "oldImage": "Resident Evil Biohazard.webp"
     },
     {
       "_id": "68e08df79e798a708ef8c892",
