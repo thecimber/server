@@ -31120,37 +31120,43 @@
       "_id": "6a164c5bac4186cff421bf31",
       "id": "161qoGpv",
       "name": "Farming Simulador 26",
-      "image": "1779846234438-8f4176c0.webp",
-      "format": 8,
+      "image": "1798132273782-84d1fb33.webp",
+      "format": 9,
       "language": "Multi-Idioma",
       "genre": [
         19,
-        12,
         60,
+        12,
         67,
         97,
         70
       ],
-      "size": "3.2 Gb",
+      "size": "3,2GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1kfsLB8yes54I9PiNdy5e7g",
-          "_id": "6a164c5bac4186cff421bf32"
+          "_id": "6b2d523379c09e9284924f06"
         },
         {
           "type": "actualizacion",
           "link": "https://cuty.io/LpmunU6X",
-          "_id": "6a164c5bac4186cff421bf33"
+          "_id": "6b2d523379c09e9284924f07"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/moRKl0MjoUfZ",
+          "_id": "6b2d523379c09e9284924f08"
         }
       ],
       "emulatorId": 8,
-      "isUpdate": false,
+      "isUpdate": true,
       "captures": [],
       "createdAt": "2026-05-27T01:43:55.580Z",
-      "updatedAt": "2026-06-12T04:32:54.346Z",
+      "updatedAt": "2026-12-24T17:11:15.635Z",
       "__v": 0,
-      "oldImage": "1779846234438-8f4176c0.jpg"
+      "oldImage": "1779846234438-8f4176c0.jpg",
+      "gameplayLink": ""
     },
     {
       "_id": "6a164c92ac4186cff421ccdf",
