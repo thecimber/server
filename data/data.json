@@ -30834,35 +30834,41 @@
       "_id": "6a13e922ac4186cff42056aa",
       "id": "0eVjJHZk",
       "name": "Marvel Ultimate Alliance 3 The Black orden",
-      "image": "1779689759980-b148b0fc.webp",
+      "image": "1798152319244-72dadebf.webp",
       "format": 8,
       "language": "Multi-Idioma",
       "genre": [
         2,
-        45,
         93,
+        45,
         168
       ],
-      "size": "20 Gb",
+      "size": "20GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/198P9dVtNJJ75crW8tG0yEQ",
-          "_id": "6a13e922ac4186cff42056ab"
+          "_id": "6b2da0812a191d235779cad4"
         },
         {
           "type": "actualizacion",
           "link": "https://cuty.io/k6Qg3Cc20k7",
-          "_id": "6a13e922ac4186cff42056ac"
+          "_id": "6b2da0812a191d235779cad5"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/m1wJVmx3vb",
+          "_id": "6b2da0812a191d235779cad6"
         }
       ],
       "emulatorId": 8,
-      "isUpdate": false,
+      "isUpdate": true,
       "captures": [],
       "createdAt": "2026-05-25T06:16:02.090Z",
-      "updatedAt": "2026-06-12T04:32:54.346Z",
+      "updatedAt": "2026-12-24T22:45:21.159Z",
       "__v": 0,
-      "oldImage": "1779689759980-b148b0fc.jpg"
+      "oldImage": "1779689759980-b148b0fc.jpg",
+      "gameplayLink": ""
     },
     {
       "_id": "6a1522bcac4186cff4208713",
