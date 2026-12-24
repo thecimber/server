@@ -10615,28 +10615,31 @@
       "_id": "68e08df59e798a708ef8c6bc",
       "id": "IRENdK_4",
       "name": "Mario vs. Donkey Kong v1.0.0",
-      "image": "Mario vs. Donkey Kong v1.0.0 .webp",
+      "image": "1798152206822-058c2a3a.webp",
       "format": 2,
       "language": "Multi-Idioma",
-      "genre": [
-        1,
-        32
-      ],
-      "size": "1.4 Gb",
+      "genre": [],
+      "size": "1,4GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1VXrb0KUB_63KCWsEOtKRFg",
-          "_id": "68e08df59e798a708ef8c6bd"
+          "_id": "6b2da0102a191d235779a03b"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/rOlS6tb",
+          "_id": "6b2da0102a191d235779a03c"
         }
       ],
       "emulatorId": 8,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:09.425Z",
-      "updatedAt": "2026-06-12T04:32:54.344Z",
+      "updatedAt": "2026-12-24T22:43:28.499Z",
       "isUpdate": true,
-      "oldImage": "Mario vs. Donkey Kong v1.0.0 .webp"
+      "oldImage": "Mario vs. Donkey Kong v1.0.0 .webp",
+      "gameplayLink": ""
     },
     {
       "_id": "68e08df59e798a708ef8c6be",
