@@ -25156,27 +25156,31 @@
       "_id": "69861d2fd3b75b3e2ac41272",
       "id": "vguB2r5w",
       "name": "Bayonetta 3",
-      "image": "1770396974094-671a2df0.webp",
+      "image": "1798128103346-8bc247c1.webp",
       "format": 9,
       "language": "Multi-Idioma",
-      "genre": [
-        2
-      ],
-      "size": "17.1 Gb",
+      "genre": [],
+      "size": "17,1GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1-U_4bdXByWDYxYJNklvkBQ",
-          "_id": "69861d2fd3b75b3e2ac41273"
+          "_id": "6b2d41e979c09e9284903d58"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/ZwF51V",
+          "_id": "6b2d41e979c09e9284903d59"
         }
       ],
       "emulatorId": 8,
       "isUpdate": true,
       "captures": [],
       "createdAt": "2026-02-06T16:56:15.242Z",
-      "updatedAt": "2026-06-12T04:32:54.346Z",
+      "updatedAt": "2026-12-24T16:01:45.337Z",
       "__v": 0,
-      "oldImage": "1770396974094-671a2df0.webp"
+      "oldImage": "1770396974094-671a2df0.webp",
+      "gameplayLink": ""
     },
     {
       "_id": "69861df6d3b75b3e2ac42120",
