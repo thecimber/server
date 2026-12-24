@@ -25319,28 +25319,34 @@
       "_id": "69861e6ed3b75b3e2ac42fd2",
       "id": "J9LVt-t3",
       "name": "Metroid Prime 4 Beyond",
-      "image": "1770397293200-719a66be.webp",
+      "image": "1798152528111-7ddb02fd.webp",
       "format": 9,
       "language": "Multi-Idioma",
       "genre": [
         7,
         11
       ],
-      "size": "28.3 Gb",
+      "size": "28,3GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/11TPJjq59YgjFXkkNEhQ4tQ",
-          "_id": "69861e6ed3b75b3e2ac42fd3"
+          "_id": "6b2da1512a191d23577a1af9"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/I6JUqE9MJr0",
+          "_id": "6b2da1512a191d23577a1afa"
         }
       ],
       "emulatorId": 8,
       "isUpdate": true,
       "captures": [],
       "createdAt": "2026-02-06T17:01:34.009Z",
-      "updatedAt": "2026-06-12T04:32:54.346Z",
+      "updatedAt": "2026-12-24T22:48:49.960Z",
       "__v": 0,
-      "oldImage": "1770397293200-719a66be.webp"
+      "oldImage": "1770397293200-719a66be.webp",
+      "gameplayLink": ""
     },
     {
       "_id": "69861ee1d3b75b3e2ac44236",
