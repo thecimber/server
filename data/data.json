@@ -8910,15 +8910,21 @@
           "type": "terabox",
           "link": "https://1024terabox.com/s/15V5ArRqk4JlLXBBaplEmfg",
           "_id": "68e08df59e798a708ef8c68e"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/AWtRBhXMp",
+          "_id": "6b2d69e479c09e9284940acf"
         }
       ],
       "emulatorId": 8,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:09.421Z",
-      "updatedAt": "2026-06-12T04:32:54.344Z",
+      "updatedAt": "2026-12-24T18:52:20.446Z",
       "oldImage": "Fire Emblem Warriors.webp",
-      "isUpdate": true
+      "isUpdate": true,
+      "gameplayLink": ""
     },
     {
       "_id": "68e08df59e798a708ef8c68f",
