@@ -16779,6 +16779,34 @@
       "oldImage": "Project Zomboid v42.4.1.webp"
     },
     {
+      "_id": "68e08df79e798a708ef8c89e",
+      "id": "CrW9J-QP",
+      "name": "Project Hospital",
+      "image": "jFimIa2UgD.webp",
+      "format": 3,
+      "language": "Multi-Idioma",
+      "genre": [
+        40,
+        19,
+        28
+      ],
+      "size": "213 Mb",
+      "downloadMethods": [
+        {
+          "type": "terabox",
+          "link": "https://1024terabox.com/s/14pi-Bo0lluGHQjy-9sjbZQ",
+          "_id": "68e08df79e798a708ef8c89f"
+        }
+      ],
+      "emulatorId": 2,
+      "captures": [],
+      "__v": 0,
+      "createdAt": "2025-10-04T03:01:11.293Z",
+      "updatedAt": "2026-06-12T04:32:54.345Z",
+      "oldImage": "jFimIa2UgD.webp",
+      "isUpdate": true
+    },
+    {
       "isUpdate": false,
       "_id": "68e08df79e798a708ef8c896",
       "id": "1zgoqTrI",
@@ -16806,34 +16834,6 @@
       "createdAt": "2025-10-04T03:01:11.293Z",
       "updatedAt": "2026-06-12T04:32:54.345Z",
       "oldImage": "Planet Crafter.webp"
-    },
-    {
-      "_id": "68e08df79e798a708ef8c89e",
-      "id": "CrW9J-QP",
-      "name": "Project Hospital",
-      "image": "jFimIa2UgD.webp",
-      "format": 3,
-      "language": "Multi-Idioma",
-      "genre": [
-        40,
-        19,
-        28
-      ],
-      "size": "213 Mb",
-      "downloadMethods": [
-        {
-          "type": "terabox",
-          "link": "https://1024terabox.com/s/14pi-Bo0lluGHQjy-9sjbZQ",
-          "_id": "68e08df79e798a708ef8c89f"
-        }
-      ],
-      "emulatorId": 2,
-      "captures": [],
-      "__v": 0,
-      "createdAt": "2025-10-04T03:01:11.293Z",
-      "updatedAt": "2026-06-12T04:32:54.345Z",
-      "oldImage": "jFimIa2UgD.webp",
-      "isUpdate": true
     },
     {
       "_id": "68e08df79e798a708ef8c89c",
@@ -17126,22 +17126,24 @@
     },
     {
       "isUpdate": false,
-      "_id": "68e08df79e798a708ef8c8c0",
-      "id": "TjLhplhK",
-      "name": "Reventure",
-      "image": "Reventure.webp",
+      "_id": "68e08df79e798a708ef8c8be",
+      "id": "2PC5MXyS",
+      "name": "Resident evil village",
+      "image": "Resident evil village.webp",
       "format": 3,
       "language": "Multi-Idioma",
       "genre": [
-        3,
-        32
+        2,
+        21,
+        114,
+        48
       ],
-      "size": "217.0 Mb",
+      "size": "34.2 Gb",
       "downloadMethods": [
         {
-          "type": "Terabox",
-          "link": "https://1024terabox.com/s/1sAbTsxFLBRFBIPSKhBgAkQ",
-          "_id": "68e08df79e798a708ef8c8c1"
+          "type": "terabox",
+          "link": "https://1024terabox.com/s/14MN2ZHOInqsE7bLLMJh8NQ",
+          "_id": "68e08df79e798a708ef8c8bf"
         }
       ],
       "emulatorId": 2,
@@ -17149,7 +17151,7 @@
       "__v": 0,
       "createdAt": "2025-10-04T03:01:11.293Z",
       "updatedAt": "2026-06-12T04:32:54.345Z",
-      "oldImage": "Reventure.webp"
+      "oldImage": "Resident evil village.webp"
     },
     {
       "isUpdate": false,
@@ -17209,24 +17211,22 @@
     },
     {
       "isUpdate": false,
-      "_id": "68e08df79e798a708ef8c8be",
-      "id": "2PC5MXyS",
-      "name": "Resident evil village",
-      "image": "Resident evil village.webp",
+      "_id": "68e08df79e798a708ef8c8c0",
+      "id": "TjLhplhK",
+      "name": "Reventure",
+      "image": "Reventure.webp",
       "format": 3,
       "language": "Multi-Idioma",
       "genre": [
-        2,
-        21,
-        114,
-        48
+        3,
+        32
       ],
-      "size": "34.2 Gb",
+      "size": "217.0 Mb",
       "downloadMethods": [
         {
-          "type": "terabox",
-          "link": "https://1024terabox.com/s/14MN2ZHOInqsE7bLLMJh8NQ",
-          "_id": "68e08df79e798a708ef8c8bf"
+          "type": "Terabox",
+          "link": "https://1024terabox.com/s/1sAbTsxFLBRFBIPSKhBgAkQ",
+          "_id": "68e08df79e798a708ef8c8c1"
         }
       ],
       "emulatorId": 2,
@@ -17234,7 +17234,7 @@
       "__v": 0,
       "createdAt": "2025-10-04T03:01:11.293Z",
       "updatedAt": "2026-06-12T04:32:54.345Z",
-      "oldImage": "Resident evil village.webp"
+      "oldImage": "Reventure.webp"
     },
     {
       "_id": "68e08df79e798a708ef8c892",
@@ -23649,23 +23649,23 @@
       "isUpdate": true
     },
     {
-      "_id": "68e08df89e798a708ef8ca90",
-      "id": "L3BHagb6",
-      "name": "Hitman 2 ",
-      "image": "FzMV69PJNo.webp",
+      "_id": "68e08df89e798a708ef8ca92",
+      "id": "X3pMNZUq",
+      "name": "Aliens vs Predator ",
+      "image": "56S1e9b4V3.webp",
       "format": 3,
       "language": "Multi-Idioma",
       "genre": [
-        7,
-        8,
-        30
+        2,
+        31,
+        11
       ],
-      "size": "74,1 Gb",
+      "size": "18,4 Gb",
       "downloadMethods": [
         {
           "type": "terabox",
-          "link": "https://1024terabox.com/s/1Qr-Hwu5rc6mhGuzJtBDijA",
-          "_id": "68e08df89e798a708ef8ca91"
+          "link": "https://terabox.com/s/1Njrp60g_0FTyEkRJkVtHKg",
+          "_id": "68e08df89e798a708ef8ca93"
         }
       ],
       "emulatorId": 2,
@@ -23674,7 +23674,7 @@
       "createdAt": "2025-10-04T03:01:12.243Z",
       "updatedAt": "2026-06-12T04:32:54.345Z",
       "isUpdate": true,
-      "oldImage": "FzMV69PJNo.webp"
+      "oldImage": "56S1e9b4V3.webp"
     },
     {
       "isUpdate": false,
@@ -23848,23 +23848,23 @@
       "oldImage": "9QRxr8V6TP.webp"
     },
     {
-      "_id": "68e08df89e798a708ef8ca92",
-      "id": "X3pMNZUq",
-      "name": "Aliens vs Predator ",
-      "image": "56S1e9b4V3.webp",
+      "_id": "68e08df89e798a708ef8ca90",
+      "id": "L3BHagb6",
+      "name": "Hitman 2 ",
+      "image": "FzMV69PJNo.webp",
       "format": 3,
       "language": "Multi-Idioma",
       "genre": [
-        2,
-        31,
-        11
+        7,
+        8,
+        30
       ],
-      "size": "18,4 Gb",
+      "size": "74,1 Gb",
       "downloadMethods": [
         {
           "type": "terabox",
-          "link": "https://terabox.com/s/1Njrp60g_0FTyEkRJkVtHKg",
-          "_id": "68e08df89e798a708ef8ca93"
+          "link": "https://1024terabox.com/s/1Qr-Hwu5rc6mhGuzJtBDijA",
+          "_id": "68e08df89e798a708ef8ca91"
         }
       ],
       "emulatorId": 2,
@@ -23873,7 +23873,7 @@
       "createdAt": "2025-10-04T03:01:12.243Z",
       "updatedAt": "2026-06-12T04:32:54.345Z",
       "isUpdate": true,
-      "oldImage": "56S1e9b4V3.webp"
+      "oldImage": "FzMV69PJNo.webp"
     },
     {
       "_id": "68e08df89e798a708ef8ca8e",
@@ -23960,34 +23960,6 @@
       "oldImage": "PDYGg51sb9.webp"
     },
     {
-      "_id": "68e08df89e798a708ef8ca8a",
-      "id": "yKaYhI6Z",
-      "name": "Hitman 2016 ",
-      "image": "hMLJrAJP7G.webp",
-      "format": 3,
-      "language": "Multi-Idioma",
-      "genre": [
-        7,
-        8,
-        30
-      ],
-      "size": "45,2 Gb",
-      "downloadMethods": [
-        {
-          "type": "terabox",
-          "link": "https://1024terabox.com/s/1x5C618b4tjCKvpCRX2qjCA",
-          "_id": "68e08df89e798a708ef8ca8b"
-        }
-      ],
-      "emulatorId": 2,
-      "captures": [],
-      "__v": 0,
-      "createdAt": "2025-10-04T03:01:12.243Z",
-      "updatedAt": "2026-06-12T04:32:54.345Z",
-      "oldImage": "hMLJrAJP7G.webp",
-      "isUpdate": true
-    },
-    {
       "_id": "68e08df89e798a708ef8ca86",
       "id": "78bizS1b",
       "name": "Hitman 3 Deluxe Edition ",
@@ -24014,6 +23986,34 @@
       "updatedAt": "2026-06-12T04:32:54.345Z",
       "isUpdate": true,
       "oldImage": "kulOXyZgfk.webp"
+    },
+    {
+      "_id": "68e08df89e798a708ef8ca8a",
+      "id": "yKaYhI6Z",
+      "name": "Hitman 2016 ",
+      "image": "hMLJrAJP7G.webp",
+      "format": 3,
+      "language": "Multi-Idioma",
+      "genre": [
+        7,
+        8,
+        30
+      ],
+      "size": "45,2 Gb",
+      "downloadMethods": [
+        {
+          "type": "terabox",
+          "link": "https://1024terabox.com/s/1x5C618b4tjCKvpCRX2qjCA",
+          "_id": "68e08df89e798a708ef8ca8b"
+        }
+      ],
+      "emulatorId": 2,
+      "captures": [],
+      "__v": 0,
+      "createdAt": "2025-10-04T03:01:12.243Z",
+      "updatedAt": "2026-06-12T04:32:54.345Z",
+      "oldImage": "hMLJrAJP7G.webp",
+      "isUpdate": true
     },
     {
       "_id": "68e08df89e798a708ef8ca84",
@@ -35610,6 +35610,35 @@
       "captures": [],
       "createdAt": "2026-12-24T22:44:44.041Z",
       "updatedAt": "2026-12-24T22:44:44.041Z",
+      "__v": 0
+    },
+    {
+      "_id": "6b2da1832a191d23577a3b17",
+      "id": "GqeE5TE_",
+      "name": "Minecraft  v1.21.60",
+      "image": "1798152577450-35e50376.webp",
+      "gameplayLink": "",
+      "format": 8,
+      "language": "Multi-Idioma",
+      "genre": [
+        21,
+        64,
+        3,
+        39
+      ],
+      "size": "1,5GB",
+      "downloadMethods": [
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/U3HgElKVNLJ9",
+          "_id": "6b2da1832a191d23577a3b18"
+        }
+      ],
+      "emulatorId": 8,
+      "isUpdate": false,
+      "captures": [],
+      "createdAt": "2026-12-24T22:49:39.060Z",
+      "updatedAt": "2026-12-24T22:49:39.060Z",
       "__v": 0
     }
   ],
