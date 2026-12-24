@@ -30420,30 +30420,36 @@
       "_id": "6a13e18fac4186cff41f688e",
       "id": "dZcIkAdH",
       "name": "Lost Twins 2",
-      "image": "1779687822022-4f16ad9d.webp",
+      "image": "1798152166073-fc8483ec.webp",
       "format": 8,
       "language": "Multi-Idioma",
       "genre": [
         3,
-        1,
         49,
+        1,
         113
       ],
-      "size": "473 Mb",
+      "size": "473MB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1Mx154WlrQ74cpiZus0mmWw",
-          "_id": "6a13e18fac4186cff41f688f"
+          "_id": "6b2d9fe72a191d2357799047"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/BXaV",
+          "_id": "6b2d9fe72a191d2357799048"
         }
       ],
       "emulatorId": 8,
       "isUpdate": false,
       "captures": [],
       "createdAt": "2026-05-25T05:43:43.229Z",
-      "updatedAt": "2026-06-12T04:32:54.346Z",
+      "updatedAt": "2026-12-24T22:42:47.563Z",
       "__v": 0,
-      "oldImage": "1779687822022-4f16ad9d.jpg"
+      "oldImage": "1779687822022-4f16ad9d.jpg",
+      "gameplayLink": ""
     },
     {
       "_id": "6a13e1d5ac4186cff41f75a8",
