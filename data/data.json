@@ -35228,6 +35228,30 @@
       "createdAt": "2026-12-24T16:23:24.529Z",
       "updatedAt": "2026-12-24T16:23:24.529Z",
       "__v": 0
+    },
+    {
+      "_id": "6b2d4bfd79c09e928491a629",
+      "id": "N2ItXJFq",
+      "name": "Dragon Ball Z Kakarot Versión 1.70",
+      "image": "1798130683950-f65fbf87.webp",
+      "gameplayLink": "",
+      "format": 2,
+      "language": "Multi-Idioma",
+      "genre": [],
+      "size": "24,20 GB",
+      "downloadMethods": [
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/23CgAK",
+          "_id": "6b2d4bfd79c09e928491a62a"
+        }
+      ],
+      "emulatorId": 8,
+      "isUpdate": false,
+      "captures": [],
+      "createdAt": "2026-12-24T16:44:45.773Z",
+      "updatedAt": "2026-12-24T16:44:45.773Z",
+      "__v": 0
     }
   ],
   "emulators": [
