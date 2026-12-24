@@ -30463,8 +30463,8 @@
     {
       "_id": "6a13e3b5ac4186cff41fbbdd",
       "id": "C_MKU3ev",
-      "name": "Marvel Cosmic Invasion ",
-      "image": "1779688372098-980f7e47.webp",
+      "name": "Marvel Cosmic Invasion",
+      "image": "1798147818438-07ebe506.webp",
       "format": 8,
       "language": "Multi-Idioma",
       "genre": [
@@ -30473,26 +30473,32 @@
         113,
         45
       ],
-      "size": "780 Mb",
+      "size": "780MB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1XlP3oE94XimNX4hvQQZaFg",
-          "_id": "6a13e3b5ac4186cff41fbbde"
+          "_id": "6b2d8eec047611d965767c87"
         },
         {
           "type": "actualizacion",
           "link": "https://cuty.io/imge",
-          "_id": "6a13e3b5ac4186cff41fbbdf"
+          "_id": "6b2d8eec047611d965767c88"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/FmFKXmh",
+          "_id": "6b2d8eec047611d965767c89"
         }
       ],
       "emulatorId": 8,
       "isUpdate": false,
       "captures": [],
       "createdAt": "2026-05-25T05:52:53.266Z",
-      "updatedAt": "2026-06-12T04:32:54.346Z",
+      "updatedAt": "2026-12-24T21:30:20.372Z",
       "__v": 0,
-      "oldImage": "1779688372098-980f7e47.jpg"
+      "oldImage": "1779688372098-980f7e47.jpg",
+      "gameplayLink": ""
     },
     {
       "_id": "6a13e447ac4186cff41fc908",
