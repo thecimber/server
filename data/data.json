@@ -9737,7 +9737,7 @@
       "_id": "68e08df59e798a708ef8c649",
       "id": "zFPBeSun",
       "name": "Alien: Isolation",
-      "image": "1798087571090-5c73962c.webp",
+      "image": "1798127375017-7aca6bb8.webp",
       "format": 8,
       "language": "Multi-Idioma",
       "genre": [
@@ -9749,16 +9749,21 @@
       "size": "19GB",
       "downloadMethods": [
         {
+          "type": "terabox",
+          "link": "https://cuty.io/JcmgI",
+          "_id": "6b2d3f1179c09e92848fcea5"
+        },
+        {
           "type": "mediafire",
           "link": "https://cuty.io/JcmgI",
-          "_id": "6b2ca39579c09e92848f8d24"
+          "_id": "6b2d3f1179c09e92848fcea6"
         }
       ],
       "emulatorId": 8,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:09.421Z",
-      "updatedAt": "2026-12-24T04:52:40.033Z",
+      "updatedAt": "2026-12-24T15:49:37.209Z",
       "oldImage": "Alien: Isolation.webp",
       "isUpdate": true,
       "gameplayLink": ""
