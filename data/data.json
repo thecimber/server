@@ -30508,15 +30508,21 @@
           "type": "actualizacion",
           "link": "https://cuty.io/OMq4UDP",
           "_id": "6a13e548ac4186cff41fec49"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/wcgL7xlNz",
+          "_id": "6b2d6a1f79c09e928494342c"
         }
       ],
       "emulatorId": 8,
       "isUpdate": false,
       "captures": [],
       "createdAt": "2026-05-25T05:59:36.308Z",
-      "updatedAt": "2026-06-12T04:32:54.346Z",
+      "updatedAt": "2026-12-24T18:53:19.125Z",
       "__v": 0,
-      "oldImage": "1779688775205-ae7f77d8.jpg"
+      "oldImage": "1779688775205-ae7f77d8.jpg",
+      "gameplayLink": ""
     },
     {
       "_id": "6a13e6d1ac4186cff41ffdf6",
