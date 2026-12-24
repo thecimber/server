@@ -10102,30 +10102,36 @@
       "_id": "68e08df59e798a708ef8c65f",
       "id": "gH1lqai9",
       "name": "Capes",
-      "image": "Capes.webp",
-      "format": 2,
+      "image": "1798128996603-2234aee4.webp",
+      "format": 8,
       "language": "Multi-Idioma",
       "genre": [
         28,
-        57,
         83,
+        57,
         45
       ],
-      "size": "2.7 Gb",
+      "size": "2,7GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1l3h44ZfADia8Uqt9pHyaJg",
-          "_id": "68e08df59e798a708ef8c660"
+          "_id": "6b2d456679c09e928490bbd3"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/cE3Ywo8",
+          "_id": "6b2d456679c09e928490bbd4"
         }
       ],
       "emulatorId": 8,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:09.421Z",
-      "updatedAt": "2026-06-12T04:32:54.344Z",
+      "updatedAt": "2026-12-24T16:16:38.454Z",
       "oldImage": "Capes.webp",
-      "isUpdate": true
+      "isUpdate": true,
+      "gameplayLink": ""
     },
     {
       "_id": "68e08df59e798a708ef8c65d",
