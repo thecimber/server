@@ -8593,29 +8593,35 @@
       "_id": "68e08df59e798a708ef8c67b",
       "id": "qqjRYNUK",
       "name": "EA SPORTS FC 24",
-      "image": "EA SPORTS FC 24.webp",
-      "format": 2,
+      "image": "1798131696500-16b49276.webp",
+      "format": 8,
       "language": "Multi-Idioma",
       "genre": [
         6,
         4,
         154
       ],
-      "size": "25.7 Gb",
+      "size": "25,7GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/19qa8LE9ttaJ-uAPohFedcQ",
-          "_id": "68e08df59e798a708ef8c67c"
+          "_id": "6b2d4ff279c09e928491f2bd"
+        },
+        {
+          "type": "cuty",
+          "link": "https://cuty.io/61oSrQw",
+          "_id": "6b2d4ff279c09e928491f2be"
         }
       ],
       "emulatorId": 8,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:09.421Z",
-      "updatedAt": "2026-06-12T04:32:54.344Z",
+      "updatedAt": "2026-12-24T17:01:38.310Z",
       "oldImage": "EA SPORTS FC 24.webp",
-      "isUpdate": true
+      "isUpdate": true,
+      "gameplayLink": ""
     },
     {
       "_id": "68e08df59e798a708ef8c67d",
