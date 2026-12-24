@@ -30353,35 +30353,41 @@
       "_id": "6a13e1d5ac4186cff41f75a8",
       "id": "YjFELbLn",
       "name": "Constance",
-      "image": "1779687892298-0ff4b31e.webp",
+      "image": "1798129105409-442639d5.webp",
       "format": 8,
       "language": "Multi-Idioma",
       "genre": [
         2,
-        9,
+        1,
         46,
         164
       ],
-      "size": "1.8 Gb",
+      "size": "1,8GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1sIXYMRGU8EpEeep5xte3JA",
-          "_id": "6a13e1d5ac4186cff41f75a9"
+          "_id": "6b2d45d379c09e928490da4b"
         },
         {
           "type": "actualizacion",
           "link": "https://cuty.io/miJBKAEKHbtC",
-          "_id": "6a13e1d5ac4186cff41f75aa"
+          "_id": "6b2d45d379c09e928490da4c"
+        },
+        {
+          "type": "cuty",
+          "link": "https://cuty.io/oUWsfmcG71KF",
+          "_id": "6b2d45d379c09e928490da4d"
         }
       ],
       "emulatorId": 8,
       "isUpdate": false,
       "captures": [],
       "createdAt": "2026-05-25T05:44:53.393Z",
-      "updatedAt": "2026-06-12T04:32:54.346Z",
+      "updatedAt": "2026-12-24T16:18:27.453Z",
       "__v": 0,
-      "oldImage": "1779687892298-0ff4b31e.jpg"
+      "oldImage": "1779687892298-0ff4b31e.jpg",
+      "gameplayLink": ""
     },
     {
       "_id": "6a13e2beac4186cff41fa188",
