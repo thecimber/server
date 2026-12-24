@@ -30781,37 +30781,38 @@
       "_id": "6a15a8aeac4186cff420c76f",
       "id": "PEo5W71e",
       "name": "Blazblue Entropy Effect X",
-      "image": "1779804333125-dc9366bd.webp",
+      "image": "1798128708856-99e43d33.webp",
       "format": 8,
       "language": "Multi-Idioma",
       "genre": [
-        2,
-        32,
-        1,
-        27,
         58,
+        2,
+        27,
+        1,
+        32,
         22
       ],
-      "size": "4.5 Gb",
+      "size": "4,5GB",
       "downloadMethods": [
         {
           "type": "terabox",
-          "link": "https://1024terabox.com/s/1bO79vcIyizovqfhdn3XtvA",
-          "_id": "6a15a8aeac4186cff420c770"
+          "link": "https://cuty.io/BMUJjlADo",
+          "_id": "6b2d444679c09e928490841f"
         },
         {
           "type": "actualizacion",
           "link": "https://cuty.io/BlRj9D37FO",
-          "_id": "6a15a8aeac4186cff420c771"
+          "_id": "6b2d444679c09e9284908420"
         }
       ],
       "emulatorId": 8,
       "isUpdate": false,
       "captures": [],
       "createdAt": "2026-05-26T14:05:34.803Z",
-      "updatedAt": "2026-06-12T04:32:54.346Z",
+      "updatedAt": "2026-12-24T16:11:50.702Z",
       "__v": 0,
-      "oldImage": "1779804333125-dc9366bd.jpg"
+      "oldImage": "1779804333125-dc9366bd.jpg",
+      "gameplayLink": ""
     },
     {
       "_id": "6a15a932ac4186cff420d4dc",
