@@ -10476,28 +10476,35 @@
       "_id": "68e08df59e798a708ef8c6ba",
       "id": "slh1JqPQ",
       "name": "Mario Tennis Aces",
-      "image": "Mario Tennis Aces.webp",
-      "format": 2,
+      "image": "1798151882599-46ce03b1.webp",
+      "format": 9,
       "language": "Multi-Idioma",
       "genre": [
         4,
-        19
+        86,
+        71
       ],
-      "size": "2.6 Gb",
+      "size": "2,6 GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1FiuuX5gsSbzSFxMVLGfwBw",
-          "_id": "68e08df59e798a708ef8c6bb"
+          "_id": "6b2d9ecc2a191d23577940b8"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/Nv40hg",
+          "_id": "6b2d9ecc2a191d23577940b9"
         }
       ],
       "emulatorId": 8,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:09.422Z",
-      "updatedAt": "2026-06-12T04:32:54.344Z",
+      "updatedAt": "2026-12-24T22:38:04.253Z",
       "isUpdate": true,
-      "oldImage": "Mario Tennis Aces.webp"
+      "oldImage": "Mario Tennis Aces.webp",
+      "gameplayLink": ""
     },
     {
       "_id": "68e08df59e798a708ef8c6b8",
