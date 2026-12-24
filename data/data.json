@@ -9626,7 +9626,7 @@
       "size": "4.6 Gb",
       "downloadMethods": [
         {
-          "type": "terabox",
+          "type": "mediafire",
           "link": "https://1024terabox.com/s/1r3ZjLmJ5wp2uCsobaGZq4g",
           "_id": "68e08df59e798a708ef8c642"
         }
@@ -9635,9 +9635,10 @@
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:09.421Z",
-      "updatedAt": "2026-06-12T04:32:54.344Z",
+      "updatedAt": "2026-12-24T04:10:43.555Z",
       "oldImage": "13 Sentinels: Aegis Rim.webp",
-      "isUpdate": true
+      "isUpdate": true,
+      "gameplayLink": ""
     },
     {
       "_id": "68e08df59e798a708ef8c643",
