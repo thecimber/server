@@ -30733,37 +30733,43 @@
     {
       "_id": "6a15a82cac4186cff420a819",
       "id": "zb-JbCL2",
-      "name": "BioShock Infinite ",
-      "image": "1779804202818-8cec877b.webp",
+      "name": "BioShock Infinite",
+      "image": "1798128403959-ef7d882a.webp",
       "format": 8,
       "language": "Multi-Idioma",
       "genre": [
+        169,
         2,
-        3,
+        4,
         50,
-        170,
-        169
+        14
       ],
-      "size": "21 Gb",
+      "size": "21GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/19G6szaL8zB8JNsHKq1cYQQ",
-          "_id": "6a15a82cac4186cff420a81a"
+          "_id": "6b2d431779c09e9284905ba6"
         },
         {
           "type": "actualizacion",
           "link": "https://cuty.io/XEWJrEX5LPPR",
-          "_id": "6a15a82cac4186cff420a81b"
+          "_id": "6b2d431779c09e9284905ba7"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/yoPu2s",
+          "_id": "6b2d431779c09e9284905ba8"
         }
       ],
       "emulatorId": 8,
       "isUpdate": false,
       "captures": [],
       "createdAt": "2026-05-26T14:03:24.467Z",
-      "updatedAt": "2026-06-12T04:32:54.346Z",
+      "updatedAt": "2026-12-24T16:06:47.069Z",
       "__v": 0,
-      "oldImage": "1779804202818-8cec877b.jpg"
+      "oldImage": "1779804202818-8cec877b.jpg",
+      "gameplayLink": ""
     },
     {
       "_id": "6a15a8aeac4186cff420c76f",
