@@ -24216,31 +24216,37 @@
     {
       "_id": "68e8798015c995261125795c",
       "id": "YUfcWbKG",
-      "name": "Little Nightmares 3 ",
-      "image": "1760065919404-fe7fed30.webp",
+      "name": "Little Nightmares 3",
+      "image": "1798151554841-9b2e993a.webp",
       "format": 8,
       "language": "Multi-Idioma",
       "genre": [
         3,
         31,
         1,
-        139
+        174
       ],
-      "size": "8 GB",
+      "size": "8GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://terabox.com/s/1F_1oZO9qH9OKruzCM7sMoQ",
-          "_id": "68e8798015c995261125795d"
+          "_id": "6b2d9d842a191d235778c1e1"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/QZZd",
+          "_id": "6b2d9d842a191d235778c1e2"
         }
       ],
       "emulatorId": 8,
       "captures": [],
       "createdAt": "2025-10-10T03:12:00.266Z",
-      "updatedAt": "2026-06-12T04:32:54.345Z",
+      "updatedAt": "2026-12-24T22:32:36.528Z",
       "__v": 0,
       "oldImage": "1760065919404-fe7fed30.webp",
-      "isUpdate": true
+      "isUpdate": true,
+      "gameplayLink": ""
     },
     {
       "_id": "68f132426336ec46e64ed5b5",
