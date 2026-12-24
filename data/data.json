@@ -10750,30 +10750,36 @@
       "_id": "68e08df59e798a708ef8c6c4",
       "id": "C-Qkt2_b",
       "name": "Metroid Prime Remastered",
-      "image": "Metroid Prime Remastered.webp",
-      "format": 2,
+      "image": "1798152543012-6526322e.webp",
+      "format": 8,
       "language": "Multi-Idioma",
       "genre": [
         2,
-        3,
+        4,
         35,
         50
       ],
-      "size": "7.2 Gb",
+      "size": "7,2GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1k8bKJLnTypvPctE-QH5oPw",
-          "_id": "68e08df59e798a708ef8c6c5"
+          "_id": "6b2da1602a191d23577a2b08"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/sTgXqK24GnxY",
+          "_id": "6b2da1602a191d23577a2b09"
         }
       ],
       "emulatorId": 8,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:09.425Z",
-      "updatedAt": "2026-06-12T04:32:54.344Z",
+      "updatedAt": "2026-12-24T22:49:04.581Z",
       "oldImage": "Metroid Prime Remastered.webp",
-      "isUpdate": true
+      "isUpdate": true,
+      "gameplayLink": ""
     },
     {
       "_id": "68e08df59e798a708ef8c6c6",
