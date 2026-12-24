@@ -9312,7 +9312,6 @@
       "oldImage": "Kirby's Return to Dream Land Deluxe.jpeg"
     },
     {
-      "isUpdate": false,
       "_id": "68e08df59e798a708ef8c6a6",
       "id": "0yP8qWFm",
       "name": "Luigi's Mansion 3",
@@ -9342,9 +9341,10 @@
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:09.421Z",
-      "updatedAt": "2026-12-24T22:33:09.546Z",
+      "updatedAt": "2026-12-24T22:33:09.595Z",
       "oldImage": "Luigis Mansion 3.webp",
-      "gameplayLink": ""
+      "gameplayLink": "",
+      "isUpdate": true
     },
     {
       "_id": "68e08df59e798a708ef8c6a8",
