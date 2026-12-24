@@ -30800,35 +30800,42 @@
       "_id": "6a13e8c0ac4186cff4204955",
       "id": "54xSNG9F",
       "name": "Mega Man Star Force Legacy Collection",
-      "image": "1779689662974-2b7986dd.webp",
+      "image": "1798152362868-d23f3498.webp",
       "format": 8,
       "language": "Multi-Idioma",
       "genre": [
         2,
-        50,
         93,
+        79,
+        50,
         22
       ],
-      "size": "8.2 Gb",
+      "size": "8,2GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1ZW4Il4jKC_n-CGULiPJuAw",
-          "_id": "6a13e8c0ac4186cff4204956"
+          "_id": "6b2da0ac2a191d235779dad8"
         },
         {
           "type": "actualizacion",
           "link": "https://cuty.io/4VZzP",
-          "_id": "6a13e8c0ac4186cff4204957"
+          "_id": "6b2da0ac2a191d235779dad9"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/5V5idcd",
+          "_id": "6b2da0ac2a191d235779dada"
         }
       ],
       "emulatorId": 8,
       "isUpdate": false,
       "captures": [],
       "createdAt": "2026-05-25T06:14:24.206Z",
-      "updatedAt": "2026-06-12T04:32:54.346Z",
+      "updatedAt": "2026-12-24T22:46:04.795Z",
       "__v": 0,
-      "oldImage": "1779689662974-2b7986dd.jpg"
+      "oldImage": "1779689662974-2b7986dd.jpg",
+      "gameplayLink": ""
     },
     {
       "_id": "6a13e922ac4186cff42056aa",
