@@ -24130,15 +24130,21 @@
           "type": "terabox",
           "link": "https://terabox.com/s/1aH-LFyRqL9i2CZkRwicpEQ",
           "_id": "68e08df89e798a708ef8caa5"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/e7rQ7uqrckb",
+          "_id": "6b2d6ab079c09e9284948c4f"
         }
       ],
       "emulatorId": 8,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-08T03:01:12.243Z",
-      "updatedAt": "2026-06-12T04:32:54.345Z",
+      "updatedAt": "2026-12-24T18:55:44.263Z",
       "oldImage": "holsw62672vs.webp",
-      "isUpdate": true
+      "isUpdate": true,
+      "gameplayLink": ""
     },
     {
       "isUpdate": false,
