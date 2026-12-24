@@ -8924,30 +8924,41 @@
       "_id": "68e08df59e798a708ef8c68f",
       "id": "xI3ZSNJo",
       "name": "Fire Emblem Warriors Three Hopes",
-      "image": "Fire Emblem Warriors Three Hopes.webp",
-      "format": 2,
+      "image": "1798132489330-1a660dad.webp",
+      "format": 8,
       "language": "Multi-Idioma",
       "genre": [
         28,
-        57,
         83,
+        57,
         55
       ],
-      "size": "14.4 Gb",
+      "size": "14,4GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1b3uI1zzobN_e2T0X2cp6IQ",
-          "_id": "68e08df59e798a708ef8c690"
+          "_id": "6b2d530b79c09e9284927d50"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/7Epmab3gVZ3",
+          "_id": "6b2d530b79c09e9284927d51"
+        },
+        {
+          "type": "thecimberroms.com",
+          "link": "https://thecimberroms.com",
+          "_id": "6b2d530b79c09e9284927d52"
         }
       ],
       "emulatorId": 8,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:09.421Z",
-      "updatedAt": "2026-06-12T04:32:54.344Z",
+      "updatedAt": "2026-12-24T17:14:51.097Z",
       "oldImage": "Fire Emblem Warriors Three Hopes.webp",
-      "isUpdate": true
+      "isUpdate": true,
+      "gameplayLink": ""
     },
     {
       "_id": "68e08df59e798a708ef8c691",
