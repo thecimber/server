@@ -10645,30 +10645,36 @@
       "_id": "68e08df59e798a708ef8c6be",
       "id": "39Bo5fRt",
       "name": "Metro Light Redux",
-      "image": "Metro Light Redux.webp",
-      "format": 2,
+      "image": "1798152428273-7466a7d9.webp",
+      "format": 8,
       "language": "Multi-Idioma",
       "genre": [
-        21,
-        31,
         35,
-        123
+        31,
+        21,
+        166
       ],
-      "size": "8.2 Gb",
+      "size": "8,2GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1ubam2UcSQ-hAHl_cBUNhNA",
-          "_id": "68e08df59e798a708ef8c6bf"
+          "_id": "6b2da0ee2a191d235779fae4"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/FOsF8uzw",
+          "_id": "6b2da0ee2a191d235779fae5"
         }
       ],
       "emulatorId": 8,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:09.425Z",
-      "updatedAt": "2026-06-12T04:32:54.344Z",
+      "updatedAt": "2026-12-24T22:47:10.026Z",
       "oldImage": "Metro Light Redux.webp",
-      "isUpdate": true
+      "isUpdate": true,
+      "gameplayLink": ""
     },
     {
       "_id": "68e08df59e798a708ef8c6c0",
