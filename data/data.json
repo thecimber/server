@@ -9458,28 +9458,33 @@
       "_id": "68e08df59e798a708ef8c6b0",
       "id": "9bONH8Wo",
       "name": "Mario and Sonic at the Olympic Games Tokyo",
-      "image": "Mario and Sonic at the Olympic Games Tokyo.webp",
+      "image": "1798146067581-22a6ffaf.webp",
       "format": 2,
       "language": "Multi-Idioma",
       "genre": [
-        4,
-        19
+        4
       ],
-      "size": "6.9 Gb",
+      "size": "6,9 GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1bmgIbZniaL2zzyCAwk95Ug",
-          "_id": "68e08df59e798a708ef8c6b1"
+          "_id": "6b2d8815047611d965766c89"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/OljGUjP8s8p1",
+          "_id": "6b2d8815047611d965766c8a"
         }
       ],
       "emulatorId": 8,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:09.421Z",
-      "updatedAt": "2026-06-12T04:32:54.344Z",
+      "updatedAt": "2026-12-24T21:01:09.562Z",
       "isUpdate": true,
-      "oldImage": "Mario and Sonic at the Olympic Games Tokyo.webp"
+      "oldImage": "Mario and Sonic at the Olympic Games Tokyo.webp",
+      "gameplayLink": ""
     },
     {
       "_id": "68e08df59e798a708ef8c673",
