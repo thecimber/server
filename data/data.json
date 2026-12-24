@@ -35222,6 +35222,37 @@
       "createdAt": "2026-12-24T16:44:45.773Z",
       "updatedAt": "2026-12-24T16:44:45.773Z",
       "__v": 0
+    },
+    {
+      "_id": "6b2d4d4079c09e928491bfa3",
+      "id": "VZKX9-FY",
+      "name": "Dragon Ball Sparking Zero",
+      "image": "1798131006394-5634f247.webp",
+      "gameplayLink": "",
+      "format": 9,
+      "language": "Multi-Idioma",
+      "genre": [
+        47
+      ],
+      "size": "7GB",
+      "downloadMethods": [
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/qDXEFuwoh1",
+          "_id": "6b2d4d4079c09e928491bfa4"
+        },
+        {
+          "type": "actualizacion",
+          "link": "https://gofile.io/d/rKAPBy",
+          "_id": "6b2d4d4079c09e928491bfa5"
+        }
+      ],
+      "emulatorId": 8,
+      "isUpdate": false,
+      "captures": [],
+      "createdAt": "2026-12-24T16:50:08.429Z",
+      "updatedAt": "2026-12-24T16:50:08.429Z",
+      "__v": 0
     }
   ],
   "emulators": [
