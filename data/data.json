@@ -10674,30 +10674,36 @@
       "_id": "68e08df59e798a708ef8c6c0",
       "id": "uU7SBDV6",
       "name": "Metro Redux 2033",
-      "image": "Metro Redux 2033.webp",
-      "format": 2,
+      "image": "1798152397212-81ee2496.webp",
+      "format": 9,
       "language": "Multi-Idioma",
       "genre": [
-        21,
-        31,
         35,
+        31,
+        21,
         123
       ],
-      "size": "6.7 Gb",
+      "size": "6,7GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1ubam2UcSQ-hAHl_cBUNhNA",
-          "_id": "68e08df59e798a708ef8c6c1"
+          "_id": "6b2da0cf2a191d235779eade"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/FOsF8uzw",
+          "_id": "6b2da0cf2a191d235779eadf"
         }
       ],
       "emulatorId": 8,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:09.425Z",
-      "updatedAt": "2026-06-12T04:32:54.344Z",
+      "updatedAt": "2026-12-24T22:46:39.000Z",
       "oldImage": "Metro Redux 2033.webp",
-      "isUpdate": true
+      "isUpdate": true,
+      "gameplayLink": ""
     },
     {
       "_id": "68e08df59e798a708ef8c6c2",
