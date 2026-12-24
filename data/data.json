@@ -8980,15 +8980,21 @@
           "type": "terabox",
           "link": "https://1024terabox.com/s/1AG11jVlIqRSljiY7RsqVgg",
           "_id": "68e08df59e798a708ef8c692"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/nSA43qq3e5E",
+          "_id": "6b2d6a3079c09e92849443b3"
         }
       ],
       "emulatorId": 8,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:09.421Z",
-      "updatedAt": "2026-06-12T04:32:54.344Z",
+      "updatedAt": "2026-12-24T18:53:36.603Z",
       "oldImage": "Gift.webp",
-      "isUpdate": true
+      "isUpdate": true,
+      "gameplayLink": ""
     },
     {
       "_id": "68e08df59e798a708ef8c693",
