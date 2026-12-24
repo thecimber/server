@@ -35533,6 +35533,41 @@
       "createdAt": "2026-12-24T20:45:01.326Z",
       "updatedAt": "2026-12-24T22:31:21.697Z",
       "__v": 0
+    },
+    {
+      "_id": "6b2da05c2a191d235779c02b",
+      "id": "ZyZE-iju",
+      "name": "Marvel Maximum Collection",
+      "image": "1798152282293-a342077e.webp",
+      "gameplayLink": "",
+      "format": 8,
+      "language": "Multi-Idioma",
+      "genre": [
+        2,
+        43,
+        45,
+        17,
+        86
+      ],
+      "size": "1,4GB",
+      "downloadMethods": [
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/VlRvQ",
+          "_id": "6b2da05c2a191d235779c02c"
+        },
+        {
+          "type": "actualizacion",
+          "link": "https://cuty.io/SCZmHrMHNGE",
+          "_id": "6b2da05c2a191d235779c02d"
+        }
+      ],
+      "emulatorId": 8,
+      "isUpdate": false,
+      "captures": [],
+      "createdAt": "2026-12-24T22:44:44.041Z",
+      "updatedAt": "2026-12-24T22:44:44.041Z",
+      "__v": 0
     }
   ],
   "emulators": [
