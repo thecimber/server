@@ -10045,29 +10045,35 @@
       "_id": "68e08df59e798a708ef8c665",
       "id": "jtCSZnPE",
       "name": "CRYPT CUSTODIAN",
-      "image": "CRYPT CUSTODIAN.webp",
-      "format": 2,
+      "image": "1798129163920-82279306.webp",
+      "format": 8,
       "language": "Multi-Idioma",
       "genre": [
-        2,
         58,
-        100
+        100,
+        2
       ],
-      "size": "568 Mb",
+      "size": "568MB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1l4l9UiZ6SYFbdhF8QoPYlA",
-          "_id": "68e08df59e798a708ef8c666"
+          "_id": "6b2d460d79c09e928490e98e"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/9qRU",
+          "_id": "6b2d460d79c09e928490e98f"
         }
       ],
       "emulatorId": 8,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:09.421Z",
-      "updatedAt": "2026-06-12T04:32:54.344Z",
+      "updatedAt": "2026-12-24T16:19:25.787Z",
       "oldImage": "CRYPT CUSTODIAN.webp",
-      "isUpdate": true
+      "isUpdate": true,
+      "gameplayLink": ""
     },
     {
       "_id": "68e08df59e798a708ef8c663",
