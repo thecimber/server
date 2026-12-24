@@ -30153,29 +30153,36 @@
       "_id": "6a1214acac4186cff41a0b38",
       "id": "PTalYh8R",
       "name": "Little Nightmares 2",
-      "image": "1779569835102-cb7f9056.webp",
+      "image": "1798145143914-dca635d4.webp",
       "format": 9,
       "language": "Multi-Idioma",
       "genre": [
-        3,
         31,
-        139
+        3,
+        1,
+        49
       ],
-      "size": "7 Gb",
+      "size": "7GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://terabox.com/s/1qwHx1QF1L1MnhOdK8NeyXg",
-          "_id": "6a1214acac4186cff41a0b39"
+          "_id": "6b2d8479047611d965765cb0"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/D626UJywSuM",
+          "_id": "6b2d8479047611d965765cb1"
         }
       ],
       "emulatorId": 8,
       "isUpdate": false,
       "captures": [],
       "createdAt": "2026-05-23T20:57:16.236Z",
-      "updatedAt": "2026-06-12T04:32:54.346Z",
+      "updatedAt": "2026-12-24T20:45:45.727Z",
       "__v": 0,
-      "oldImage": "1779569835102-cb7f9056.jpg"
+      "oldImage": "1779569835102-cb7f9056.jpg",
+      "gameplayLink": ""
     },
     {
       "_id": "6a125e6bac4186cff41c4b5d",
