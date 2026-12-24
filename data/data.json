@@ -9417,33 +9417,39 @@
       "gameplayLink": ""
     },
     {
-      "isUpdate": false,
       "_id": "68e08df59e798a708ef8c6ac",
       "id": "utjwILsG",
       "name": "Mario + Rabbids Sparks of Hope",
-      "image": "Mario + Rabbids Sparks of Hope.webp",
-      "format": 2,
+      "image": "1798152153736-1b58f72d.webp",
+      "format": 9,
       "language": "Multi-Idioma",
       "genre": [
-        3,
         28,
         83,
+        3,
         72
       ],
-      "size": "9.6 Gb",
+      "size": "9,6 GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/18uLiFFStmi3N4vpd-PCgzQ",
-          "_id": "68e08df59e798a708ef8c6ad"
+          "_id": "6b2d9fdb2a191d2357798056"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/iAAwtJ",
+          "_id": "6b2d9fdb2a191d2357798057"
         }
       ],
       "emulatorId": 8,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:09.421Z",
-      "updatedAt": "2026-06-12T04:32:54.344Z",
-      "oldImage": "Mario + Rabbids Sparks of Hope.webp"
+      "updatedAt": "2026-12-24T22:42:35.849Z",
+      "oldImage": "Mario + Rabbids Sparks of Hope.webp",
+      "gameplayLink": "",
+      "isUpdate": true
     },
     {
       "_id": "68e08df59e798a708ef8c6ae",
