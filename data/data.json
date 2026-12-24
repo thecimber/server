@@ -31436,34 +31436,40 @@
     {
       "_id": "6a18886086205522b1930ade",
       "id": "qN3z9Hmi",
-      "name": "LumenTale Memories Of trey ",
-      "image": "1779992670736-0ee25de2.webp",
+      "name": "LumenTale Memories Of trey",
+      "image": "1798151628447-7e8170ad.webp",
       "gameplayLink": "",
       "format": 8,
       "language": "Multi-Idioma",
       "genre": [
+        93,
+        2,
         3,
-        179,
         180
       ],
-      "size": "4.5 Gb",
+      "size": "4,5GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1LGx2oU3Y_15l63tmVp9urQ",
-          "_id": "6a18886086205522b1930adf"
+          "_id": "6b2d9dce2a191d235778e187"
         },
         {
           "type": "actualizacion",
           "link": "https://cuty.io/3tzCwk",
-          "_id": "6a18886086205522b1930ae0"
+          "_id": "6b2d9dce2a191d235778e188"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/m0QP30uut2lJ",
+          "_id": "6b2d9dce2a191d235778e189"
         }
       ],
       "emulatorId": 8,
       "isUpdate": false,
       "captures": [],
       "createdAt": "2026-05-28T18:24:32.311Z",
-      "updatedAt": "2026-06-12T04:32:54.346Z",
+      "updatedAt": "2026-12-24T22:33:50.400Z",
       "__v": 0,
       "oldImage": "1779992670736-0ee25de2.jpg"
     },
