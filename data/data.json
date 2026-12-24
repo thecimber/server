@@ -30818,31 +30818,32 @@
       "_id": "6a15a932ac4186cff420d4dc",
       "id": "OxQ2ifTS",
       "name": "BloodShed",
-      "image": "1779804464458-54349a67.webp",
+      "image": "1798128790066-67d5e409.webp",
       "format": 8,
       "language": "Multi-Idioma",
       "genre": [
+        169,
+        58,
         2,
         21,
-        58,
-        169,
         20
       ],
-      "size": "600 Mb",
+      "size": "600MB",
       "downloadMethods": [
         {
           "type": "terabox",
-          "link": "https://1024terabox.com/s/1kQQfyhYPgykjTv37TzkhlQ",
-          "_id": "6a15a932ac4186cff420d4dd"
+          "link": "https://cuty.io/rhmVed",
+          "_id": "6b2d449879c09e9284909350"
         }
       ],
       "emulatorId": 8,
       "isUpdate": false,
       "captures": [],
       "createdAt": "2026-05-26T14:07:46.188Z",
-      "updatedAt": "2026-06-12T04:32:54.346Z",
+      "updatedAt": "2026-12-24T16:13:12.238Z",
       "__v": 0,
-      "oldImage": "1779804464458-54349a67.jpg"
+      "oldImage": "1779804464458-54349a67.jpg",
+      "gameplayLink": ""
     },
     {
       "_id": "6a15a9a7ac4186cff420e24b",
