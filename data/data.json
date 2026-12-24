@@ -9125,15 +9125,21 @@
           "type": "terabox",
           "link": "https://1024terabox.com/s/1PvZRr0dMBzJ6mpzpXejtiw",
           "_id": "68e08df59e798a708ef8c69b"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/ihW3gDqw0aq",
+          "_id": "6b2d6aea79c09e928494ab7c"
         }
       ],
       "emulatorId": 8,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:09.421Z",
-      "updatedAt": "2026-06-12T04:32:54.344Z",
+      "updatedAt": "2026-12-24T18:56:42.963Z",
       "oldImage": "Hyrule Warriors Definitive Edition.webp",
-      "isUpdate": true
+      "isUpdate": true,
+      "gameplayLink": ""
     },
     {
       "_id": "68e08df59e798a708ef8c69c",
