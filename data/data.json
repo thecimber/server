@@ -8661,30 +8661,36 @@
       "_id": "68e08df59e798a708ef8c67f",
       "id": "Feze6cEj",
       "name": "Elsie",
-      "image": "Elsie.webp",
-      "format": 2,
+      "image": "1798131798477-f4b7be5f.webp",
+      "format": 8,
       "language": "Multi-Idioma",
       "genre": [
-        1,
         2,
+        1,
         58,
         50
       ],
-      "size": "628 Mb",
+      "size": "628MB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1NrCWKcbooHsvFdGjmx-sDg",
-          "_id": "68e08df59e798a708ef8c680"
+          "_id": "6b2d505879c09e9284921178"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/4euwWaQ5IeM",
+          "_id": "6b2d505879c09e9284921179"
         }
       ],
       "emulatorId": 8,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:09.421Z",
-      "updatedAt": "2026-06-12T04:32:54.344Z",
+      "updatedAt": "2026-12-24T17:03:20.292Z",
       "oldImage": "Elsie.webp",
-      "isUpdate": true
+      "isUpdate": true,
+      "gameplayLink": ""
     },
     {
       "_id": "68e08df59e798a708ef8c681",
