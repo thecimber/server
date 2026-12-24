@@ -9215,30 +9215,36 @@
       "_id": "68e08df59e798a708ef8c6a0",
       "id": "K5TFXBih",
       "name": "Kirby Fighters 2",
-      "image": "Kirby Fighters 2.webp",
-      "format": 2,
+      "image": "1798145060372-f00fe478.webp",
+      "format": 8,
       "language": "Multi-Idioma",
       "genre": [
-        2,
         3,
+        2,
         1,
         55
       ],
-      "size": "1.2 Gb",
+      "size": "1,2GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/13y5CFUs1xPtK1sM6Ssbq0Q",
-          "_id": "68e08df59e798a708ef8c6a1"
+          "_id": "6b2d8426047611d965764271"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/1Jx8geE",
+          "_id": "6b2d8426047611d965764272"
         }
       ],
       "emulatorId": 8,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:09.421Z",
-      "updatedAt": "2026-06-12T04:32:54.344Z",
+      "updatedAt": "2026-12-24T20:44:22.083Z",
       "oldImage": "Kirby Fighters 2.webp",
-      "isUpdate": true
+      "isUpdate": true,
+      "gameplayLink": ""
     },
     {
       "_id": "68e08df59e798a708ef8c6a2",
