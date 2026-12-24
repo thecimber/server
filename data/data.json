@@ -9656,7 +9656,7 @@
       "size": "5.6 Gb",
       "downloadMethods": [
         {
-          "type": "terabox",
+          "type": "mediafire",
           "link": "https://1024terabox.com/s/1hrkeU7C1kN6-3Eyjw008aA",
           "_id": "68e08df59e798a708ef8c644"
         }
@@ -9665,9 +9665,10 @@
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:09.421Z",
-      "updatedAt": "2026-06-12T04:32:54.344Z",
+      "updatedAt": "2026-12-24T04:10:58.902Z",
       "oldImage": "9 R.I.P [9 RIP].webp",
-      "isUpdate": true
+      "isUpdate": true,
+      "gameplayLink": ""
     },
     {
       "_id": "68e08df59e798a708ef8c645",
