@@ -10184,30 +10184,36 @@
       "_id": "68e08df59e798a708ef8c651",
       "id": "TXzjP7WH",
       "name": "Atelier Yumia: The Alchemist of Memories & the Envisioned Land",
-      "image": "Atelier Yumia: The Alchemist of Memories & the Envisioned Land.webp",
-      "format": 2,
+      "image": "1798127680684-ab2fe228.webp",
+      "format": 8,
       "language": "Multi-Idioma",
       "genre": [
-        3,
-        55,
         57,
-        98
+        3,
+        98,
+        55
       ],
-      "size": "4.0 Gb",
+      "size": "4GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1VpKz6mquavESJhLBa2lg8Q",
-          "_id": "68e08df59e798a708ef8c652"
+          "_id": "6b2d404279c09e92849000de"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/f99nZc",
+          "_id": "6b2d404279c09e92849000df"
         }
       ],
       "emulatorId": 8,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:09.421Z",
-      "updatedAt": "2026-06-12T04:32:54.344Z",
+      "updatedAt": "2026-12-24T15:54:42.434Z",
       "oldImage": "Atelier Yumia: The Alchemist of Memories & the Envisioned Land.webp",
-      "isUpdate": true
+      "isUpdate": true,
+      "gameplayLink": ""
     },
     {
       "_id": "68e08df59e798a708ef8c659",
