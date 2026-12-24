@@ -10299,30 +10299,36 @@
       "_id": "68e08df59e798a708ef8c661",
       "id": "u785cl6d",
       "name": "Captain Tsubasa Rise of New Champions",
-      "image": "Captain Tsubasa Rise of New Champions.webp",
-      "format": 2,
+      "image": "1798128937834-6e5ef640.webp",
+      "format": 8,
       "language": "Multi-Idioma",
       "genre": [
-        22,
-        6,
         4,
+        6,
+        22,
         86
       ],
-      "size": "16.6 Gb",
+      "size": "16,6GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/17q-0KrqPEMOYPRT83ac3pw",
-          "_id": "68e08df59e798a708ef8c662"
+          "_id": "6b2d452b79c09e928490ac9c"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/eRgDFzUi",
+          "_id": "6b2d452b79c09e928490ac9d"
         }
       ],
       "emulatorId": 8,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:09.421Z",
-      "updatedAt": "2026-06-12T04:32:54.344Z",
+      "updatedAt": "2026-12-24T16:15:39.675Z",
       "oldImage": "Captain Tsubasa Rise of New Champions.webp",
-      "isUpdate": true
+      "isUpdate": true,
+      "gameplayLink": ""
     },
     {
       "_id": "68e08df59e798a708ef8c6b8",
