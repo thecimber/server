@@ -35081,6 +35081,35 @@
       "createdAt": "2026-12-13T18:05:56.545Z",
       "updatedAt": "2026-12-13T18:05:56.545Z",
       "__v": 0
+    },
+    {
+      "_id": "6b2d3fb879c09e92848fecc5",
+      "id": "tcTdUyfx",
+      "name": "Assassin's Creed The ezio collection",
+      "image": "1798127542860-bcb7e228.webp",
+      "gameplayLink": "",
+      "format": 9,
+      "language": "Desconocido",
+      "genre": [
+        2,
+        3,
+        8,
+        12
+      ],
+      "size": "18GB",
+      "downloadMethods": [
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/OXSKa3ECJj",
+          "_id": "6b2d3fb879c09e92848fecc6"
+        }
+      ],
+      "emulatorId": 8,
+      "isUpdate": false,
+      "captures": [],
+      "createdAt": "2026-12-24T15:52:24.438Z",
+      "updatedAt": "2026-12-24T15:52:24.438Z",
+      "__v": 0
     }
   ],
   "emulators": [
