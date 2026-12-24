@@ -9394,29 +9394,40 @@
       "_id": "68e08df59e798a708ef8c66f",
       "id": "kKanZM95",
       "name": "Donkey Kong Country Returns HD",
-      "image": "Donkey Kong Country Returns HD.webp",
-      "format": 2,
+      "image": "1798129583800-43c90c25.webp",
+      "format": 8,
       "language": "Multi-Idioma",
       "genre": [
         1,
         3,
         2
       ],
-      "size": "8.9 Gb",
+      "size": "8,9GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1A4auqd5BE3PDjrMvdrPKnw",
-          "_id": "68e08df59e798a708ef8c670"
+          "_id": "6b2d47b179c09e9284914035"
+        },
+        {
+          "type": "cuty.io",
+          "link": "https://cuty.io/07njjcjehH",
+          "_id": "6b2d47b179c09e9284914036"
+        },
+        {
+          "type": "thecimberroms.com",
+          "link": "https://thecimberroms.com",
+          "_id": "6b2d47b179c09e9284914037"
         }
       ],
       "emulatorId": 8,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:09.421Z",
-      "updatedAt": "2026-06-12T04:32:54.344Z",
+      "updatedAt": "2026-12-24T16:26:25.968Z",
       "oldImage": "Donkey Kong Country Returns HD.webp",
-      "isUpdate": true
+      "isUpdate": true,
+      "gameplayLink": ""
     },
     {
       "_id": "68e08df59e798a708ef8c633",
@@ -33757,10 +33768,10 @@
         }
       ],
       "emulatorId": 8,
-      "isUpdate": false,
+      "isUpdate": true,
       "captures": [],
       "createdAt": "2026-07-09T16:11:41.600Z",
-      "updatedAt": "2026-12-24T16:25:20.145Z",
+      "updatedAt": "2026-12-24T16:25:20.181Z",
       "__v": 0
     },
     {
