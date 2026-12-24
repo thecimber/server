@@ -9767,8 +9767,8 @@
       "_id": "68e08df59e798a708ef8c64b",
       "id": "4CagF1mx",
       "name": "Assassin's Creed 3 remastered",
-      "image": "Assassin's Creed 3 remastered (Europe).webp",
-      "format": 2,
+      "image": "1798087707530-19387b81.webp",
+      "format": 9,
       "language": "Multi-Idioma",
       "genre": [
         2,
@@ -9776,21 +9776,22 @@
         8,
         12
       ],
-      "size": "21.9 Gb",
+      "size": "21GB",
       "downloadMethods": [
         {
           "type": "terabox",
-          "link": "https://1024terabox.com/s/1pfuU0XnjiCT0vxNaUC-fvQ",
-          "_id": "68e08df59e798a708ef8c64c"
+          "link": "https://cuty.io/wjaVMI",
+          "_id": "6b2ca41d79c09e92848f9c2e"
         }
       ],
       "emulatorId": 8,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:09.421Z",
-      "updatedAt": "2026-06-12T04:32:54.344Z",
+      "updatedAt": "2026-12-24T04:48:29.244Z",
       "oldImage": "Assassin's Creed 3 remastered (Europe).webp",
-      "isUpdate": true
+      "isUpdate": true,
+      "gameplayLink": ""
     },
     {
       "isUpdate": false,
