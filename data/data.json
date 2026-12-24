@@ -33734,28 +33734,33 @@
       "_id": "6a4fc83d14dabecb3ed29623",
       "id": "oPNtk-fI",
       "name": "Digimon Story Time Stranger",
-      "image": "1783613500163-d50f6b67.webp",
+      "image": "1798129518344-ae4560e7.webp",
       "gameplayLink": "",
       "format": 9,
       "language": "Multi-Idioma",
       "genre": [
-        3,
         93,
-        122
+        3,
+        188
       ],
       "size": "13,5GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1B61Z6NiNTvmVQ4ilR9KniA",
-          "_id": "6a4fc83d14dabecb3ed29624"
+          "_id": "6b2d477079c09e92849130e3"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/v2KEfE",
+          "_id": "6b2d477079c09e92849130e4"
         }
       ],
       "emulatorId": 8,
       "isUpdate": false,
       "captures": [],
       "createdAt": "2026-07-09T16:11:41.600Z",
-      "updatedAt": "2026-07-09T16:11:41.600Z",
+      "updatedAt": "2026-12-24T16:25:20.145Z",
       "__v": 0
     },
     {
@@ -37108,6 +37113,14 @@
       "name": "Fighting",
       "createdAt": "2026-11-24T01:14:48.773Z",
       "updatedAt": "2026-11-24T01:14:48.773Z",
+      "__v": 0
+    },
+    {
+      "_id": "6b2d476d79c09e9284912bc9",
+      "id": 188,
+      "name": "Monstruos",
+      "createdAt": "2026-12-24T16:25:17.822Z",
+      "updatedAt": "2026-12-24T16:25:17.822Z",
       "__v": 0
     }
   ],
