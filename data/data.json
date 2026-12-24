@@ -35282,6 +35282,34 @@
       "createdAt": "2026-12-24T16:14:14.913Z",
       "updatedAt": "2026-12-24T16:14:14.913Z",
       "__v": 0
+    },
+    {
+      "_id": "6b2d46fc79c09e9284911760",
+      "id": "ZQ2LgBF8",
+      "name": "Demon Slayer -Kimetsu no Yaiba- The Hinokami Chronicles 2",
+      "image": "1798129402466-0362b6d5.webp",
+      "gameplayLink": "",
+      "format": 9,
+      "language": "Multi-Idioma",
+      "genre": [
+        2,
+        22,
+        24
+      ],
+      "size": "14,4GB",
+      "downloadMethods": [
+        {
+          "type": "terabox",
+          "link": "https://cuty.io/lBg9P9x5D",
+          "_id": "6b2d46fc79c09e9284911761"
+        }
+      ],
+      "emulatorId": 8,
+      "isUpdate": false,
+      "captures": [],
+      "createdAt": "2026-12-24T16:23:24.529Z",
+      "updatedAt": "2026-12-24T16:23:24.529Z",
+      "__v": 0
     }
   ],
   "emulators": [
