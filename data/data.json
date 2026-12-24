@@ -9985,32 +9985,39 @@
       "_id": "68e08df59e798a708ef8c669",
       "id": "8zXfr0UK",
       "name": "Dark Souls Remastered",
-      "image": "Dark Souls Remastered.webp",
-      "format": 2,
+      "image": "1798129308736-7eeb9a97.webp",
+      "format": 8,
       "language": "Multi-Idioma",
       "genre": [
         2,
-        27,
         93,
         120,
-        137,
-        160
+        160,
+        27,
+        37,
+        137
       ],
-      "size": "4.2 Gb",
+      "size": "4,2GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/19b2O46-ez_YpLDRbJCfm7A",
-          "_id": "68e08df59e798a708ef8c66a"
+          "_id": "6b2d469e79c09e928491081a"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/uTa3i3TOrHSZ",
+          "_id": "6b2d469e79c09e928491081b"
         }
       ],
       "emulatorId": 8,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:09.421Z",
-      "updatedAt": "2026-06-12T04:32:54.344Z",
+      "updatedAt": "2026-12-24T16:21:50.728Z",
       "oldImage": "Dark Souls Remastered.webp",
-      "isUpdate": true
+      "isUpdate": true,
+      "gameplayLink": ""
     },
     {
       "_id": "68e08df59e798a708ef8c667",
