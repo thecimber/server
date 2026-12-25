@@ -30691,31 +30691,37 @@
     {
       "_id": "6a1210cfac4186cff419072f",
       "id": "y86T5Rzr",
-      "name": "Xenoblade Chronicles 3 ",
-      "image": "1779568846097-e7765eee.webp",
+      "name": "Xenoblade Chronicles 3",
+      "image": "1798234846185-310aea5a.webp",
       "format": 9,
       "language": "Multi-Idioma",
       "genre": [
-        2,
-        57,
+        41,
         127,
+        2,
         136
       ],
-      "size": "20 Gb",
+      "size": "20GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1b4gDtXClLNB6toZ_WHxVcQ",
-          "_id": "6a1210cfac4186cff4190730"
+          "_id": "6b2ee2e07170794850ed82c5"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/EHxO",
+          "_id": "6b2ee2e07170794850ed82c6"
         }
       ],
       "emulatorId": 8,
       "isUpdate": false,
       "captures": [],
       "createdAt": "2026-05-23T20:40:47.152Z",
-      "updatedAt": "2026-06-12T04:32:54.346Z",
+      "updatedAt": "2026-12-25T21:40:48.247Z",
       "__v": 0,
-      "oldImage": "1779568846097-e7765eee.jpg"
+      "oldImage": "1779568846097-e7765eee.jpg",
+      "gameplayLink": ""
     },
     {
       "_id": "6a1214acac4186cff41a0b38",
