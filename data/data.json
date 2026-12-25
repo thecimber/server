@@ -12269,29 +12269,31 @@
       "_id": "68e08df59e798a708ef8c6e9",
       "id": "Ob2KzJ-6",
       "name": "Paper Mario The Origami King",
-      "image": "Paper Mario The Origami King.webp",
+      "image": "1798224815711-a3a1c285.webp",
       "format": 2,
       "language": "Multi-Idioma",
-      "genre": [
-        3,
-        7,
-        41
-      ],
-      "size": "8.01 Gb",
+      "genre": [],
+      "size": "8,01 GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1qILiWmXgkeJYqHrUCs7UxQ",
-          "_id": "68e08df59e798a708ef8c6ea"
+          "_id": "6b2ebbb12a191d23577bf77c"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/SeIU0bZ6i",
+          "_id": "6b2ebbb12a191d23577bf77d"
         }
       ],
       "emulatorId": 8,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:09.887Z",
-      "updatedAt": "2026-06-12T04:32:54.344Z",
+      "updatedAt": "2026-12-25T18:53:37.703Z",
       "isUpdate": true,
-      "oldImage": "Paper Mario The Origami King.webp"
+      "oldImage": "Paper Mario The Origami King.webp",
+      "gameplayLink": ""
     },
     {
       "_id": "68e08df59e798a708ef8c6eb",
