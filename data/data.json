@@ -13541,8 +13541,8 @@
       "_id": "68e08df59e798a708ef8c75c",
       "id": "B6Bb5InW",
       "name": "Virche Evermore -EpiC Lycoris",
-      "image": "Virche Evermore -EpiC Lycoris.webp",
-      "format": 2,
+      "image": "1798234658362-110c9192.webp",
+      "format": 8,
       "language": "Multi-Idioma",
       "genre": [
         23,
@@ -13550,21 +13550,27 @@
         140,
         95
       ],
-      "size": "16 GB",
+      "size": "16GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1jdGd4xpogw6iDfBWVQyaJA",
-          "_id": "68e08df59e798a708ef8c75d"
+          "_id": "6b2ee2247170794850ed3dc1"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/3cjM8M3oeN",
+          "_id": "6b2ee2247170794850ed3dc2"
         }
       ],
       "emulatorId": 8,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:09.891Z",
-      "updatedAt": "2026-06-12T04:32:54.344Z",
+      "updatedAt": "2026-12-25T21:37:40.038Z",
       "oldImage": "Virche Evermore -EpiC Lycoris.webp",
-      "isUpdate": true
+      "isUpdate": true,
+      "gameplayLink": ""
     },
     {
       "_id": "68e08df59e798a708ef8c760",
