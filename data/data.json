@@ -12637,31 +12637,37 @@
     {
       "_id": "68e08df59e798a708ef8c700",
       "id": "e6WrtOrq",
-      "name": "Pokemon Mystery Dungeon Rescue Team DX ",
-      "image": "Pokemon Mystery Dungeon Rescue Team DX.webp",
-      "format": 2,
+      "name": "Pokemon Mystery Dungeon Rescue Team DX",
+      "image": "1798226015148-ccb83a98.webp",
+      "format": 9,
       "language": "Multi-Idioma",
       "genre": [
-        3,
         57,
+        3,
         122,
         12
       ],
-      "size": "2.4 Gb",
+      "size": "2,4 GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1GMayL4uuV6QLK-agApV_7g",
-          "_id": "68e08df59e798a708ef8c701"
+          "_id": "6b2ec0602a191d23577d1e74"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/6bUHgglqDL",
+          "_id": "6b2ec0602a191d23577d1e75"
         }
       ],
       "emulatorId": 8,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:09.887Z",
-      "updatedAt": "2026-06-12T04:32:54.344Z",
+      "updatedAt": "2026-12-25T19:13:36.752Z",
       "oldImage": "Pokemon Mystery Dungeon Rescue Team DX.webp",
-      "isUpdate": true
+      "isUpdate": true,
+      "gameplayLink": ""
     },
     {
       "_id": "68e08df59e798a708ef8c6fe",
@@ -12699,7 +12705,6 @@
       "gameplayLink": ""
     },
     {
-      "isUpdate": false,
       "_id": "68e08df59e798a708ef8c6fb",
       "id": "ngJ_6iUy",
       "name": "Pokemon Let's go pikachu",
@@ -12734,9 +12739,10 @@
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:09.887Z",
-      "updatedAt": "2026-12-25T19:11:52.592Z",
+      "updatedAt": "2026-12-25T19:11:52.624Z",
       "oldImage": "Pokemon Let's go pikachu.webp",
-      "gameplayLink": ""
+      "gameplayLink": "",
+      "isUpdate": true
     },
     {
       "_id": "68e08df59e798a708ef8c6f9",
