@@ -10892,7 +10892,6 @@
       "gameplayLink": ""
     },
     {
-      "isUpdate": false,
       "_id": "68e08df59e798a708ef8c733",
       "id": "8d9JF9wq",
       "name": "Super Mario 3D All-Stars",
@@ -10919,9 +10918,10 @@
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:09.887Z",
-      "updatedAt": "2026-12-25T20:33:02.901Z",
+      "updatedAt": "2026-12-25T20:33:02.936Z",
       "oldImage": "Super Mario 3D All-Stars.webp",
-      "gameplayLink": ""
+      "gameplayLink": "",
+      "isUpdate": true
     },
     {
       "_id": "68e08df59e798a708ef8c714",
