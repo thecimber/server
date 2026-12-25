@@ -11195,31 +11195,37 @@
     {
       "_id": "68e08df59e798a708ef8c720",
       "id": "OA0hAofp",
-      "name": "Sonic Forces ",
-      "image": "Sonic Forces.webp",
-      "format": 2,
+      "name": "Sonic Forces",
+      "image": "1798230000168-7457ac73.webp",
+      "format": 8,
       "language": "Multi-Idioma",
       "genre": [
-        2,
-        3,
         1,
-        130
+        2,
+        130,
+        3
       ],
-      "size": "7.5 Gb",
+      "size": "7,5GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1X4IabUIHbzsc8XOCj0SgYw",
-          "_id": "68e08df59e798a708ef8c721"
+          "_id": "6b2ecff2088eb834e278084a"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/VARQHBAB",
+          "_id": "6b2ecff2088eb834e278084b"
         }
       ],
       "emulatorId": 8,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:09.887Z",
-      "updatedAt": "2026-06-12T04:32:54.344Z",
+      "updatedAt": "2026-12-25T20:20:02.069Z",
       "oldImage": "Sonic Forces.webp",
-      "isUpdate": true
+      "isUpdate": true,
+      "gameplayLink": ""
     },
     {
       "_id": "68e08df59e798a708ef8c71e",
