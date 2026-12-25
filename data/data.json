@@ -12463,31 +12463,37 @@
       "_id": "68e08df59e798a708ef8c70e",
       "id": "zPSnGAaz",
       "name": "Resident Evil 5",
-      "image": "Resident Evil 5.webp",
-      "format": 2,
+      "image": "1798229500697-1a027328.webp",
+      "format": 8,
       "language": "Multi-Idioma",
       "genre": [
-        2,
         31,
         21,
+        2,
         114,
         48
       ],
-      "size": "20.0 Gb",
+      "size": "20,1GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/14VHkolxbFQpZ8K98E0cGUA",
-          "_id": "68e08df59e798a708ef8c70f"
+          "_id": "6b2ecdfe088eb834e2772ec1"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/IYh5LO",
+          "_id": "6b2ecdfe088eb834e2772ec2"
         }
       ],
       "emulatorId": 8,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:09.887Z",
-      "updatedAt": "2026-06-12T04:32:54.344Z",
+      "updatedAt": "2026-12-25T20:11:42.449Z",
       "oldImage": "Resident Evil 5.webp",
-      "isUpdate": true
+      "isUpdate": true,
+      "gameplayLink": ""
     },
     {
       "_id": "68e08df59e798a708ef8c70c",
