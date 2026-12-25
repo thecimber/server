@@ -12315,32 +12315,35 @@
       "isUpdate": true
     },
     {
-      "isUpdate": false,
       "_id": "68e08df59e798a708ef8c6cf",
       "id": "xdHTEBar",
       "name": "Naruto Shippuden ultimate ninja Storm",
-      "image": "Naruto Shippuden ultimate ninja Storm.webp",
-      "format": 2,
+      "image": "1798160679268-a7fa5d19.webp",
+      "format": 8,
       "language": "Multi-Idioma",
       "genre": [
-        10,
+        65,
+        24,
+        2,
         22,
-        24
+        78
       ],
-      "size": "4.0 Gb",
+      "size": "5,2GB",
       "downloadMethods": [
         {
-          "type": "Mediafire",
+          "type": "cutty",
           "link": "https://cuty.io/EdVsnLdJdV",
-          "_id": "68e08df59e798a708ef8c6d0"
+          "_id": "6b2dc1282a191d23577aa709"
         }
       ],
       "emulatorId": 8,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:09.887Z",
-      "updatedAt": "2026-06-12T04:32:54.344Z",
-      "oldImage": "Naruto Shippuden ultimate ninja Storm.webp"
+      "updatedAt": "2026-12-25T01:04:40.926Z",
+      "oldImage": "Naruto Shippuden ultimate ninja Storm.webp",
+      "gameplayLink": "",
+      "isUpdate": true
     },
     {
       "_id": "68e08df59e798a708ef8c6f3",
