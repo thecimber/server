@@ -13658,30 +13658,36 @@
       "_id": "68e08df59e798a708ef8c768",
       "id": "GKT6YUZe",
       "name": "XIII",
-      "image": "XIII.webp",
+      "image": "1798235229348-c25112bb.webp",
       "format": 8,
       "language": "Multi-Idioma",
       "genre": [
-        2,
         35,
+        2,
         8,
         142
       ],
-      "size": "7.7 Gb",
+      "size": "7,7GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1MXv8JqRiaqJCOitx_plAgQ",
-          "_id": "68e08df59e798a708ef8c769"
+          "_id": "6b2ee45f7170794850edd945"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/DZSpC",
+          "_id": "6b2ee45f7170794850edd946"
         }
       ],
       "emulatorId": 8,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:09.891Z",
-      "updatedAt": "2026-06-12T04:32:54.344Z",
+      "updatedAt": "2026-12-25T21:47:11.002Z",
       "oldImage": "XIII.webp",
-      "isUpdate": true
+      "isUpdate": true,
+      "gameplayLink": ""
     },
     {
       "_id": "68e08df59e798a708ef8c76a",
