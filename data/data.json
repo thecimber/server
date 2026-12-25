@@ -22984,28 +22984,34 @@
       "_id": "68e08df89e798a708ef8ca70",
       "id": "gZITCQMN",
       "name": "Persona 5 Strikers ",
-      "image": "1rrKc_aAWz.webp",
+      "image": "1798225049283-bec2574d.webp",
       "format": 8,
       "language": "Multi-Idioma",
       "genre": [
         16,
         19
       ],
-      "size": "15,1 Gb",
+      "size": "15,1GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1F0fePixvY_y2dgNqxViNcw",
-          "_id": "68e08df89e798a708ef8ca71"
+          "_id": "6b2ebc9b2a191d23577c38ae"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/gx0CXtUs4LT",
+          "_id": "6b2ebc9b2a191d23577c38af"
         }
       ],
       "emulatorId": 8,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:12.242Z",
-      "updatedAt": "2026-06-12T04:32:54.345Z",
+      "updatedAt": "2026-12-25T18:57:31.201Z",
       "oldImage": "1rrKc_aAWz.webp",
-      "isUpdate": true
+      "isUpdate": true,
+      "gameplayLink": ""
     },
     {
       "_id": "68e08df89e798a708ef8ca72",
