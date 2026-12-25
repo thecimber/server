@@ -13693,30 +13693,36 @@
       "_id": "68e08df59e798a708ef8c76a",
       "id": "d7XeWY5R",
       "name": "Yu-Gi-Oh! EARLY DAYS COLLECTION",
-      "image": "Yu-Gi-Oh! EARLY DAYS COLLECTION.webp",
-      "format": 2,
+      "image": "1798235330482-357481ce.webp",
+      "format": 8,
       "language": "Multi-Idioma",
       "genre": [
-        22,
-        28,
         79,
+        28,
+        22,
         146
       ],
-      "size": "8.0 Gb",
+      "size": "8GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1epICfrVw5SOdAVXT3xymww",
-          "_id": "68e08df59e798a708ef8c76b"
+          "_id": "6b2ee4c47170794850ee075f"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/nVsqvjhCCAN",
+          "_id": "6b2ee4c47170794850ee0760"
         }
       ],
       "emulatorId": 8,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:09.891Z",
-      "updatedAt": "2026-06-12T04:32:54.344Z",
+      "updatedAt": "2026-12-25T21:48:52.373Z",
       "oldImage": "Yu-Gi-Oh! EARLY DAYS COLLECTION.webp",
-      "isUpdate": true
+      "isUpdate": true,
+      "gameplayLink": ""
     },
     {
       "_id": "68e08df59e798a708ef8c776",
