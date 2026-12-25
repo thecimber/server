@@ -10988,8 +10988,8 @@
       "_id": "68e08df59e798a708ef8c72f",
       "id": "bct_32Fs",
       "name": "Stray",
-      "image": "Stray.webp",
-      "format": 2,
+      "image": "1798230678821-8bc3917f.webp",
+      "format": 9,
       "language": "Multi-Idioma",
       "genre": [
         3,
@@ -10997,21 +10997,27 @@
         50,
         1
       ],
-      "size": "6.6 Gb",
+      "size": "6,6GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1fYua-3S9d6UqDn2W0RyQVA",
-          "_id": "68e08df59e798a708ef8c730"
+          "_id": "6b2ed298088eb834e278b0fd"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/VdFangu",
+          "_id": "6b2ed298088eb834e278b0fe"
         }
       ],
       "emulatorId": 8,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:09.887Z",
-      "updatedAt": "2026-06-12T04:32:54.344Z",
+      "updatedAt": "2026-12-25T20:31:20.604Z",
       "oldImage": "Stray.webp",
-      "isUpdate": true
+      "isUpdate": true,
+      "gameplayLink": ""
     },
     {
       "_id": "68e08df59e798a708ef8c72c",
