@@ -13267,37 +13267,42 @@
     {
       "_id": "68e08df59e798a708ef8c759",
       "id": "U9fKf8Di",
-      "name": "UNDER NIGHT IN-BIRTH II Sys:Celes ",
-      "image": "UNDER NIGHT IN-BIRTH II Sys:Celes.webp",
-      "format": 2,
+      "name": "UNDER NIGHT IN-BIRTH II Sys:Celes",
+      "image": "1798234602214-663ee451.webp",
+      "format": 3,
       "language": "Multi-Idioma",
       "genre": [
-        22,
-        24,
         65,
-        118,
-        32
+        24,
+        22,
+        118
       ],
-      "size": "3.0 Gb",
+      "size": "2,9GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1UWp9Kv0i_1Bv9OAE2rtoZg",
-          "_id": "68e08df59e798a708ef8c75a"
+          "_id": "6b2ee1ec7170794850ed2c86"
         },
         {
           "type": "actualizacion",
           "link": "https://cuty.io/WrVH9rz",
-          "_id": "68e08df59e798a708ef8c75b"
+          "_id": "6b2ee1ec7170794850ed2c87"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/BWZ3rqsSou",
+          "_id": "6b2ee1ec7170794850ed2c88"
         }
       ],
       "emulatorId": 8,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:09.891Z",
-      "updatedAt": "2026-06-12T04:32:54.344Z",
+      "updatedAt": "2026-12-25T21:36:44.083Z",
       "oldImage": "UNDER NIGHT IN-BIRTH II Sys:Celes.webp",
-      "isUpdate": true
+      "isUpdate": true,
+      "gameplayLink": ""
     },
     {
       "_id": "68e08df59e798a708ef8c75e",
