@@ -12158,30 +12158,36 @@
       "_id": "68e08df59e798a708ef8c6e3",
       "id": "ml4rNq07",
       "name": "Neva",
-      "image": "Neva.webp",
-      "format": 2,
+      "image": "1798174472820-891e8208.webp",
+      "format": 8,
       "language": "Multi-Idioma",
       "genre": [
-        1,
         3,
+        1,
         99,
         55
       ],
-      "size": "6.0 Gb",
+      "size": "6GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/17qUJ2g_jws0aRzVIMaKtJQ",
-          "_id": "68e08df59e798a708ef8c6e4"
+          "_id": "6b2df70a2a191d23577b43d9"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/6FxDjHA1",
+          "_id": "6b2df70a2a191d23577b43da"
         }
       ],
       "emulatorId": 8,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:09.887Z",
-      "updatedAt": "2026-06-12T04:32:54.344Z",
+      "updatedAt": "2026-12-25T04:54:34.687Z",
       "oldImage": "Neva.webp",
-      "isUpdate": true
+      "isUpdate": true,
+      "gameplayLink": ""
     },
     {
       "_id": "68e08df59e798a708ef8c6e5",
