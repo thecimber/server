@@ -31815,29 +31815,35 @@
       "_id": "6a19cf4086205522b193531f",
       "id": "2OXuMVXM",
       "name": "Poppy PlayTime Chapter 5",
-      "image": "1780076351157-23634aba.webp",
+      "image": "1798229347190-dc6eee09.webp",
       "gameplayLink": "",
       "format": 8,
       "language": "Multi-Idioma",
       "genre": [
         31,
-        21,
         49,
-        3
+        21,
+        3,
+        113
       ],
-      "size": "8.1 Gb",
+      "size": "8,1GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1KrffoScdCdf_diMX9lc28A",
-          "_id": "6a19cf4086205522b1935320"
+          "_id": "6b2ecd64088eb834e276ec35"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/G9cUu8OzV",
+          "_id": "6b2ecd64088eb834e276ec36"
         }
       ],
       "emulatorId": 8,
       "isUpdate": false,
       "captures": [],
       "createdAt": "2026-05-29T17:39:12.684Z",
-      "updatedAt": "2026-06-12T04:32:54.346Z",
+      "updatedAt": "2026-12-25T20:09:08.794Z",
       "__v": 0,
       "oldImage": "1780076351157-23634aba.jpg"
     },
