@@ -21787,14 +21787,14 @@
     {
       "_id": "68e08df79e798a708ef8c9ef",
       "id": "IPjBqOfF",
-      "name": "Poppy playtime chapter 4",
-      "image": "4hWDXXdtsB.webp",
+      "name": "Poppy PlayTime Chapter 4",
+      "image": "1798229309455-bdd39e32.webp",
       "format": 9,
-      "language": "Español",
+      "language": "Multi-Idioma",
       "genre": [
         31,
-        21,
         49,
+        21,
         3
       ],
       "size": "4GB",
@@ -21802,16 +21802,22 @@
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1UxNYDpAK36-t_mP5QDyC1Q",
-          "_id": "68e08df79e798a708ef8c9f0"
+          "_id": "6b2ecd3f088eb834e276db99"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/X3gKbQq2pM",
+          "_id": "6b2ecd3f088eb834e276db9a"
         }
       ],
       "emulatorId": 8,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:11.689Z",
-      "updatedAt": "2026-06-12T04:32:54.345Z",
+      "updatedAt": "2026-12-25T20:08:31.036Z",
       "oldImage": "4hWDXXdtsB.webp",
-      "isUpdate": true
+      "isUpdate": true,
+      "gameplayLink": ""
     },
     {
       "isUpdate": false,
