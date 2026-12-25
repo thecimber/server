@@ -11079,31 +11079,37 @@
     {
       "_id": "68e08df59e798a708ef8c728",
       "id": "Csrr1w2s",
-      "name": "Sonic Superstars ",
-      "image": "Sonic Superstars.webp",
-      "format": 2,
+      "name": "Sonic Superstars",
+      "image": "1798230178698-458934a5.webp",
+      "format": 8,
       "language": "Multi-Idioma",
       "genre": [
-        2,
         1,
+        2,
         130,
         131
       ],
-      "size": "9.0 Gb",
+      "size": "9GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1oLDcIlM1oVKS7_N_9ljTyQ",
-          "_id": "68e08df59e798a708ef8c729"
+          "_id": "6b2ed0a4088eb834e2785c76"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/yeK241a6S",
+          "_id": "6b2ed0a4088eb834e2785c77"
         }
       ],
       "emulatorId": 8,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:09.887Z",
-      "updatedAt": "2026-06-12T04:32:54.344Z",
+      "updatedAt": "2026-12-25T20:23:00.298Z",
       "oldImage": "Sonic Superstars.webp",
-      "isUpdate": true
+      "isUpdate": true,
+      "gameplayLink": ""
     },
     {
       "_id": "68e08df59e798a708ef8c726",
