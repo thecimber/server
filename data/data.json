@@ -20737,31 +20737,37 @@
     {
       "_id": "68e08df79e798a708ef8c9ab",
       "id": "YqMb8p8q",
-      "name": "Xenoblade Chronicles Definitive Edition ",
-      "image": "_pBczIIRtG.webp",
+      "name": "Xenoblade Chronicles Definitive Edition",
+      "image": "1798234887029-ca971154.webp",
       "format": 8,
       "language": "Multi-Idioma",
       "genre": [
-        2,
         57,
         127,
+        2,
         136
       ],
-      "size": "14.8 Gb",
+      "size": "14,8GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1lWiKH2fgib0DR99la3Nx6Q",
-          "_id": "68e08df79e798a708ef8c9ac"
+          "_id": "6b2ee3097170794850ed940c"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/S6bzzmeIJ34",
+          "_id": "6b2ee3097170794850ed940d"
         }
       ],
       "emulatorId": 8,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:11.680Z",
-      "updatedAt": "2026-06-12T04:32:54.345Z",
+      "updatedAt": "2026-12-25T21:41:29.091Z",
       "oldImage": "_pBczIIRtG.webp",
-      "isUpdate": true
+      "isUpdate": true,
+      "gameplayLink": ""
     },
     {
       "_id": "68e08df79e798a708ef8c9b1",
