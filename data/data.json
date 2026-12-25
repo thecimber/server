@@ -31766,37 +31766,43 @@
       "_id": "6a164c92ac4186cff421ccdf",
       "id": "VfZAjWrG",
       "name": "Space Adventure Cobra The Awakening",
-      "image": "1779846289592-d34e2dfc.webp",
-      "format": 8,
+      "image": "1798230251509-51e7f7af.webp",
+      "format": 9,
       "language": "Multi-Idioma",
       "genre": [
         2,
         3,
-        22,
-        1,
+        177,
         50,
-        177
+        22,
+        1
       ],
-      "size": "5 Gb",
+      "size": "5GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1ijT9L7XYlQf8daIhyRcWZg",
-          "_id": "6a164c92ac4186cff421cce0"
+          "_id": "6b2ed0ed088eb834e2787e36"
         },
         {
           "type": "actualizacion",
           "link": "https://cuty.io/XR5D",
-          "_id": "6a164c92ac4186cff421cce1"
+          "_id": "6b2ed0ed088eb834e2787e37"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/5NOFGq61x1u",
+          "_id": "6b2ed0ed088eb834e2787e38"
         }
       ],
       "emulatorId": 8,
       "isUpdate": false,
       "captures": [],
       "createdAt": "2026-05-27T01:44:50.815Z",
-      "updatedAt": "2026-06-12T04:32:54.346Z",
+      "updatedAt": "2026-12-25T20:24:13.182Z",
       "__v": 0,
-      "oldImage": "1779846289592-d34e2dfc.jpg"
+      "oldImage": "1779846289592-d34e2dfc.jpg",
+      "gameplayLink": ""
     },
     {
       "_id": "6a164d1fac4186cff421f16b",
