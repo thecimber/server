@@ -11314,31 +11314,37 @@
       "_id": "68e08df59e798a708ef8c718",
       "id": "229BGqfy",
       "name": "Resident Evil Zero 0",
-      "image": "Resident Evil Zero 0.webp",
+      "image": "1798229659520-8e3cbb4d.webp",
       "format": 8,
       "language": "Multi-Idioma",
       "genre": [
-        2,
         31,
         21,
+        2,
         114,
         48
       ],
-      "size": "14.5 Gb",
+      "size": "14,5GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1bySznJsfzM0E4Z8dNI84sg",
-          "_id": "68e08df59e798a708ef8c719"
+          "_id": "6b2ece9d088eb834e2777175"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/57zYe",
+          "_id": "6b2ece9d088eb834e2777176"
         }
       ],
       "emulatorId": 8,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:09.887Z",
-      "updatedAt": "2026-06-12T04:32:54.344Z",
+      "updatedAt": "2026-12-25T20:14:21.167Z",
       "oldImage": "Resident Evil Zero 0.webp",
-      "isUpdate": true
+      "isUpdate": true,
+      "gameplayLink": ""
     },
     {
       "_id": "68e08df59e798a708ef8c716",
