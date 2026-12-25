@@ -12225,7 +12225,6 @@
       "gameplayLink": ""
     },
     {
-      "isUpdate": false,
       "_id": "68e08df59e798a708ef8c6e7",
       "id": "ozcLtyhT",
       "name": "Outlast 2",
@@ -12255,9 +12254,10 @@
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:09.887Z",
-      "updatedAt": "2026-12-25T04:59:04.495Z",
+      "updatedAt": "2026-12-25T04:59:04.543Z",
       "oldImage": "Outlast 2.webp",
-      "gameplayLink": ""
+      "gameplayLink": "",
+      "isUpdate": true
     },
     {
       "_id": "68e08df59e798a708ef8c6e9",
@@ -35714,6 +35714,34 @@
       "captures": [],
       "createdAt": "2026-12-24T22:49:39.060Z",
       "updatedAt": "2026-12-24T22:49:39.060Z",
+      "__v": 0
+    },
+    {
+      "_id": "6b2eb5ef2a191d23577b9608",
+      "id": "i5PlnMIA",
+      "name": "Drunken Goddess reflux (APK PORT)",
+      "image": "1798223341656-8ff3728d.webp",
+      "gameplayLink": "",
+      "format": 6,
+      "language": "Multi-Idioma",
+      "genre": [
+        19,
+        58,
+        79
+      ],
+      "size": "1,5GB",
+      "downloadMethods": [
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/PwNvzC1",
+          "_id": "6b2eb5ef2a191d23577b9609"
+        }
+      ],
+      "emulatorId": 10,
+      "isUpdate": false,
+      "captures": [],
+      "createdAt": "2026-12-25T18:29:03.431Z",
+      "updatedAt": "2026-12-25T18:29:03.431Z",
       "__v": 0
     }
   ],
