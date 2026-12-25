@@ -11051,8 +11051,8 @@
       "_id": "68e08df59e798a708ef8c72a",
       "id": "RS7DKin7",
       "name": "Sonic x Shadow Generations ",
-      "image": "Sonic x Shadow Generations.webp",
-      "format": 2,
+      "image": "1798230215744-2e9ed8d4.webp",
+      "format": 8,
       "language": "Multi-Idioma",
       "genre": [
         2,
@@ -11060,21 +11060,27 @@
         130,
         3
       ],
-      "size": "19.0 Gb",
+      "size": "19GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1dvcFwnrk-fQ_owXXALRZWA",
-          "_id": "68e08df59e798a708ef8c72b"
+          "_id": "6b2ed0c9088eb834e2786d54"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/qArE",
+          "_id": "6b2ed0c9088eb834e2786d55"
         }
       ],
       "emulatorId": 8,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:09.887Z",
-      "updatedAt": "2026-06-12T04:32:54.344Z",
+      "updatedAt": "2026-12-25T20:23:37.497Z",
       "oldImage": "Sonic x Shadow Generations.webp",
-      "isUpdate": true
+      "isUpdate": true,
+      "gameplayLink": ""
     },
     {
       "_id": "68e08df59e798a708ef8c728",
