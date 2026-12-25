@@ -11863,29 +11863,36 @@
     {
       "_id": "68e08df59e798a708ef8c73b",
       "id": "xcepxNxB",
-      "name": "SUPER MARIO MAKER 2 ",
-      "image": "SUPER MARIO MAKER 2 .webp",
+      "name": "SUPER MARIO MAKER 2",
+      "image": "1798232861784-daa0d30a.webp",
       "format": 2,
       "language": "Multi-Idioma",
       "genre": [
         1,
-        39
+        17,
+        131
       ],
-      "size": "3.3 Gb",
+      "size": "3,3GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/12f0FT_BTtK2RPgSeLUaVAA",
-          "_id": "68e08df59e798a708ef8c73c"
+          "_id": "6b2edb1f7170794850ebdbef"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/Whfgoo8TvLyu",
+          "_id": "6b2edb1f7170794850ebdbf0"
         }
       ],
       "emulatorId": 8,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:09.887Z",
-      "updatedAt": "2026-06-12T04:32:54.344Z",
+      "updatedAt": "2026-12-25T21:07:43.576Z",
       "isUpdate": true,
-      "oldImage": "SUPER MARIO MAKER 2 .webp"
+      "oldImage": "SUPER MARIO MAKER 2 .webp",
+      "gameplayLink": ""
     },
     {
       "_id": "68e08df59e798a708ef8c739",
