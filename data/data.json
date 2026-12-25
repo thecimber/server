@@ -11909,36 +11909,42 @@
       "_id": "68e08df59e798a708ef8c6d3",
       "id": "dLxUn-Zf",
       "name": "Naruto Ultimate Ninja storm 3",
-      "image": "Naruto Ultimate Ninja storm 3.webp",
-      "format": 2,
+      "image": "1798174027009-171b4114.webp",
+      "format": 9,
       "language": "Multi-Idioma",
       "genre": [
-        2,
-        22,
-        24,
         65,
-        78
+        24,
+        2,
+        78,
+        22
       ],
-      "size": "7 Gb",
+      "size": "7,7GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/15AH3BMpUhEW7OTJPwUcdOQ",
-          "_id": "68e08df59e798a708ef8c6d4"
+          "_id": "6b2df54c2a191d23577ae2b8"
         },
         {
           "type": "actualizacion",
           "link": "https://cuty.io/2836U3Ml",
-          "_id": "68e08df59e798a708ef8c6d5"
+          "_id": "6b2df54c2a191d23577ae2b9"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/331UTbXl",
+          "_id": "6b2df54c2a191d23577ae2ba"
         }
       ],
       "emulatorId": 8,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:09.887Z",
-      "updatedAt": "2026-06-12T04:32:54.344Z",
+      "updatedAt": "2026-12-25T04:47:08.905Z",
       "oldImage": "Naruto Ultimate Ninja storm 3.webp",
-      "isUpdate": true
+      "isUpdate": true,
+      "gameplayLink": ""
     },
     {
       "_id": "68e08df59e798a708ef8c6d6",
