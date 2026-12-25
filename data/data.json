@@ -11888,34 +11888,36 @@
       "oldImage": "SUPER MARIO MAKER 2 .webp"
     },
     {
-      "isUpdate": false,
       "_id": "68e08df59e798a708ef8c739",
       "id": "aYn5K5Vh",
       "name": "Super Mario Bros.U Deluxe",
-      "image": "1798230874720-4d409eb8.webp",
+      "image": "1798232738839-d4769988.webp",
       "format": 2,
       "language": "Multi-Idioma",
-      "genre": [],
+      "genre": [
+        1
+      ],
       "size": "3,1 GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1gcoI00afvNCWMw8m9tZgWw",
-          "_id": "6b2ed35c088eb834e278f4ce"
+          "_id": "6b2edaa47170794850eba8f7"
         },
         {
           "type": "cutty",
           "link": "https://cuty.io/KfBhnLv1xFl",
-          "_id": "6b2ed35c088eb834e278f4cf"
+          "_id": "6b2edaa47170794850eba8f8"
         }
       ],
       "emulatorId": 8,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:09.887Z",
-      "updatedAt": "2026-12-25T20:34:36.464Z",
+      "updatedAt": "2026-12-25T21:05:40.765Z",
       "oldImage": "Super Mario Bros.U Deluxe.webp",
-      "gameplayLink": ""
+      "gameplayLink": "",
+      "isUpdate": true
     },
     {
       "_id": "68e08df59e798a708ef8c737",
