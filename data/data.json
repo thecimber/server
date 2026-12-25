@@ -12633,7 +12633,7 @@
       "_id": "68e08df59e798a708ef8c704",
       "id": "9s9zcg-O",
       "name": "Pokemon shining pearl",
-      "image": "1798226116448-bf216b76.webp",
+      "image": "1798229051915-56ebf5ba.webp",
       "format": 8,
       "language": "Multi-Idioma",
       "genre": [
@@ -12647,19 +12647,19 @@
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1D4fxGlZghFWTzh3UoSnY1g",
-          "_id": "6b2ec0c62a191d23577d39f6"
+          "_id": "6b2ecc3d088eb834e2766764"
         },
         {
           "type": "cutty",
           "link": "https://cuty.io/9WBYJxOi",
-          "_id": "6b2ec0c62a191d23577d39f7"
+          "_id": "6b2ecc3d088eb834e2766765"
         }
       ],
       "emulatorId": 8,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:09.887Z",
-      "updatedAt": "2026-12-25T19:15:18.275Z",
+      "updatedAt": "2026-12-25T20:04:13.371Z",
       "oldImage": "Pokemon shining pearl.webp",
       "isUpdate": true,
       "gameplayLink": ""
@@ -35897,10 +35897,10 @@
         }
       ],
       "emulatorId": 8,
-      "isUpdate": false,
+      "isUpdate": true,
       "captures": [],
       "createdAt": "2026-12-25T19:14:26.286Z",
-      "updatedAt": "2026-12-25T20:04:01.589Z",
+      "updatedAt": "2026-12-25T20:04:01.631Z",
       "__v": 0
     }
   ],
