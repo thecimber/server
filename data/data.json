@@ -10896,27 +10896,32 @@
       "_id": "68e08df59e798a708ef8c733",
       "id": "8d9JF9wq",
       "name": "Super Mario 3D All-Stars",
-      "image": "Super Mario 3D All-Stars.webp",
-      "format": 8,
+      "image": "1798230781180-4cf5612f.webp",
+      "format": 2,
       "language": "Multi-Idioma",
       "genre": [
-        1,
-        3
+        1
       ],
-      "size": "5.1 Gb",
+      "size": "5,1 GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://terabox.com/s/1McW5mjwUusqP2EybK8pntw",
-          "_id": "68e08df59e798a708ef8c734"
+          "_id": "6b2ed2fe088eb834e278d2df"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/YZvRcQHO",
+          "_id": "6b2ed2fe088eb834e278d2e0"
         }
       ],
       "emulatorId": 8,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:09.887Z",
-      "updatedAt": "2026-06-12T04:32:54.344Z",
-      "oldImage": "Super Mario 3D All-Stars.webp"
+      "updatedAt": "2026-12-25T20:33:02.901Z",
+      "oldImage": "Super Mario 3D All-Stars.webp",
+      "gameplayLink": ""
     },
     {
       "_id": "68e08df59e798a708ef8c714",
