@@ -10958,31 +10958,36 @@
       "_id": "68e08df59e798a708ef8c731",
       "id": "ODkIqDWo",
       "name": "Suikoden I&II HD Remaster Gate Rune and Dunan Unification Wars",
-      "image": "Suikoden I&II HD Remaster Gate Rune and Dunan Unification Wars.webp",
-      "format": 2,
+      "image": "1798230724772-a74fde13.webp",
+      "format": 9,
       "language": "Multi-Idioma",
       "genre": [
-        28,
-        55,
         57,
         127,
+        28,
         135
       ],
-      "size": "7.5 Gb",
+      "size": "7,5GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/15RPv6qG3TAtyeYT0SbnX7w",
-          "_id": "68e08df59e798a708ef8c732"
+          "_id": "6b2ed2c6088eb834e278c1ed"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/39PFR9OKhze",
+          "_id": "6b2ed2c6088eb834e278c1ee"
         }
       ],
       "emulatorId": 8,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:09.887Z",
-      "updatedAt": "2026-06-12T04:32:54.344Z",
+      "updatedAt": "2026-12-25T20:32:06.735Z",
       "oldImage": "Suikoden I&II HD Remaster Gate Rune and Dunan Unification Wars.webp",
-      "isUpdate": true
+      "isUpdate": true,
+      "gameplayLink": ""
     },
     {
       "_id": "68e08df59e798a708ef8c72f",
