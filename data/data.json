@@ -25674,28 +25674,36 @@
       "_id": "69861df6d3b75b3e2ac42120",
       "id": "xZWgrPO2",
       "name": "The Elden Scrolls V Skyrim",
-      "image": "1770397173924-c74aea4f.webp",
+      "image": "1798232950859-ff4f8b35.webp",
       "format": 9,
       "language": "Multi-Idioma",
       "genre": [
-        7,
-        12
+        2,
+        3,
+        12,
+        41
       ],
-      "size": "14.88 Gb",
+      "size": "14,88GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1OYI7owoOlKLpKt7BFUfzfA",
-          "_id": "69861df6d3b75b3e2ac42121"
+          "_id": "6b2edb787170794850ec646c"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/07j8M56",
+          "_id": "6b2edb787170794850ec646d"
         }
       ],
       "emulatorId": 8,
       "isUpdate": true,
       "captures": [],
       "createdAt": "2026-02-06T16:59:34.719Z",
-      "updatedAt": "2026-06-12T04:32:54.346Z",
+      "updatedAt": "2026-12-25T21:09:12.524Z",
       "__v": 0,
-      "oldImage": "1770397173924-c74aea4f.webp"
+      "oldImage": "1770397173924-c74aea4f.webp",
+      "gameplayLink": ""
     },
     {
       "_id": "69861e6ed3b75b3e2ac42fd2",
