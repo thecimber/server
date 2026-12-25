@@ -30331,30 +30331,36 @@
       "_id": "6a1209afac4186cff4164193",
       "id": "5sBRtsLq",
       "name": "Poppy PlayTime Chapter 2",
-      "image": "1779567022500-96b1020e.webp",
-      "format": 8,
+      "image": "1798226369282-d6309cca.webp",
+      "format": 3,
       "language": "Multi-Idioma",
       "genre": [
         31,
-        21,
         49,
+        21,
         3
       ],
-      "size": "6.3 Gb",
+      "size": "6,3GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1OLKh0_JPQ_saWR6EpHHsDw",
-          "_id": "6a1209afac4186cff4164194"
+          "_id": "6b2ec1c22a191d23577d8cac"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/sTmWb2w94UN",
+          "_id": "6b2ec1c22a191d23577d8cad"
         }
       ],
       "emulatorId": 8,
       "isUpdate": false,
       "captures": [],
       "createdAt": "2026-05-23T20:10:23.646Z",
-      "updatedAt": "2026-06-12T04:32:54.346Z",
+      "updatedAt": "2026-12-25T19:19:30.849Z",
       "__v": 0,
-      "oldImage": "1779567022500-96b1020e.jpg"
+      "oldImage": "1779567022500-96b1020e.jpg",
+      "gameplayLink": ""
     },
     {
       "_id": "6a120a06ac4186cff4165b7e",
@@ -37869,4 +37875,4 @@
       "__v": 0
     }
   ]
-}}
+}
