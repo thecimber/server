@@ -36297,6 +36297,37 @@
       "createdAt": "2026-12-25T21:34:20.715Z",
       "updatedAt": "2026-12-25T21:34:20.715Z",
       "__v": 0
+    },
+    {
+      "_id": "6b2ee4377170794850edcdb9",
+      "id": "FcKMmcWc",
+      "name": "Xenoverse 2",
+      "image": "1798235189725-f6e81061.webp",
+      "gameplayLink": "",
+      "format": 8,
+      "language": "Multi-Idioma",
+      "genre": [
+        65,
+        24,
+        57,
+        22,
+        78,
+        190
+      ],
+      "size": "18GB",
+      "downloadMethods": [
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/0C0a4GsiGdbu",
+          "_id": "6b2ee4377170794850edcdba"
+        }
+      ],
+      "emulatorId": 8,
+      "isUpdate": false,
+      "captures": [],
+      "createdAt": "2026-12-25T21:46:31.383Z",
+      "updatedAt": "2026-12-25T21:46:31.383Z",
+      "__v": 0
     }
   ],
   "emulators": [
@@ -38105,6 +38136,14 @@
       "name": "Ciencia ficción western",
       "createdAt": "2026-12-25T21:38:19.485Z",
       "updatedAt": "2026-12-25T21:38:19.485Z",
+      "__v": 0
+    },
+    {
+      "_id": "6b2ee4347170794850edc7f8",
+      "id": 190,
+      "name": "Anime arena fighter",
+      "createdAt": "2026-12-25T21:46:28.734Z",
+      "updatedAt": "2026-12-25T21:46:28.734Z",
       "__v": 0
     }
   ],
