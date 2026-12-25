@@ -11585,7 +11585,7 @@
       "_id": "68e08df59e798a708ef8c74f",
       "id": "VoYWwD1A",
       "name": "The Legends Of Zelda Link's awakening ",
-      "image": "The Legends Of Zelda Link's awakening.webp",
+      "image": "1798234142798-356c2e1b.webp",
       "format": 8,
       "language": "Multi-Idioma",
       "genre": [
@@ -11594,21 +11594,27 @@
         9,
         133
       ],
-      "size": "6.3 Gb",
+      "size": "6,3 GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1joTIvWHMIw6S0lDqwB4_TA",
-          "_id": "68e08df59e798a708ef8c750"
+          "_id": "6b2ee0217170794850ecd0f1"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/h4gmjty",
+          "_id": "6b2ee0217170794850ecd0f2"
         }
       ],
       "emulatorId": 8,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:09.887Z",
-      "updatedAt": "2026-06-12T04:32:54.344Z",
+      "updatedAt": "2026-12-25T21:29:05.066Z",
       "oldImage": "The Legends Of Zelda Link's awakening.webp",
-      "isUpdate": true
+      "isUpdate": true,
+      "gameplayLink": ""
     },
     {
       "_id": "68e08df59e798a708ef8c74d",
