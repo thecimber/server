@@ -13576,30 +13576,36 @@
       "_id": "68e08df59e798a708ef8c760",
       "id": "cjBPpuea",
       "name": "Wild Bastards",
-      "image": "Wild Bastards.webp",
+      "image": "1798234700506-65bdd3d0.webp",
       "format": 9,
       "language": "Multi-Idioma",
       "genre": [
-        28,
         35,
+        28,
         58,
-        50
+        189
       ],
-      "size": "2.4 Gb",
+      "size": "2,4GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1LsYC-lovpFpRBLsBtkyskA",
-          "_id": "68e08df59e798a708ef8c761"
+          "_id": "6b2ee24e7170794850ed4f02"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/V1MDB4Y",
+          "_id": "6b2ee24e7170794850ed4f03"
         }
       ],
       "emulatorId": 8,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:09.891Z",
-      "updatedAt": "2026-06-12T04:32:54.344Z",
+      "updatedAt": "2026-12-25T21:38:22.245Z",
       "oldImage": "Wild Bastards.webp",
-      "isUpdate": true
+      "isUpdate": true,
+      "gameplayLink": ""
     },
     {
       "_id": "68e08df59e798a708ef8c755",
@@ -38062,6 +38068,14 @@
       "name": "Monstruos",
       "createdAt": "2026-12-24T16:25:17.822Z",
       "updatedAt": "2026-12-24T16:25:17.822Z",
+      "__v": 0
+    },
+    {
+      "_id": "6b2ee24b7170794850ed4944",
+      "id": 189,
+      "name": "Ciencia ficción western",
+      "createdAt": "2026-12-25T21:38:19.485Z",
+      "updatedAt": "2026-12-25T21:38:19.485Z",
       "__v": 0
     }
   ],
