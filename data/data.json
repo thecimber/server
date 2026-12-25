@@ -12493,30 +12493,36 @@
       "_id": "68e08df59e798a708ef8c70c",
       "id": "oyI4pimb",
       "name": "Resident Evil 4 HD",
-      "image": "Resident Evil 4 HD.webp",
-      "format": 2,
+      "image": "1798227182512-ff3c0a78.webp",
+      "format": 8,
       "language": "Multi-Idioma",
       "genre": [
-        2,
         31,
         21,
+        2,
         114
       ],
-      "size": "13.0 Gb",
+      "size": "13GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1omz__jyE9MiJs0spzlLu6A",
-          "_id": "68e08df59e798a708ef8c70d"
+          "_id": "6b2ec4f02a191d23577dadfa"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/KOEwfkMcVij",
+          "_id": "6b2ec4f02a191d23577dadfb"
         }
       ],
       "emulatorId": 8,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:09.887Z",
-      "updatedAt": "2026-06-12T04:32:54.344Z",
+      "updatedAt": "2026-12-25T19:33:04.211Z",
       "oldImage": "Resident Evil 4 HD.webp",
-      "isUpdate": true
+      "isUpdate": true,
+      "gameplayLink": ""
     },
     {
       "_id": "68e08df59e798a708ef8c70a",
