@@ -12550,31 +12550,37 @@
     {
       "_id": "68e08df59e798a708ef8c708",
       "id": "6NY85iJ8",
-      "name": "Pokemon violeta ",
-      "image": "Pokemon violeta.webp",
-      "format": 2,
+      "name": "Pokemon violeta",
+      "image": "1798226227215-d4e77b9d.webp",
+      "format": 8,
       "language": "Multi-Idioma",
       "genre": [
-        3,
         57,
+        3,
         122,
         12
       ],
-      "size": "13.3 Gb",
+      "size": "13,3GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1k71dTwapPkxMJRIK8Qxtyg",
-          "_id": "68e08df59e798a708ef8c709"
+          "_id": "6b2ec1342a191d23577d5b05"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/niV9yja3qW7",
+          "_id": "6b2ec1342a191d23577d5b06"
         }
       ],
       "emulatorId": 8,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:09.887Z",
-      "updatedAt": "2026-06-12T04:32:54.344Z",
+      "updatedAt": "2026-12-25T19:17:08.769Z",
       "isUpdate": true,
-      "oldImage": "Pokemon violeta.webp"
+      "oldImage": "Pokemon violeta.webp",
+      "gameplayLink": ""
     },
     {
       "_id": "68e08df59e798a708ef8c706",
