@@ -13594,31 +13594,42 @@
       "_id": "68e08df59e798a708ef8c755",
       "id": "uxKbcB7s",
       "name": "Touhou Spell Carnival",
-      "image": "Touhou Spell Carnival.webp",
+      "image": "1798234507672-4030ce22.webp",
       "format": 8,
       "language": "Multi-Idioma",
       "genre": [
+        65,
+        145,
         2,
         22,
-        59,
-        65,
-        145
+        59
       ],
-      "size": "4.0 Gb",
+      "size": "4GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/18VyrDjANLoTSa5Ui5l0XIQ",
-          "_id": "68e08df59e798a708ef8c756"
+          "_id": "6b2ee18e7170794850ed1b4a"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/SfKnFkuFQ",
+          "_id": "6b2ee18e7170794850ed1b4b"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/SfKnFkuFQ",
+          "_id": "6b2ee18e7170794850ed1b4c"
         }
       ],
       "emulatorId": 8,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:09.891Z",
-      "updatedAt": "2026-06-12T04:32:54.344Z",
+      "updatedAt": "2026-12-25T21:35:10.225Z",
       "oldImage": "Touhou Spell Carnival.webp",
-      "isUpdate": true
+      "isUpdate": true,
+      "gameplayLink": ""
     },
     {
       "_id": "68e08df59e798a708ef8c768",
