@@ -12787,31 +12787,37 @@
     {
       "_id": "68e08df59e798a708ef8c6f5",
       "id": "TtfRBJnR",
-      "name": "Pokemon Diamante brillante ",
-      "image": "Pokemon Diamante brillante.webp",
-      "format": 2,
+      "name": "Pokemon Diamante brillante",
+      "image": "1798225532808-d70b4fe8.webp",
+      "format": 8,
       "language": "Multi-Idioma",
       "genre": [
-        3,
         57,
+        3,
         122,
         12
       ],
-      "size": "6.5 Gb",
+      "size": "6,5GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1u-96f4F1leT1q7ZiGcEjpw",
-          "_id": "68e08df59e798a708ef8c6f6"
+          "_id": "6b2ebe7e2a191d23577cab3d"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/jRhoqRqq",
+          "_id": "6b2ebe7e2a191d23577cab3e"
         }
       ],
       "emulatorId": 8,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:09.887Z",
-      "updatedAt": "2026-06-12T04:32:54.344Z",
+      "updatedAt": "2026-12-25T19:05:34.728Z",
       "oldImage": "Pokemon Diamante brillante.webp",
-      "isUpdate": true
+      "isUpdate": true,
+      "gameplayLink": ""
     },
     {
       "_id": "68e08df59e798a708ef8c6f1",
