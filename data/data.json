@@ -12522,30 +12522,36 @@
       "_id": "68e08df59e798a708ef8c70a",
       "id": "rHjc9U2I",
       "name": "Pokken Tournament DX",
-      "image": "Pokken Tournament DX.webp",
-      "format": 2,
+      "image": "1798226275291-e9183e1c.webp",
+      "format": 9,
       "language": "Multi-Idioma",
       "genre": [
-        3,
         57,
+        3,
         122,
         12
       ],
-      "size": "4 Gb",
+      "size": "4GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1Qk2KuURtbyO0c3jsrMkDrg",
-          "_id": "68e08df59e798a708ef8c70b"
+          "_id": "6b2ec1642a191d23577d6b8f"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/AOsV",
+          "_id": "6b2ec1642a191d23577d6b90"
         }
       ],
       "emulatorId": 8,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:09.887Z",
-      "updatedAt": "2026-06-12T04:32:54.344Z",
+      "updatedAt": "2026-12-25T19:17:56.958Z",
       "oldImage": "Pokken Tournament DX.webp",
-      "isUpdate": true
+      "isUpdate": true,
+      "gameplayLink": ""
     },
     {
       "_id": "68e08df59e798a708ef8c708",
