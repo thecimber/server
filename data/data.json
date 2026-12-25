@@ -12288,31 +12288,37 @@
       "_id": "68e08df59e798a708ef8c6d1",
       "id": "OveoK8c2",
       "name": "Naruto Shippuden ultimate ninja Storm 2",
-      "image": "Naruto Shippuden ultimate ninja Storm 2.webp",
-      "format": 2,
-      "language": "5.0 Gb",
+      "image": "1798166657720-d237dae6.webp",
+      "format": 9,
+      "language": "Multi-Idioma",
       "genre": [
-        2,
-        22,
-        24,
         65,
-        78
+        24,
+        2,
+        78,
+        22
       ],
-      "size": "7.8 Gb",
+      "size": "7,8GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1n_Es4UThzOd6H4yghbLnug",
-          "_id": "68e08df59e798a708ef8c6d2"
+          "_id": "6b2dd8832a191d23577ac231"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/HP1b470QyQ5",
+          "_id": "6b2dd8832a191d23577ac232"
         }
       ],
       "emulatorId": 8,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:09.887Z",
-      "updatedAt": "2026-06-12T04:32:54.344Z",
+      "updatedAt": "2026-12-25T02:44:19.921Z",
       "oldImage": "Naruto Shippuden ultimate ninja Storm 2.webp",
-      "isUpdate": true
+      "isUpdate": true,
+      "gameplayLink": ""
     },
     {
       "_id": "68e08df59e798a708ef8c6cf",
