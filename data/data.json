@@ -20909,32 +20909,37 @@
     {
       "_id": "68e08df79e798a708ef8c9a9",
       "id": "Zwl3sS0D",
-      "name": "Xenoblade Chronicles 2 ",
-      "image": "h06bc6qbB-.webp",
-      "format": 2,
+      "name": "Xenoblade Chronicles 2",
+      "image": "1798234799946-cff3d3e7.webp",
+      "format": 9,
       "language": "Multi-Idioma",
       "genre": [
-        2,
-        9,
+        16,
         12,
-        57,
+        9,
         138
       ],
-      "size": "16 Gb",
+      "size": "16GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1owQdQm0AgMxcIe8mlXDAOQ",
-          "_id": "68e08df79e798a708ef8c9aa"
+          "_id": "6b2ee2b17170794850ed7181"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/q3oNEM3X",
+          "_id": "6b2ee2b17170794850ed7182"
         }
       ],
       "emulatorId": 8,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:11.680Z",
-      "updatedAt": "2026-06-12T04:32:54.345Z",
+      "updatedAt": "2026-12-25T21:40:01.797Z",
       "oldImage": "h06bc6qbB-.webp",
-      "isUpdate": true
+      "isUpdate": true,
+      "gameplayLink": ""
     },
     {
       "_id": "68e08df79e798a708ef8c97b",
