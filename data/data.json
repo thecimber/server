@@ -11344,31 +11344,37 @@
       "_id": "68e08df59e798a708ef8c716",
       "id": "gNf0spPT",
       "name": "Resident Evil Revelations 2",
-      "image": "Resident Evil Revelations 2.webp",
-      "format": 2,
+      "image": "1798229612810-106ddff0.webp",
+      "format": 8,
       "language": "Multi-Idioma",
       "genre": [
-        2,
         31,
         21,
+        2,
         114,
         48
       ],
-      "size": "24.4 Gb",
+      "size": "25,4 GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1rDcp0U9mX-P6N-xZ-woUfg",
-          "_id": "68e08df59e798a708ef8c717"
+          "_id": "6b2ece6e088eb834e27760c4"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/cWg9ahMknHf",
+          "_id": "6b2ece6e088eb834e27760c5"
         }
       ],
       "emulatorId": 8,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:09.887Z",
-      "updatedAt": "2026-06-12T04:32:54.344Z",
+      "updatedAt": "2026-12-25T20:13:34.654Z",
       "oldImage": "Resident Evil Revelations 2.webp",
-      "isUpdate": true
+      "isUpdate": true,
+      "gameplayLink": ""
     },
     {
       "_id": "68e08df59e798a708ef8c745",
