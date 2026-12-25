@@ -12299,30 +12299,36 @@
       "_id": "68e08df59e798a708ef8c6eb",
       "id": "1lXxfmol",
       "name": "Pikmin 1",
-      "image": "Pikmin 1.webp",
-      "format": 2,
+      "image": "1798225192940-bfbd2fc9.webp",
+      "format": 8,
       "language": "Multi-Idioma",
       "genre": [
-        3,
-        9,
         28,
+        4,
+        9,
         126
       ],
-      "size": "1.2 Gb",
+      "size": "1,2GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/11N7nEYHDxyrrIHIQg6-p7A",
-          "_id": "68e08df59e798a708ef8c6ec"
+          "_id": "6b2ebd2a2a191d23577c5959"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/5Ut2",
+          "_id": "6b2ebd2a2a191d23577c595a"
         }
       ],
       "emulatorId": 8,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:09.887Z",
-      "updatedAt": "2026-06-12T04:32:54.344Z",
+      "updatedAt": "2026-12-25T18:59:54.547Z",
       "oldImage": "Pikmin 1.webp",
-      "isUpdate": true
+      "isUpdate": true,
+      "gameplayLink": ""
     },
     {
       "_id": "68e08df59e798a708ef8c6ed",
