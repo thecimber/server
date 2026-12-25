@@ -30366,30 +30366,36 @@
       "_id": "6a120a06ac4186cff4165b7e",
       "id": "-15kBfhD",
       "name": "Poppy PlayTime Chapter 3",
-      "image": "1779567109744-d32e0bb7.webp",
-      "format": 8,
+      "image": "1798226571170-5f1add18.webp",
+      "format": 3,
       "language": "Multi-Idioma",
       "genre": [
         31,
-        21,
         49,
+        21,
         3
       ],
-      "size": "3 Gb",
+      "size": "3GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1orqbMbVRMPUxlvIhYrwc5g",
-          "_id": "6a120a06ac4186cff4165b7f"
+          "_id": "6b2ec28c2a191d23577d9d3f"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/UouyH09N",
+          "_id": "6b2ec28c2a191d23577d9d40"
         }
       ],
       "emulatorId": 8,
       "isUpdate": false,
       "captures": [],
       "createdAt": "2026-05-23T20:11:50.846Z",
-      "updatedAt": "2026-06-12T04:32:54.346Z",
+      "updatedAt": "2026-12-25T19:22:52.779Z",
       "__v": 0,
-      "oldImage": "1779567109744-d32e0bb7.jpg"
+      "oldImage": "1779567109744-d32e0bb7.jpg",
+      "gameplayLink": ""
     },
     {
       "_id": "6a120e98ac4186cff41848aa",
