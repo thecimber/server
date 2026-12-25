@@ -11754,31 +11754,35 @@
       "_id": "68e08df59e798a708ef8c743",
       "id": "95251Atz",
       "name": "Super Smash bros Ultimate",
-      "image": "Super Smash bros Ultimate.webp",
-      "format": 2,
+      "image": "1798232916491-1f0930af.webp",
+      "format": 9,
       "language": "Multi-Idioma",
       "genre": [
         24,
-        65,
-        71,
         152,
         153
       ],
-      "size": "18.6 Gb",
+      "size": "18,6GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1IywPLt4rFuIFJ21qGALeeA",
-          "_id": "68e08df59e798a708ef8c744"
+          "_id": "6b2edb567170794850ec3121"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/AKhzBfBGh",
+          "_id": "6b2edb567170794850ec3122"
         }
       ],
       "emulatorId": 8,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:09.887Z",
-      "updatedAt": "2026-06-12T04:32:54.344Z",
+      "updatedAt": "2026-12-25T21:08:38.114Z",
       "oldImage": "Super Smash bros Ultimate.webp",
-      "isUpdate": true
+      "isUpdate": true,
+      "gameplayLink": ""
     },
     {
       "_id": "68e08df59e798a708ef8c741",
