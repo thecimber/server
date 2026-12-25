@@ -31565,36 +31565,42 @@
       "_id": "6a15abd8ac4186cff421651d",
       "id": "tvmnCOmh",
       "name": "Shin chan Shiro of Coal Town",
-      "image": "1779805142231-7edcb842.webp",
+      "image": "1798229888796-df20d0a4.webp",
       "format": 8,
       "language": "Multi-Idioma",
       "genre": [
         3,
+        173,
         9,
-        22,
         70,
-        173
+        22
       ],
-      "size": "2.6 Gb",
+      "size": "2,6GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1Naf1I-YDmNzwne4xhUkp6g",
-          "_id": "6a15abd8ac4186cff421651e"
+          "_id": "6b2ecf82088eb834e277d5ec"
         },
         {
           "type": "actualizacion",
           "link": "https://cuty.io/3Q3oJ",
-          "_id": "6a15abd8ac4186cff421651f"
+          "_id": "6b2ecf82088eb834e277d5ed"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/TPAMzoKa",
+          "_id": "6b2ecf82088eb834e277d5ee"
         }
       ],
       "emulatorId": 8,
-      "isUpdate": false,
+      "isUpdate": true,
       "captures": [],
       "createdAt": "2026-05-26T14:19:04.389Z",
-      "updatedAt": "2026-06-12T04:32:54.346Z",
+      "updatedAt": "2026-12-25T20:18:10.428Z",
       "__v": 0,
-      "oldImage": "1779805142231-7edcb842.jpg"
+      "oldImage": "1779805142231-7edcb842.jpg",
+      "gameplayLink": ""
     },
     {
       "_id": "6a15ac3cac4186cff42184e0",
@@ -37971,4 +37977,4 @@
       "__v": 0
     }
   ]
-}
+}}
