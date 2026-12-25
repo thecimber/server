@@ -11683,9 +11683,9 @@
     {
       "_id": "68e08df59e798a708ef8c749",
       "id": "0mmI1GWO",
-      "name": "The Legend of Zelda Skyward Sword HD ",
-      "image": "The Legend of Zelda Skyward Sword HD .webp",
-      "format": 2,
+      "name": "The Legend of Zelda Skyward Sword HD",
+      "image": "1798234197514-075c3d40.webp",
+      "format": 8,
       "language": "Multi-Idioma",
       "genre": [
         2,
@@ -11693,21 +11693,27 @@
         55,
         134
       ],
-      "size": "4.0 Gb",
+      "size": "4,0GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1-v-Z8EZyPi-hNtKXTs03Qw",
-          "_id": "68e08df59e798a708ef8c74a"
+          "_id": "6b2ee0577170794850ece214"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/iSvhIPkd1K1",
+          "_id": "6b2ee0577170794850ece215"
         }
       ],
       "emulatorId": 8,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:09.887Z",
-      "updatedAt": "2026-06-12T04:32:54.344Z",
+      "updatedAt": "2026-12-25T21:29:59.609Z",
       "oldImage": "The Legend of Zelda Skyward Sword HD .webp",
-      "isUpdate": true
+      "isUpdate": true,
+      "gameplayLink": ""
     },
     {
       "_id": "68e08df59e798a708ef8c747",
