@@ -31398,31 +31398,36 @@
       "_id": "6a15aaf6ac4186cff4212a50",
       "id": "1OPH9Tsu",
       "name": "Rayman 30th Anniversary edition",
-      "image": "1779804917225-23b67fbf.webp",
+      "image": "1798229387400-cabfd0f5.webp",
       "format": 8,
       "language": "Multi-Idioma",
       "genre": [
-        2,
-        3,
         1,
+        7,
         113,
         82
       ],
-      "size": "3 Gb",
+      "size": "3GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/10OkIuwik1mQEhPEwdH4DsQ",
-          "_id": "6a15aaf6ac4186cff4212a51"
+          "_id": "6b2ecd8c088eb834e276fcd4"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/zA5uGApb9VDM",
+          "_id": "6b2ecd8c088eb834e276fcd5"
         }
       ],
       "emulatorId": 8,
       "isUpdate": false,
       "captures": [],
       "createdAt": "2026-05-26T14:15:18.913Z",
-      "updatedAt": "2026-06-12T04:32:54.346Z",
+      "updatedAt": "2026-12-25T20:09:48.984Z",
       "__v": 0,
-      "oldImage": "1779804917225-23b67fbf.jpg"
+      "oldImage": "1779804917225-23b67fbf.jpg",
+      "gameplayLink": ""
     },
     {
       "_id": "6a15ab35ac4186cff42137d7",
