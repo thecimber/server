@@ -31808,30 +31808,36 @@
       "_id": "6a164d1fac4186cff421f16b",
       "id": "bMqJM5Iz",
       "name": "Starbites",
-      "image": "1779846430409-1538022f.webp",
+      "image": "1798230291443-34d6693a.webp",
       "format": 8,
       "language": "Multi-Idioma",
       "genre": [
-        22,
-        50,
+        178,
         56,
-        178
+        50,
+        22
       ],
-      "size": "9 Gb",
+      "size": "9GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1AqYqHF5oSzsjqCo4QJirww",
-          "_id": "6a164d1fac4186cff421f16c"
+          "_id": "6b2ed115088eb834e2788f1d"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/em0o3TKbnUE",
+          "_id": "6b2ed115088eb834e2788f1e"
         }
       ],
       "emulatorId": 8,
       "isUpdate": false,
       "captures": [],
       "createdAt": "2026-05-27T01:47:11.584Z",
-      "updatedAt": "2026-06-12T04:32:54.346Z",
+      "updatedAt": "2026-12-25T20:24:53.235Z",
       "__v": 0,
-      "oldImage": "1779846430409-1538022f.jpg"
+      "oldImage": "1779846430409-1538022f.jpg",
+      "gameplayLink": ""
     },
     {
       "_id": "6a164d9dac4186cff4221164",
