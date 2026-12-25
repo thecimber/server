@@ -11138,30 +11138,36 @@
       "_id": "68e08df59e798a708ef8c724",
       "id": "AcpeDDOX",
       "name": "Sonic Mania Plus",
-      "image": "Sonic Mania Plus.webp",
-      "format": 2,
+      "image": "1798230072583-0f9aea0e.webp",
+      "format": 8,
       "language": "Multi-Idioma",
       "genre": [
-        2,
         1,
+        2,
         86,
         132
       ],
-      "size": "400 Mb",
+      "size": "400MB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1b5ZruSR02rMe3Iogk6f0gw",
-          "_id": "68e08df59e798a708ef8c725"
+          "_id": "6b2ed03a088eb834e27829eb"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/YTuKdRfP8S7",
+          "_id": "6b2ed03a088eb834e27829ec"
         }
       ],
       "emulatorId": 8,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:09.887Z",
-      "updatedAt": "2026-06-12T04:32:54.344Z",
+      "updatedAt": "2026-12-25T20:21:14.262Z",
       "oldImage": "Sonic Mania Plus.webp",
-      "isUpdate": true
+      "isUpdate": true,
+      "gameplayLink": ""
     },
     {
       "_id": "68e08df59e798a708ef8c722",
