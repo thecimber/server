@@ -11835,30 +11835,35 @@
     {
       "_id": "68e08df59e798a708ef8c73d",
       "id": "3WRbQLNg",
-      "name": "SUPER MARIO ODYSSEY ",
-      "image": "SUPER MARIO ODYSSEY.webp",
+      "name": "SUPER MARIO ODYSSEY",
+      "image": "1798232873117-08ef2962.webp",
       "format": 2,
       "language": "Multi-Idioma",
       "genre": [
         1,
-        3,
-        12
+        3
       ],
-      "size": "6.01 Gb",
+      "size": "6,01 GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/18BiChGkxM1IN0zj71xABfg",
-          "_id": "68e08df59e798a708ef8c73e"
+          "_id": "6b2edb2a7170794850ebecf1"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/NO5qi",
+          "_id": "6b2edb2a7170794850ebecf2"
         }
       ],
       "emulatorId": 8,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:09.887Z",
-      "updatedAt": "2026-06-12T04:32:54.344Z",
+      "updatedAt": "2026-12-25T21:07:54.872Z",
       "isUpdate": true,
-      "oldImage": "SUPER MARIO ODYSSEY.webp"
+      "oldImage": "SUPER MARIO ODYSSEY.webp",
+      "gameplayLink": ""
     },
     {
       "_id": "68e08df59e798a708ef8c73b",
