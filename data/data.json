@@ -12702,35 +12702,41 @@
       "isUpdate": false,
       "_id": "68e08df59e798a708ef8c6fb",
       "id": "ngJ_6iUy",
-      "name": "Pokemon Let's go pikachu ",
-      "image": "Pokemon Let's go pikachu.webp",
-      "format": 2,
+      "name": "Pokemon Let's go pikachu",
+      "image": "1798225910779-533881a7.webp",
+      "format": 8,
       "language": "Multi-Idioma",
       "genre": [
-        3,
         57,
+        3,
         122,
         150
       ],
-      "size": "4.5 Gb",
+      "size": "4,2GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1dBgzKtfg19SMrRzhKoJB8w",
-          "_id": "68e08df59e798a708ef8c6fc"
+          "_id": "6b2ebff82a191d23577d0df6"
         },
         {
           "type": "actualizacion",
           "link": "https://cuty.io/cTxXNIVg",
-          "_id": "68e08df59e798a708ef8c6fd"
+          "_id": "6b2ebff82a191d23577d0df7"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/LvFP",
+          "_id": "6b2ebff82a191d23577d0df8"
         }
       ],
       "emulatorId": 8,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:09.887Z",
-      "updatedAt": "2026-06-12T04:32:54.344Z",
-      "oldImage": "Pokemon Let's go pikachu.webp"
+      "updatedAt": "2026-12-25T19:11:52.592Z",
+      "oldImage": "Pokemon Let's go pikachu.webp",
+      "gameplayLink": ""
     },
     {
       "_id": "68e08df59e798a708ef8c6f9",
