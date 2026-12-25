@@ -11891,28 +11891,31 @@
       "isUpdate": false,
       "_id": "68e08df59e798a708ef8c739",
       "id": "aYn5K5Vh",
-      "name": "Super Mario Bros.U Deluxe ",
-      "image": "Super Mario Bros.U Deluxe.webp",
+      "name": "Super Mario Bros.U Deluxe",
+      "image": "1798230874720-4d409eb8.webp",
       "format": 2,
       "language": "Multi-Idioma",
-      "genre": [
-        1,
-        32
-      ],
-      "size": "3.1 Gb",
+      "genre": [],
+      "size": "3,1 GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1gcoI00afvNCWMw8m9tZgWw",
-          "_id": "68e08df59e798a708ef8c73a"
+          "_id": "6b2ed35c088eb834e278f4ce"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/KfBhnLv1xFl",
+          "_id": "6b2ed35c088eb834e278f4cf"
         }
       ],
       "emulatorId": 8,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:09.887Z",
-      "updatedAt": "2026-06-12T04:32:54.344Z",
-      "oldImage": "Super Mario Bros.U Deluxe.webp"
+      "updatedAt": "2026-12-25T20:34:36.464Z",
+      "oldImage": "Super Mario Bros.U Deluxe.webp",
+      "gameplayLink": ""
     },
     {
       "_id": "68e08df59e798a708ef8c737",
