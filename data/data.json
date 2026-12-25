@@ -31557,36 +31557,42 @@
       "_id": "6a164d9dac4186cff4221164",
       "id": "5R6Spn1Z",
       "name": "Outbound",
-      "image": "1779846555786-36fc4d45.webp",
+      "image": "1798174606056-288e15c3.webp",
       "format": 8,
       "language": "Multi-Idioma",
       "genre": [
-        9,
         21,
+        9,
         19,
         12,
         107
       ],
-      "size": "2 Gb",
+      "size": "2GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1K0ngQM6zvQzkStr2zANR4A",
-          "_id": "6a164d9dac4186cff4221165"
+          "_id": "6b2df78f2a191d23577b644f"
         },
         {
           "type": "actualizacion",
           "link": "https://cuty.io/tmseO",
-          "_id": "6a164d9dac4186cff4221166"
+          "_id": "6b2df78f2a191d23577b6450"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/mq787gG3l",
+          "_id": "6b2df78f2a191d23577b6451"
         }
       ],
       "emulatorId": 8,
-      "isUpdate": false,
+      "isUpdate": true,
       "captures": [],
       "createdAt": "2026-05-27T01:49:17.148Z",
-      "updatedAt": "2026-06-12T04:32:54.346Z",
+      "updatedAt": "2026-12-25T04:56:47.770Z",
       "__v": 0,
-      "oldImage": "1779846555786-36fc4d45.jpg"
+      "oldImage": "1779846555786-36fc4d45.jpg",
+      "gameplayLink": ""
     },
     {
       "_id": "6a18886086205522b1930ade",
@@ -37682,4 +37688,4 @@
       "__v": 0
     }
   ]
-}
+}}
