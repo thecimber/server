@@ -30490,30 +30490,36 @@
       "_id": "6a120e98ac4186cff41848aa",
       "id": "tshot50H",
       "name": "Sonic Racing CrossWorlds",
-      "image": "1779568279084-f5cfad79.webp",
+      "image": "1798230149493-58245181.webp",
       "format": 8,
       "language": "Multi-Idioma",
       "genre": [
         13,
-        71,
         86,
+        71,
         130
       ],
-      "size": "10.1 Gb",
+      "size": "10,1GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1FZNsC8xnsX5njkqf-0ntAA",
-          "_id": "6a120e98ac4186cff41848ab"
+          "_id": "6b2ed087088eb834e2784b98"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/pLciSfDO",
+          "_id": "6b2ed087088eb834e2784b99"
         }
       ],
       "emulatorId": 8,
       "isUpdate": true,
       "captures": [],
       "createdAt": "2026-05-23T20:31:20.172Z",
-      "updatedAt": "2026-06-12T04:32:54.346Z",
+      "updatedAt": "2026-12-25T20:22:31.196Z",
       "__v": 0,
-      "oldImage": "1779568279084-f5cfad79.jpg"
+      "oldImage": "1779568279084-f5cfad79.jpg",
+      "gameplayLink": ""
     },
     {
       "_id": "6a1210cfac4186cff419072f",
