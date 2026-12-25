@@ -31742,36 +31742,42 @@
       "_id": "6a15ac3cac4186cff42184e0",
       "id": "aL3vPE1K",
       "name": "Tales of Berseria Remastered",
-      "image": "1779805243365-6da29e34.webp",
+      "image": "1798232927252-d987e994.webp",
       "format": 8,
       "language": "Multi-Idioma",
       "genre": [
-        2,
-        3,
-        55,
         127,
+        2,
+        55,
+        3,
         22
       ],
-      "size": "8.9 Gb",
+      "size": "8,9GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1JJ9Kfbu3oKiz8wdonkR1aA",
-          "_id": "6a15ac3cac4186cff42184e1"
+          "_id": "6b2edb617170794850ec4236"
         },
         {
           "type": "actualizacion",
           "link": "https://cuty.io/3Q3oJ",
-          "_id": "6a15ac3cac4186cff42184e2"
+          "_id": "6b2edb617170794850ec4237"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/x28bJIFkMt0",
+          "_id": "6b2edb617170794850ec4238"
         }
       ],
       "emulatorId": 8,
-      "isUpdate": false,
+      "isUpdate": true,
       "captures": [],
       "createdAt": "2026-05-26T14:20:44.955Z",
-      "updatedAt": "2026-06-12T04:32:54.346Z",
+      "updatedAt": "2026-12-25T21:08:49.107Z",
       "__v": 0,
-      "oldImage": "1779805243365-6da29e34.jpg"
+      "oldImage": "1779805243365-6da29e34.jpg",
+      "gameplayLink": ""
     },
     {
       "_id": "6a164bccac4186cff4219f4f",
