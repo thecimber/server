@@ -25449,29 +25449,35 @@
     {
       "_id": "6982c778d3b75b3e2ac348f7",
       "id": "7ni6-qzg",
-      "name": "Super Mario Galaxy ",
-      "image": "1770178423835-a64e6402.webp",
+      "name": "Super Mario Galaxy",
+      "image": "1798232832284-d08f2716.webp",
       "format": 9,
       "language": "Multi-Idioma",
       "genre": [
         1,
         3
       ],
-      "size": "4 Gb",
+      "size": "4Gb",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1VUucAOINNkHpSvro6y51WQ",
-          "_id": "6982c778d3b75b3e2ac348f8"
+          "_id": "6b2edb017170794850ebb9f0"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/3PyE4",
+          "_id": "6b2edb017170794850ebb9f1"
         }
       ],
       "emulatorId": 8,
-      "isUpdate": false,
+      "isUpdate": true,
       "captures": [],
       "createdAt": "2026-02-04T04:13:44.465Z",
-      "updatedAt": "2026-06-12T04:32:54.346Z",
+      "updatedAt": "2026-12-25T21:07:13.921Z",
       "__v": 0,
-      "oldImage": "1770178423835-a64e6402.webp"
+      "oldImage": "1770178423835-a64e6402.webp",
+      "gameplayLink": ""
     },
     {
       "_id": "6982c7c2d3b75b3e2ac353ea",
