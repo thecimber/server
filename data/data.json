@@ -23176,31 +23176,37 @@
     {
       "_id": "68e08df89e798a708ef8ca76",
       "id": "zTUu_RIg",
-      "name": "Red dead Redemption ",
-      "image": "As0l6mqezX.webp",
+      "name": "Red dead Redemption",
+      "image": "1798229429996-46e25fab.webp",
       "format": 9,
       "language": "Multi-Idioma",
       "genre": [
+        12,
         9,
         35,
-        12,
         7
       ],
-      "size": "12,5 Gb",
+      "size": "12,5GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1nkbH9Et7bSbwbmlofcVgAA",
-          "_id": "68e08df89e798a708ef8ca77"
+          "_id": "6b2ecdb8088eb834e2770d76"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/AcMMP",
+          "_id": "6b2ecdb8088eb834e2770d77"
         }
       ],
       "emulatorId": 8,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:12.242Z",
-      "updatedAt": "2026-06-12T04:32:54.345Z",
+      "updatedAt": "2026-12-25T20:10:32.018Z",
       "oldImage": "As0l6mqezX.webp",
-      "isUpdate": true
+      "isUpdate": true,
+      "gameplayLink": ""
     },
     {
       "_id": "68e08df89e798a708ef8ca78",
