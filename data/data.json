@@ -34966,7 +34966,7 @@
     {
       "_id": "69e287c960af684b008b9811",
       "id": "kxpmswH7",
-      "name": "Tomodachi Life Living The Dream v1.0.2",
+      "name": "Tomodachi Life Living The Dream ",
       "image": "1776453576518-46e22b9e.webp",
       "format": 8,
       "language": "Multi-Idioma",
@@ -34979,15 +34979,21 @@
           "type": "terabox",
           "link": "https://1024terabox.com/s/1pt75QLlrp5loUDyMMr83-Q",
           "_id": "69e287c960af684b008b9812"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/cKhTCIzUdb",
+          "_id": "6b2ee47b7170794850edf055"
         }
       ],
       "emulatorId": 8,
       "isUpdate": true,
       "captures": [],
       "createdAt": "2026-09-17T19:19:37.645Z",
-      "updatedAt": "2026-06-12T04:32:54.346Z",
+      "updatedAt": "2026-12-25T21:47:39.583Z",
       "__v": 0,
-      "oldImage": "1776453576518-46e22b9e.jpg"
+      "oldImage": "1776453576518-46e22b9e.jpg",
+      "gameplayLink": ""
     },
     {
       "_id": "6ad3f5559cedb5d982bf2bc0",
