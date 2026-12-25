@@ -11352,7 +11352,7 @@
     {
       "_id": "68e08df59e798a708ef8c74b",
       "id": "FGVWoHUS",
-      "name": "The Legend of zelda tears of the kingdom v1.4.0",
+      "name": "The Legend of zelda tears of the kingdom ",
       "image": "The Legend of zelda tears of the kingdom.webp",
       "format": 8,
       "language": "Multi-Idioma",
@@ -11368,15 +11368,21 @@
           "type": "terabox",
           "link": "https://1024terabox.com/s/1dYZzD-KVQ1bhPJnAUnsSjw",
           "_id": "68e08df59e798a708ef8c74c"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/V7IklRh3AdK8",
+          "_id": "6b2ee4d57170794850ee12ef"
         }
       ],
       "emulatorId": 8,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:09.887Z",
-      "updatedAt": "2026-06-12T04:32:54.344Z",
+      "updatedAt": "2026-12-25T21:49:09.286Z",
       "isUpdate": true,
-      "oldImage": "The Legend of zelda tears of the kingdom.webp"
+      "oldImage": "The Legend of zelda tears of the kingdom.webp",
+      "gameplayLink": ""
     },
     {
       "_id": "68e08df59e798a708ef8c74f",
