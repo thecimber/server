@@ -31154,30 +31154,36 @@
       "_id": "6a15aa62ac4186cff420fd41",
       "id": "L0n3A9yZ",
       "name": "Moto Rush Reborn",
-      "image": "1779804768659-49141999.webp",
+      "image": "1798160613212-c4026131.webp",
       "format": 8,
       "language": "Multi-Idioma",
       "genre": [
-        2,
         13,
         86,
+        2,
         71
       ],
-      "size": "8.6 Gb",
+      "size": "8,6GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1fNOJfTnVI5wxUQUtmWIzPQ",
-          "_id": "6a15aa62ac4186cff420fd42"
+          "_id": "6b2dc0e72a191d23577a96e5"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/Q08t",
+          "_id": "6b2dc0e72a191d23577a96e6"
         }
       ],
       "emulatorId": 8,
-      "isUpdate": false,
+      "isUpdate": true,
       "captures": [],
       "createdAt": "2026-05-26T14:12:50.354Z",
-      "updatedAt": "2026-06-12T04:32:54.346Z",
+      "updatedAt": "2026-12-25T01:03:35.204Z",
       "__v": 0,
-      "oldImage": "1779804768659-49141999.jpg"
+      "oldImage": "1779804768659-49141999.jpg",
+      "gameplayLink": ""
     },
     {
       "_id": "6a15aaa8ac4186cff4210abf",
@@ -37649,4 +37655,4 @@
       "__v": 0
     }
   ]
-}
+}}
