@@ -11614,7 +11614,7 @@
       "_id": "68e08df59e798a708ef8c74d",
       "id": "pWT5Elqr",
       "name": "The Legends Of Zelda breath Of the wild",
-      "image": "The Legends Of Zelda breath Of the wild.webp",
+      "image": "1798232973239-626068ff.webp",
       "format": 8,
       "language": "Multi-Idioma",
       "genre": [
@@ -11623,21 +11623,32 @@
         12,
         9
       ],
-      "size": "16.9 Gb",
+      "size": "16,9 GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1FV9hatbHOtgwfsyIag4nsQ",
-          "_id": "68e08df59e798a708ef8c74e"
+          "_id": "6b2edb8e7170794850ec86b1"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/dQ4bbFEsIA",
+          "_id": "6b2edb8e7170794850ec86b2"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/dQ4bbFEsIA",
+          "_id": "6b2edb8e7170794850ec86b3"
         }
       ],
       "emulatorId": 8,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:09.887Z",
-      "updatedAt": "2026-06-12T04:32:54.344Z",
+      "updatedAt": "2026-12-25T21:09:34.883Z",
       "oldImage": "The Legends Of Zelda breath Of the wild.webp",
-      "isUpdate": true
+      "isUpdate": true,
+      "gameplayLink": ""
     },
     {
       "_id": "68e08df59e798a708ef8c74b",
