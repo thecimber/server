@@ -22918,28 +22918,34 @@
       "_id": "68e08df89e798a708ef8ca6c",
       "id": "IbgyKzo0",
       "name": "Persona 3 Portable",
-      "image": "pv-Po8XUVy.webp",
-      "format": 2,
+      "image": "1798224902105-6fd7c381.webp",
+      "format": 8,
       "language": "Multi-Idioma",
       "genre": [
         16,
         19
       ],
-      "size": "7,6 Gb",
+      "size": "7,6GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/103Y8V6_xiu5oqP7CDM7G_A",
-          "_id": "68e08df89e798a708ef8ca6d"
+          "_id": "6b2ebc072a191d23577c07c4"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/Cg0KIvbOh3F4",
+          "_id": "6b2ebc072a191d23577c07c5"
         }
       ],
       "emulatorId": 8,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:12.242Z",
-      "updatedAt": "2026-06-12T04:32:54.345Z",
+      "updatedAt": "2026-12-25T18:55:03.760Z",
       "oldImage": "pv-Po8XUVy.webp",
-      "isUpdate": true
+      "isUpdate": true,
+      "gameplayLink": ""
     },
     {
       "_id": "68e08df89e798a708ef8ca6e",
