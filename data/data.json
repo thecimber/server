@@ -11461,30 +11461,36 @@
       "_id": "68e08df59e798a708ef8c745",
       "id": "0HvMkyN6",
       "name": "The Binding Of Isaac Afterbirth",
-      "image": "The Binding Of Isaac Afterbirth.webp",
-      "format": 2,
+      "image": "1798232938879-f425b6f3.webp",
+      "format": 8,
       "language": "Multi-Idioma",
       "genre": [
+        58,
         2,
         35,
-        58,
         101
       ],
-      "size": "1,6 Gb",
+      "size": "1,6GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1mXPdzAVP6LUZn_E5GtEH9A",
-          "_id": "68e08df59e798a708ef8c746"
+          "_id": "6b2edb6c7170794850ec5350"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/nVyACY",
+          "_id": "6b2edb6c7170794850ec5351"
         }
       ],
       "emulatorId": 8,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:09.887Z",
-      "updatedAt": "2026-06-12T04:32:54.344Z",
+      "updatedAt": "2026-12-25T21:09:00.612Z",
       "oldImage": "The Binding Of Isaac Afterbirth.webp",
-      "isUpdate": true
+      "isUpdate": true,
+      "gameplayLink": ""
     },
     {
       "_id": "68e08df59e798a708ef8c6cf",
