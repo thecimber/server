@@ -23030,29 +23030,35 @@
     {
       "_id": "68e08df89e798a708ef8ca74",
       "id": "eEbCZIbS",
-      "name": "Persona 4 Golden ",
-      "image": "y2Om6LAcyM.webp",
+      "name": "Persona 4 Golden",
+      "image": "1798224947591-82444cc7.webp",
       "format": 8,
       "language": "Multi-Idioma",
       "genre": [
         19,
         16
       ],
-      "size": "9,8 Gb",
+      "size": "9,8GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1S4cvJ_b-ZJwdbOmZJvM8ww",
-          "_id": "68e08df89e798a708ef8ca75"
+          "_id": "6b2ebc352a191d23577c180f"
+        },
+        {
+          "type": "gofile",
+          "link": "https://gofile.io/d/VGq57p",
+          "_id": "6b2ebc352a191d23577c1810"
         }
       ],
       "emulatorId": 8,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:12.242Z",
-      "updatedAt": "2026-06-12T04:32:54.345Z",
+      "updatedAt": "2026-12-25T18:55:49.274Z",
       "oldImage": "y2Om6LAcyM.webp",
-      "isUpdate": true
+      "isUpdate": true,
+      "gameplayLink": ""
     },
     {
       "_id": "68e08df89e798a708ef8ca76",
