@@ -10812,30 +10812,37 @@
     {
       "_id": "68e08df59e798a708ef8c6cd",
       "id": "KLgJFJAY",
-      "name": "Mortal Kombat 11 Ultimate ",
-      "image": "Mortal Kombat 11 Ultimate.webp",
-      "format": 2,
+      "name": "Mortal Kombat 11 Ultimate",
+      "image": "1798160570114-3b8924a5.webp",
+      "format": 9,
       "language": "Multi-Idioma",
       "genre": [
-        24,
         65,
+        24,
+        151,
         118
       ],
-      "size": "35.01 Gb",
+      "size": "35,01 GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/16PNkYv4-Tr6BeeveDN1_lg",
-          "_id": "68e08df59e798a708ef8c6ce"
+          "_id": "6b2dc0bb2a191d23577a86c1"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/QgZzQp8lNaez",
+          "_id": "6b2dc0bb2a191d23577a86c2"
         }
       ],
       "emulatorId": 8,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:09.886Z",
-      "updatedAt": "2026-06-12T04:32:54.344Z",
+      "updatedAt": "2026-12-25T01:02:51.940Z",
       "isUpdate": true,
-      "oldImage": "Mortal Kombat 11 Ultimate.webp"
+      "oldImage": "Mortal Kombat 11 Ultimate.webp",
+      "gameplayLink": ""
     },
     {
       "_id": "68e08df59e798a708ef8c6cb",
