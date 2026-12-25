@@ -12758,31 +12758,37 @@
     {
       "_id": "68e08df59e798a708ef8c6f7",
       "id": "IAbX59hV",
-      "name": "Pokemon Escarlata ",
-      "image": "Pokemon Escarlata.webp",
-      "format": 2,
+      "name": "Pokemon Escarlata",
+      "image": "1798225579804-f5949ade.webp",
+      "format": 8,
       "language": "Multi-Idioma",
       "genre": [
-        3,
         57,
+        3,
         122,
         12
       ],
-      "size": "13.3 Gb",
+      "size": "13,3GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1jjkxIqEG5HfBjIufGKp4YQ",
-          "_id": "68e08df59e798a708ef8c6f8"
+          "_id": "6b2ebead2a191d23577cbbab"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/W1MQH",
+          "_id": "6b2ebead2a191d23577cbbac"
         }
       ],
       "emulatorId": 8,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:09.887Z",
-      "updatedAt": "2026-06-12T04:32:54.344Z",
+      "updatedAt": "2026-12-25T19:06:21.411Z",
       "oldImage": "Pokemon Escarlata.webp",
-      "isUpdate": true
+      "isUpdate": true,
+      "gameplayLink": ""
     },
     {
       "_id": "68e08df59e798a708ef8c6f5",
