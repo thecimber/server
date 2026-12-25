@@ -11109,30 +11109,36 @@
       "_id": "68e08df59e798a708ef8c726",
       "id": "iewRn_0a",
       "name": "Sonic Origins plus",
-      "image": "Sonic Origins.webp",
+      "image": "1798230103060-8da9c66d.webp",
       "format": 8,
       "language": "Multi-Idioma",
       "genre": [
-        2,
         1,
-        86,
-        129
+        2,
+        129,
+        86
       ],
-      "size": "4.6 Gb",
+      "size": "4,6GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1caG3B4uDnpmY9mxa4Izwog",
-          "_id": "68e08df59e798a708ef8c727"
+          "_id": "6b2ed058088eb834e2783ac0"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/gbYxhb",
+          "_id": "6b2ed058088eb834e2783ac1"
         }
       ],
       "emulatorId": 8,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:09.887Z",
-      "updatedAt": "2026-06-12T04:32:54.344Z",
+      "updatedAt": "2026-12-25T20:21:44.763Z",
       "oldImage": "Sonic Origins.webp",
-      "isUpdate": true
+      "isUpdate": true,
+      "gameplayLink": ""
     },
     {
       "_id": "68e08df59e798a708ef8c724",
