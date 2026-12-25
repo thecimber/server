@@ -11783,28 +11783,35 @@
     {
       "_id": "68e08df59e798a708ef8c741",
       "id": "GvrZYEZZ",
-      "name": "Super Mario RPG ",
-      "image": "Super Mario RPG.webp",
+      "name": "Super Mario RPG",
+      "image": "1798232895162-47abdc7c.webp",
       "format": 2,
       "language": "Multi-Idioma",
       "genre": [
-        41
+        41,
+        93
       ],
-      "size": "7.02 Gb",
+      "size": "7,02 GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1E8f1lEl2clZOVMUlvW9ecA",
-          "_id": "68e08df59e798a708ef8c742"
+          "_id": "6b2edb407170794850ec0f00"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/otr25w494ZVu",
+          "_id": "6b2edb407170794850ec0f01"
         }
       ],
       "emulatorId": 8,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:09.887Z",
-      "updatedAt": "2026-06-12T04:32:54.344Z",
+      "updatedAt": "2026-12-25T21:08:16.856Z",
       "isUpdate": true,
-      "oldImage": "Super Mario RPG.webp"
+      "oldImage": "Super Mario RPG.webp",
+      "gameplayLink": ""
     },
     {
       "_id": "68e08df59e798a708ef8c73f",
