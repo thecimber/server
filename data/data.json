@@ -13483,30 +13483,36 @@
       "_id": "68e08df59e798a708ef8c762",
       "id": "C7JKOMWy",
       "name": "Windbound",
-      "image": "Windbound.webp",
-      "format": 2,
+      "image": "1798234758692-e3261279.webp",
+      "format": 8,
       "language": "Multi-Idioma",
       "genre": [
+        21,
         3,
         9,
-        21,
         107
       ],
-      "size": "1.4 Gb",
+      "size": "1,4GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/18LJfihqjHTfRjmKZd0zchQ",
-          "_id": "68e08df59e798a708ef8c763"
+          "_id": "6b2ee2887170794850ed6040"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/v9utiX",
+          "_id": "6b2ee2887170794850ed6041"
         }
       ],
       "emulatorId": 8,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:09.891Z",
-      "updatedAt": "2026-06-12T04:32:54.344Z",
+      "updatedAt": "2026-12-25T21:39:20.313Z",
       "oldImage": "Windbound.webp",
-      "isUpdate": true
+      "isUpdate": true,
+      "gameplayLink": ""
     },
     {
       "isUpdate": false,
