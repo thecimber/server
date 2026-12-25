@@ -11255,31 +11255,36 @@
       "_id": "68e08df59e798a708ef8c71c",
       "id": "MRpCRtOv",
       "name": "Shin Megami Tensei III Nocturne HD Remaster",
-      "image": "e-nJIDOmwZ.webp",
-      "format": 2,
+      "image": "1798229924173-999b36a7.webp",
+      "format": 9,
       "language": "Multi-Idioma",
       "genre": [
         57,
-        117,
         127,
         128,
-        55
+        117
       ],
-      "size": "16.5 Gb",
+      "size": "16,5GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1PM9-cP14g-BGSlyeg-EA8g",
-          "_id": "68e08df59e798a708ef8c71d"
+          "_id": "6b2ecfa5088eb834e277e6b5"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/Fsu1qbr2D",
+          "_id": "6b2ecfa5088eb834e277e6b6"
         }
       ],
       "emulatorId": 8,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:09.887Z",
-      "updatedAt": "2026-06-12T04:32:54.344Z",
+      "updatedAt": "2026-12-25T20:18:45.895Z",
       "oldImage": "e-nJIDOmwZ.webp",
-      "isUpdate": true
+      "isUpdate": true,
+      "gameplayLink": ""
     },
     {
       "_id": "68e08df59e798a708ef8c71a",
@@ -37977,4 +37982,4 @@
       "__v": 0
     }
   ]
-}}
+}
