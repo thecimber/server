@@ -12680,7 +12680,7 @@
     {
       "_id": "68e08df59e798a708ef8c702",
       "id": "ossct0fn",
-      "name": "Pokemon shield",
+      "name": "Pokemon Escudo",
       "image": "Pokemon Escudo.webp",
       "format": 2,
       "language": "Multi-Idioma",
@@ -12695,15 +12695,21 @@
           "type": "terabox",
           "link": "https://1024terabox.com/s/14XS2GBxA3RePQj38wx72LA",
           "_id": "68e08df59e798a708ef8c703"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/A1mSEQ82KB",
+          "_id": "6b2eed337170794850ee527c"
         }
       ],
       "emulatorId": 8,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:09.887Z",
-      "updatedAt": "2026-06-12T04:32:54.344Z",
+      "updatedAt": "2026-12-25T22:24:51.625Z",
       "oldImage": "Pokemon Escudo.webp",
-      "isUpdate": true
+      "isUpdate": true,
+      "gameplayLink": ""
     },
     {
       "_id": "68e08df59e798a708ef8c70e",
