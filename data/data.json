@@ -22951,28 +22951,34 @@
       "_id": "68e08df89e798a708ef8ca6e",
       "id": "yCN_jNhw",
       "name": "Persona 5 Royal",
-      "image": "C-16R8eLBu.webp",
-      "format": 2,
+      "image": "1798225000415-4dd4a8d3.webp",
+      "format": 8,
       "language": "Multi-Idioma",
       "genre": [
         16,
         19
       ],
-      "size": "15,2 Gb",
+      "size": "15,2GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1O_r3LfEmPCXeajy8j2Du6Q",
-          "_id": "68e08df89e798a708ef8ca6f"
+          "_id": "6b2ebc6a2a191d23577c285d"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/umnmNS",
+          "_id": "6b2ebc6a2a191d23577c285e"
         }
       ],
       "emulatorId": 8,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:12.242Z",
-      "updatedAt": "2026-06-12T04:32:54.345Z",
+      "updatedAt": "2026-12-25T18:56:42.229Z",
       "oldImage": "C-16R8eLBu.webp",
-      "isUpdate": true
+      "isUpdate": true,
+      "gameplayLink": ""
     },
     {
       "_id": "68e08df89e798a708ef8ca70",
