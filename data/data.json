@@ -11284,31 +11284,37 @@
     {
       "_id": "68e08df59e798a708ef8c71a",
       "id": "JaBm7h94",
-      "name": "Rift of the NecroDancer",
-      "image": "Rift of the NecroDancer.webp",
+      "name": "Rift Of The NecroDancer",
+      "image": "1798229724631-74b5f5bc.webp",
       "format": 8,
       "language": "Multi-Idioma",
       "genre": [
+        100,
         2,
         58,
-        100,
         74
       ],
-      "size": "3.2 Gb",
+      "size": "3,4GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1VAc37mDLscuTalMESum_LA",
-          "_id": "68e08df59e798a708ef8c71b"
+          "_id": "6b2ecede088eb834e277822b"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/e5vG2",
+          "_id": "6b2ecede088eb834e277822c"
         }
       ],
       "emulatorId": 8,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:09.887Z",
-      "updatedAt": "2026-06-12T04:32:54.344Z",
+      "updatedAt": "2026-12-25T20:15:26.287Z",
       "oldImage": "Rift of the NecroDancer.webp",
-      "isUpdate": true
+      "isUpdate": true,
+      "gameplayLink": ""
     },
     {
       "_id": "68e08df59e798a708ef8c718",
