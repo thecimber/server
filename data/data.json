@@ -12369,30 +12369,36 @@
       "_id": "68e08df59e798a708ef8c6ef",
       "id": "e2IV1n03",
       "name": "Pikmin 3 Deluxe",
-      "image": "Pikmin 3 Deluxe.webp",
-      "format": 2,
+      "image": "1798225281957-75f83a97.webp",
+      "format": 8,
       "language": "Multi-Idioma",
       "genre": [
-        3,
-        9,
         28,
+        4,
+        9,
         126
       ],
-      "size": "7.01 Gb",
+      "size": "7,01GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/15PaT8jtRf46wVWghQv0UEQ",
-          "_id": "68e08df59e798a708ef8c6f0"
+          "_id": "6b2ebd832a191d23577c7a10"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/WNl7rCsTL",
+          "_id": "6b2ebd832a191d23577c7a11"
         }
       ],
       "emulatorId": 8,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:09.887Z",
-      "updatedAt": "2026-06-12T04:32:54.344Z",
+      "updatedAt": "2026-12-25T19:01:23.580Z",
       "oldImage": "Pikmin 3 Deluxe.webp",
-      "isUpdate": true
+      "isUpdate": true,
+      "gameplayLink": ""
     },
     {
       "_id": "68e08df59e798a708ef8c6f3",
