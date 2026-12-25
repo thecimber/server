@@ -11810,27 +11810,35 @@
       "_id": "68e08df59e798a708ef8c73f",
       "id": "32ZIjJEG",
       "name": "Super Mario Party Jamboree",
-      "image": "Super Mario Party Jamboree.webp",
+      "image": "1798232883918-bd0c4efe.webp",
       "format": 2,
       "language": "Multi-Idioma",
       "genre": [
-        25
+        25,
+        69,
+        71
       ],
-      "size": "8.01 Gb",
+      "size": "8,01 GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1ZzUH-WPkJyU427kOaNAH6w",
-          "_id": "68e08df59e798a708ef8c740"
+          "_id": "6b2edb357170794850ebfdf8"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/OQz6Ml5Yr",
+          "_id": "6b2edb357170794850ebfdf9"
         }
       ],
       "emulatorId": 8,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:09.887Z",
-      "updatedAt": "2026-06-12T04:32:54.344Z",
+      "updatedAt": "2026-12-25T21:08:05.604Z",
       "isUpdate": true,
-      "oldImage": "Super Mario Party Jamboree.webp"
+      "oldImage": "Super Mario Party Jamboree.webp",
+      "gameplayLink": ""
     },
     {
       "_id": "68e08df59e798a708ef8c73d",
