@@ -11950,31 +11950,37 @@
       "_id": "68e08df59e798a708ef8c6d6",
       "id": "AFSR-rFH",
       "name": "Naruto Ultimate Ninja Storm 4",
-      "image": "Naruto Ultimate Ninja Storm 4.webp",
-      "format": 2,
+      "image": "1798174146925-b7c1497a.webp",
+      "format": 8,
       "language": "Multi-Idioma",
       "genre": [
+        65,
+        24,
         2,
         22,
-        24,
-        65,
         78
       ],
-      "size": "14 Gb",
+      "size": "17GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1pxbqldEweYdtAVucTtU4yg",
-          "_id": "68e08df59e798a708ef8c6d7"
+          "_id": "6b2df5c42a191d23577af2e5"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/gaRpu0d",
+          "_id": "6b2df5c42a191d23577af2e6"
         }
       ],
       "emulatorId": 8,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:09.887Z",
-      "updatedAt": "2026-06-12T04:32:54.344Z",
+      "updatedAt": "2026-12-25T04:49:08.927Z",
       "oldImage": "Naruto Ultimate Ninja Storm 4.webp",
-      "isUpdate": true
+      "isUpdate": true,
+      "gameplayLink": ""
     },
     {
       "_id": "68e08df59e798a708ef8c6d8",
