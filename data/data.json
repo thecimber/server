@@ -31816,31 +31816,37 @@
       "_id": "6a164bccac4186cff4219f4f",
       "id": "IL-EQmFS",
       "name": "This Is Fine: Maximum Cope",
-      "image": "1779846091240-21701bd5.webp",
+      "image": "1798234393585-bdb8c949.webp",
       "format": 8,
       "language": "Multi-Idioma",
       "genre": [
         3,
-        99,
         174,
+        99,
         175,
         176
       ],
-      "size": "1.5 Gb",
+      "size": "1,5GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1I8IR_IbNdxDUcrBcw-v3Pg",
-          "_id": "6a164bccac4186cff4219f50"
+          "_id": "6b2ee11b7170794850ecfeae"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/bdiZhibsr",
+          "_id": "6b2ee11b7170794850ecfeaf"
         }
       ],
       "emulatorId": 8,
       "isUpdate": false,
       "captures": [],
       "createdAt": "2026-05-27T01:41:32.625Z",
-      "updatedAt": "2026-06-12T04:32:54.346Z",
+      "updatedAt": "2026-12-25T21:33:15.496Z",
       "__v": 0,
-      "oldImage": "1779846091240-21701bd5.jpg"
+      "oldImage": "1779846091240-21701bd5.jpg",
+      "gameplayLink": ""
     },
     {
       "_id": "6a164c5bac4186cff421bf31",
