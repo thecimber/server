@@ -31254,35 +31254,42 @@
       "_id": "6a15aaa8ac4186cff4210abf",
       "id": "JCxFcQqp",
       "name": "Planet of Lana 2 Children of the Leaf",
-      "image": "1779804839215-7183d79a.webp",
+      "image": "1798225444489-641ae0d2.webp",
       "format": 8,
       "language": "Multi-Idioma",
       "genre": [
         3,
-        50,
-        139,
-        171
+        1,
+        174,
+        171,
+        50
       ],
-      "size": "11 Gb",
+      "size": "11GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1KWD49_Ayf5cLpdotY1Z1LQ",
-          "_id": "6a15aaa8ac4186cff4210ac0"
+          "_id": "6b2ebe262a191d23577c9ad4"
         },
         {
           "type": "actualizacion",
           "link": "https://cuty.io/7Duc",
-          "_id": "6a15aaa8ac4186cff4210ac1"
+          "_id": "6b2ebe262a191d23577c9ad5"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/dpFtR2",
+          "_id": "6b2ebe262a191d23577c9ad6"
         }
       ],
       "emulatorId": 8,
       "isUpdate": false,
       "captures": [],
       "createdAt": "2026-05-26T14:14:00.651Z",
-      "updatedAt": "2026-06-12T04:32:54.346Z",
+      "updatedAt": "2026-12-25T19:04:06.065Z",
       "__v": 0,
-      "oldImage": "1779804839215-7183d79a.jpg"
+      "oldImage": "1779804839215-7183d79a.jpg",
+      "gameplayLink": ""
     },
     {
       "_id": "6a15aaf6ac4186cff4212a50",
