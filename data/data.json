@@ -34012,9 +34012,9 @@
       "_id": "6a30b93e14dabecb3ed0a414",
       "id": "dcQD2Hmy",
       "name": "RWBY: Grimm Eclipse Definitive Edition",
-      "image": "1781578044568-c5946b80.webp",
+      "image": "1798229777127-e9fe34ef.webp",
       "gameplayLink": "",
-      "format": 2,
+      "format": 9,
       "language": "Multi-Idioma",
       "genre": [
         2,
@@ -34026,14 +34026,19 @@
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1vVlnctxWewemPiZCWSRwww",
-          "_id": "6a30b93e14dabecb3ed0a415"
+          "_id": "6b2ecf13088eb834e277a3a0"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/rtcNxe78pN9",
+          "_id": "6b2ecf13088eb834e277a3a1"
         }
       ],
       "emulatorId": 8,
       "isUpdate": false,
       "captures": [],
       "createdAt": "2026-06-16T02:47:26.391Z",
-      "updatedAt": "2026-06-16T02:47:26.391Z",
+      "updatedAt": "2026-12-25T20:16:19.002Z",
       "__v": 0
     },
     {
