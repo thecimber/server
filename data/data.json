@@ -13743,30 +13743,36 @@
       "_id": "68e08df59e798a708ef8c764",
       "id": "32Ob4lFX",
       "name": "Xenoblade Chronicles X Definitive Edition",
-      "image": "Xenoblade Chronicles X Definitive Edition.webp",
-      "format": 2,
+      "image": "1798235063939-61e8d530.webp",
+      "format": 9,
       "language": "Multi-Idioma",
       "genre": [
-        2,
         57,
         127,
+        2,
         136
       ],
-      "size": "15.0 Gb",
+      "size": "15GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1fwhQWgG2kF0DpegpLXOy8A",
-          "_id": "68e08df59e798a708ef8c765"
+          "_id": "6b2ee3b97170794850eda558"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/7C0iYqw0d",
+          "_id": "6b2ee3b97170794850eda559"
         }
       ],
       "emulatorId": 8,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:09.891Z",
-      "updatedAt": "2026-06-12T04:32:54.344Z",
+      "updatedAt": "2026-12-25T21:44:25.801Z",
       "oldImage": "Xenoblade Chronicles X Definitive Edition.webp",
-      "isUpdate": true
+      "isUpdate": true,
+      "gameplayLink": ""
     },
     {
       "isUpdate": false,
