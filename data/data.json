@@ -35824,6 +35824,36 @@
       "createdAt": "2026-12-25T18:39:28.992Z",
       "updatedAt": "2026-12-25T18:39:28.992Z",
       "__v": 0
+    },
+    {
+      "_id": "6b2ec0922a191d23577d2ef1",
+      "id": "EKUcfCbb",
+      "name": "Pokemon Escudo",
+      "image": "1798226064722-9e343583.webp",
+      "gameplayLink": "",
+      "format": 9,
+      "language": "Multi-Idioma",
+      "genre": [
+        57,
+        3,
+        122,
+        12,
+        22
+      ],
+      "size": "13,3GB",
+      "downloadMethods": [
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/A1mSEQ82KB",
+          "_id": "6b2ec0922a191d23577d2ef2"
+        }
+      ],
+      "emulatorId": 8,
+      "isUpdate": false,
+      "captures": [],
+      "createdAt": "2026-12-25T19:14:26.286Z",
+      "updatedAt": "2026-12-25T19:14:26.286Z",
+      "__v": 0
     }
   ],
   "emulators": [
