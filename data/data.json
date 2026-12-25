@@ -12609,30 +12609,36 @@
       "_id": "68e08df59e798a708ef8c704",
       "id": "9s9zcg-O",
       "name": "Pokemon shining pearl",
-      "image": "Pokemon shining pearl.webp",
-      "format": 2,
+      "image": "1798226116448-bf216b76.webp",
+      "format": 8,
       "language": "Multi-Idioma",
       "genre": [
-        3,
         57,
+        3,
         122,
         12
       ],
-      "size": "6.3 Gb",
+      "size": "6,3 GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1D4fxGlZghFWTzh3UoSnY1g",
-          "_id": "68e08df59e798a708ef8c705"
+          "_id": "6b2ec0c62a191d23577d39f6"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/9WBYJxOi",
+          "_id": "6b2ec0c62a191d23577d39f7"
         }
       ],
       "emulatorId": 8,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:09.887Z",
-      "updatedAt": "2026-06-12T04:32:54.344Z",
+      "updatedAt": "2026-12-25T19:15:18.275Z",
       "oldImage": "Pokemon shining pearl.webp",
-      "isUpdate": true
+      "isUpdate": true,
+      "gameplayLink": ""
     },
     {
       "_id": "68e08df59e798a708ef8c700",
