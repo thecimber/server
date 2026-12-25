@@ -30146,31 +30146,37 @@
     {
       "_id": "6a0e426bac4186cff41268aa",
       "id": "G5rkEkVe",
-      "name": "Pokémon Fire Red Versión/Leaf Green Versión ",
-      "image": "1779319402035-8094cc90.webp",
+      "name": "Pokémon Fire Red Versión/Leaf Green Versión",
+      "image": "1798225662895-00a06878.webp",
       "format": 8,
       "language": "Multi-Idioma",
       "genre": [
-        3,
         57,
-        121,
-        122
+        3,
+        122,
+        121
       ],
-      "size": "60 Mb",
+      "size": "60MB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1SP0gpPHqiOEyrIN5mw5Rbg",
-          "_id": "6a0e426bac4186cff41268ab"
+          "_id": "6b2ebf002a191d23577ccc1a"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/jNRLll7s9",
+          "_id": "6b2ebf002a191d23577ccc1b"
         }
       ],
       "emulatorId": 8,
-      "isUpdate": false,
+      "isUpdate": true,
       "captures": [],
       "createdAt": "2026-05-20T23:23:23.971Z",
-      "updatedAt": "2026-06-12T04:32:54.346Z",
+      "updatedAt": "2026-12-25T19:07:44.914Z",
       "__v": 0,
-      "oldImage": "1779319402035-8094cc90.jpg"
+      "oldImage": "1779319402035-8094cc90.jpg",
+      "gameplayLink": ""
     },
     {
       "_id": "6a107c78ac4186cff414f70d",
