@@ -11949,29 +11949,39 @@
     {
       "_id": "68e08df59e798a708ef8c737",
       "id": "hp9xGqeP",
-      "name": "Super Mario Bros. Wonder ",
-      "image": "Super Mario Bros. Wonder.webp",
+      "name": "Super Mario Bros. Wonder",
+      "image": "1798232905814-af14e33c.webp",
       "format": 2,
       "language": "Multi-Idioma",
       "genre": [
-        1,
-        32
+        1
       ],
-      "size": "3.8 Gb",
+      "size": "3,8GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/17PBajp9IF-t-aBHHEbSBiQ",
-          "_id": "68e08df59e798a708ef8c738"
+          "_id": "6b2edb4b7170794850ec200d"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/rMXDFohr",
+          "_id": "6b2edb4b7170794850ec200e"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/rMXDFohr",
+          "_id": "6b2edb4b7170794850ec200f"
         }
       ],
       "emulatorId": 8,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:09.887Z",
-      "updatedAt": "2026-06-12T04:32:54.344Z",
+      "updatedAt": "2026-12-25T21:08:27.385Z",
       "isUpdate": true,
-      "oldImage": "Super Mario Bros. Wonder.webp"
+      "oldImage": "Super Mario Bros. Wonder.webp",
+      "gameplayLink": ""
     },
     {
       "_id": "68e08df59e798a708ef8c710",
