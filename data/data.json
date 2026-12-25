@@ -12027,27 +12027,33 @@
       "_id": "68e08df59e798a708ef8c6db",
       "id": "_Oibue1K",
       "name": "Nekopara vol.1",
-      "image": "gikAoXMT_K.webp",
-      "format": 2,
+      "image": "1798174288703-c4cf8aae.webp",
+      "format": 8,
       "language": "Multi-Idioma",
       "genre": [
         124
       ],
-      "size": "2.3 Gb",
+      "size": "2,3GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1DBlc644q06rq0TJDLYF0Ow",
-          "_id": "68e08df59e798a708ef8c6dc"
+          "_id": "6b2df6522a191d23577b1340"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/SSKOGSHiZ",
+          "_id": "6b2df6522a191d23577b1341"
         }
       ],
       "emulatorId": 8,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:09.887Z",
-      "updatedAt": "2026-06-12T04:32:54.344Z",
+      "updatedAt": "2026-12-25T04:51:30.473Z",
       "oldImage": "gikAoXMT_K.webp",
-      "isUpdate": true
+      "isUpdate": true,
+      "gameplayLink": ""
     },
     {
       "_id": "68e08df59e798a708ef8c6dd",
