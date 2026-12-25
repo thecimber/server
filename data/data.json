@@ -11017,35 +11017,41 @@
       "_id": "68e08df59e798a708ef8c72c",
       "id": "qt0MER03",
       "name": "Stardew Valley",
-      "image": "Stardew Valley.webp",
+      "image": "1798230326456-199d0093.webp",
       "format": 8,
-      "language": "Multi-Idioma",
+      "language": "Desconocido",
       "genre": [
         19,
-        90,
+        148,
         97,
-        148
+        90
       ],
-      "size": "5 Gb",
+      "size": "5GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1ABppndMYf7XS-6T95QS51A",
-          "_id": "68e08df59e798a708ef8c72d"
+          "_id": "6b2ed138088eb834e278a005"
         },
         {
           "type": "actualizacion",
           "link": "https://cuty.io/vUXE",
-          "_id": "68e08df59e798a708ef8c72e"
+          "_id": "6b2ed138088eb834e278a006"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/1Hqzckkw",
+          "_id": "6b2ed138088eb834e278a007"
         }
       ],
       "emulatorId": 8,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:09.887Z",
-      "updatedAt": "2026-06-12T04:32:54.344Z",
+      "updatedAt": "2026-12-25T20:25:28.298Z",
       "oldImage": "Stardew Valley.webp",
-      "isUpdate": true
+      "isUpdate": true,
+      "gameplayLink": ""
     },
     {
       "_id": "68e08df59e798a708ef8c72a",
