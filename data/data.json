@@ -11700,31 +11700,42 @@
     {
       "_id": "68e08df59e798a708ef8c747",
       "id": "JUTQrPVb",
-      "name": "The Legend of Heroes: Trails through Daybreak II ",
-      "image": "The Legend of Heroes: Trails through Daybreak II.webp",
-      "format": 2,
+      "name": "The Legend of Heroes: Trails through Daybreak II",
+      "image": "1798232962442-28e38ad9.webp",
+      "format": 9,
       "language": "Multi-Idioma",
       "genre": [
-        3,
         57,
         127,
+        3,
         99
       ],
-      "size": "19.0 Gb",
+      "size": "19GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1zHNDI7zaJHS1W5PZXWYrmA",
-          "_id": "68e08df59e798a708ef8c748"
+          "_id": "6b2edb847170794850ec7589"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/uTS4BUKO0",
+          "_id": "6b2edb847170794850ec758a"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/uTS4BUKO0",
+          "_id": "6b2edb847170794850ec758b"
         }
       ],
       "emulatorId": 8,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:09.887Z",
-      "updatedAt": "2026-06-12T04:32:54.344Z",
+      "updatedAt": "2026-12-25T21:09:24.105Z",
       "oldImage": "The Legend of Heroes: Trails through Daybreak II.webp",
-      "isUpdate": true
+      "isUpdate": true,
+      "gameplayLink": ""
     },
     {
       "_id": "68e08df59e798a708ef8c735",
