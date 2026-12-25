@@ -10841,30 +10841,36 @@
       "_id": "68e08df59e798a708ef8c6cb",
       "id": "NlL5QfPS",
       "name": "Mortal Kombat 1",
-      "image": "Mortal Kombat 1.webp",
-      "format": 2,
+      "image": "1798160499762-f09f0056.webp",
+      "format": 8,
       "language": "Multi-Idioma",
       "genre": [
-        24,
         65,
+        24,
         151,
         118
       ],
-      "size": "51.0 Gb",
+      "size": "51GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1qPSqKrCM7zi2aDi94pDILA",
-          "_id": "68e08df59e798a708ef8c6cc"
+          "_id": "6b2dc0752a191d23577a76a3"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/eiM9r",
+          "_id": "6b2dc0752a191d23577a76a4"
         }
       ],
       "emulatorId": 8,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:09.886Z",
-      "updatedAt": "2026-06-12T04:32:54.344Z",
+      "updatedAt": "2026-12-25T01:01:41.841Z",
       "oldImage": "Mortal Kombat 1.webp",
-      "isUpdate": true
+      "isUpdate": true,
+      "gameplayLink": ""
     },
     {
       "_id": "68e08df59e798a708ef8c6c9",
