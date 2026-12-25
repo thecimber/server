@@ -30792,34 +30792,42 @@
       "_id": "6a13e2beac4186cff41fa188",
       "id": "q1gzVZf0",
       "name": "Rumbral",
-      "image": "1779688125847-e92c2b91.webp",
+      "image": "1798229736914-2f8a243f.webp",
       "format": 8,
       "language": "Multi-Idioma",
       "genre": [
-        9,
         31,
-        21
+        21,
+        9,
+        8,
+        50
       ],
-      "size": "930 Mb",
+      "size": "930MB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/17WOXlYnsq_2FiYQAP3Yenw",
-          "_id": "6a13e2beac4186cff41fa189"
+          "_id": "6b2eceea088eb834e27792e3"
         },
         {
           "type": "actualizacion",
           "link": "https://cuty.io/kclqUB",
-          "_id": "6a13e2beac4186cff41fa18a"
+          "_id": "6b2eceea088eb834e27792e4"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/PgjNsmfXGQhg",
+          "_id": "6b2eceea088eb834e27792e5"
         }
       ],
       "emulatorId": 8,
       "isUpdate": false,
       "captures": [],
       "createdAt": "2026-05-25T05:48:46.981Z",
-      "updatedAt": "2026-06-12T04:32:54.346Z",
+      "updatedAt": "2026-12-25T20:15:38.486Z",
       "__v": 0,
-      "oldImage": "1779688125847-e92c2b91.jpg"
+      "oldImage": "1779688125847-e92c2b91.jpg",
+      "gameplayLink": ""
     },
     {
       "_id": "6a13e3b5ac4186cff41fbbdd",
