@@ -23017,27 +23017,33 @@
       "_id": "68e08df89e798a708ef8ca72",
       "id": "Fzey-12J",
       "name": "Persona 5 Tactica",
-      "image": "aVCSxixmqo.webp",
+      "image": "1798225088394-36b8c906.webp",
       "format": 8,
       "language": "Multi-Idioma",
       "genre": [
         16
       ],
-      "size": "7,5 Gb",
+      "size": "7,5GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1S4cvJ_b-ZJwdbOmZJvM8ww",
-          "_id": "68e08df89e798a708ef8ca73"
+          "_id": "6b2ebcc22a191d23577c4902"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/JMMOfP8T4fH7",
+          "_id": "6b2ebcc22a191d23577c4903"
         }
       ],
       "emulatorId": 8,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:12.242Z",
-      "updatedAt": "2026-06-12T04:32:54.345Z",
+      "updatedAt": "2026-12-25T18:58:10.122Z",
       "oldImage": "aVCSxixmqo.webp",
-      "isUpdate": true
+      "isUpdate": true,
+      "gameplayLink": ""
     },
     {
       "_id": "68e08df89e798a708ef8ca74",
