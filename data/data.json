@@ -11167,7 +11167,7 @@
       "_id": "68e08df59e798a708ef8c722",
       "id": "iVWP4xIK",
       "name": "Sonic Frontiers",
-      "image": "Sonic Frontiers.webp",
+      "image": "1798230043543-032041ef.webp",
       "format": 8,
       "language": "Multi-Idioma",
       "genre": [
@@ -11176,21 +11176,27 @@
         1,
         12
       ],
-      "size": "16.8 Gb",
+      "size": "16,8GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1_kXIC2fLzlSY2q8oXO4sWg",
-          "_id": "68e08df59e798a708ef8c723"
+          "_id": "6b2ed01d088eb834e2781919"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/sOWRGMF",
+          "_id": "6b2ed01d088eb834e278191a"
         }
       ],
       "emulatorId": 8,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:09.887Z",
-      "updatedAt": "2026-06-12T04:32:54.344Z",
+      "updatedAt": "2026-12-25T20:20:45.153Z",
       "oldImage": "Sonic Frontiers.webp",
-      "isUpdate": true
+      "isUpdate": true,
+      "gameplayLink": ""
     },
     {
       "_id": "68e08df59e798a708ef8c720",
