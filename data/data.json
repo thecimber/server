@@ -12579,31 +12579,37 @@
     {
       "_id": "68e08df59e798a708ef8c706",
       "id": "m5dU1zSC",
-      "name": "Pokemon Sword ",
-      "image": "Pokemon Sword.webp",
-      "format": 2,
+      "name": "Pokemon Sword",
+      "image": "1798226171973-08d3206f.webp",
+      "format": 8,
       "language": "Multi-Idioma",
       "genre": [
-        3,
         57,
+        3,
         122,
         12
       ],
-      "size": "13.3 Gb",
+      "size": "13,3GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/10zAK9SloV5Z1gwhNBr6nsQ",
-          "_id": "68e08df59e798a708ef8c707"
+          "_id": "6b2ec0fd2a191d23577d4a7a"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/jePUrBR3IELL",
+          "_id": "6b2ec0fd2a191d23577d4a7b"
         }
       ],
       "emulatorId": 8,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:09.887Z",
-      "updatedAt": "2026-06-12T04:32:54.344Z",
+      "updatedAt": "2026-12-25T19:16:13.727Z",
       "oldImage": "Pokemon Sword.webp",
-      "isUpdate": true
+      "isUpdate": true,
+      "gameplayLink": ""
     },
     {
       "_id": "68e08df59e798a708ef8c704",
