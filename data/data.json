@@ -21735,30 +21735,36 @@
       "_id": "68e08df79e798a708ef8c9eb",
       "id": "-n42v4Im5n",
       "name": "NINE SOLS",
-      "image": "8CBsgsu43sguyO.webp",
-      "format": 2,
+      "image": "1798174520649-26b99e7f.webp",
+      "format": 9,
       "language": "Multi-Idioma",
       "genre": [
-        1,
         2,
+        1,
         32,
         55
       ],
-      "size": "2.3 Gb",
+      "size": "2,3GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1Mvnw-bgY6snKsUZXzZM4Aw",
-          "_id": "68e08df79e798a708ef8c9ec"
+          "_id": "6b2df73a2a191d23577b5412"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/mOv3OvBCvI2x",
+          "_id": "6b2df73a2a191d23577b5413"
         }
       ],
       "emulatorId": 8,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:11.689Z",
-      "updatedAt": "2026-06-12T04:32:54.345Z",
+      "updatedAt": "2026-12-25T04:55:22.452Z",
       "oldImage": "8CBsgsu43sguyO.webp",
-      "isUpdate": true
+      "isUpdate": true,
+      "gameplayLink": ""
     },
     {
       "_id": "68e08df79e798a708ef8c9e9",
