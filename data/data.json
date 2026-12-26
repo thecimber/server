@@ -23446,29 +23446,29 @@
       "gameplayLink": ""
     },
     {
-      "_id": "68e08df89e798a708ef8ca2c",
-      "id": "SfiwPKxY",
-      "name": "Mario Tennis Ultra Smash",
-      "image": "1795194494397-76c3223e.webp",
+      "_id": "68e08df89e798a708ef8ca3c",
+      "id": "dhHK5XrF",
+      "name": "Monster High 13 Wishes (USA).wua",
+      "image": "pFK4dIC_LA.webp",
       "format": 5,
       "language": "Multi-Idioma",
       "genre": [
-        4
+        3
       ],
-      "size": "831MB",
+      "size": "2.5 Gb",
       "downloadMethods": [
         {
           "type": "terabox",
-          "link": "https://1024terabox.com/s/15bz_bgSh8NmhKCC4Fz1fqQ",
-          "_id": "6b007e809cedb5d982c0cc9d"
+          "link": "https://1024terabox.com/s/1wxY0dA6T7kEN5woOufc7zA",
+          "_id": "68e08df89e798a708ef8ca3d"
         }
       ],
       "emulatorId": 5,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:12.242Z",
-      "updatedAt": "2026-11-20T17:08:16.343Z",
-      "oldImage": "N_oOKhV5kK.webp",
+      "updatedAt": "2026-11-24T04:29:41.925Z",
+      "oldImage": "pFK4dIC_LA.webp",
       "gameplayLink": "",
       "isUpdate": true
     },
@@ -23901,29 +23901,29 @@
       "isUpdate": true
     },
     {
-      "_id": "68e08df89e798a708ef8ca3c",
-      "id": "dhHK5XrF",
-      "name": "Monster High 13 Wishes (USA).wua",
-      "image": "pFK4dIC_LA.webp",
+      "_id": "68e08df89e798a708ef8ca2c",
+      "id": "SfiwPKxY",
+      "name": "Mario Tennis Ultra Smash",
+      "image": "1795194494397-76c3223e.webp",
       "format": 5,
       "language": "Multi-Idioma",
       "genre": [
-        3
+        4
       ],
-      "size": "2.5 Gb",
+      "size": "831MB",
       "downloadMethods": [
         {
           "type": "terabox",
-          "link": "https://1024terabox.com/s/1wxY0dA6T7kEN5woOufc7zA",
-          "_id": "68e08df89e798a708ef8ca3d"
+          "link": "https://1024terabox.com/s/15bz_bgSh8NmhKCC4Fz1fqQ",
+          "_id": "6b007e809cedb5d982c0cc9d"
         }
       ],
       "emulatorId": 5,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:12.242Z",
-      "updatedAt": "2026-11-24T04:29:41.925Z",
-      "oldImage": "pFK4dIC_LA.webp",
+      "updatedAt": "2026-11-20T17:08:16.343Z",
+      "oldImage": "N_oOKhV5kK.webp",
       "gameplayLink": "",
       "isUpdate": true
     },
@@ -24075,23 +24075,23 @@
       "oldImage": "w2E-3pN4Sp.webp"
     },
     {
-      "_id": "68e08df89e798a708ef8ca8a",
-      "id": "yKaYhI6Z",
-      "name": "Hitman 2016 ",
-      "image": "hMLJrAJP7G.webp",
+      "_id": "68e08df89e798a708ef8ca94",
+      "id": "Cf1wEeKn",
+      "name": "Darksiders Genesis ",
+      "image": "9QRxr8V6TP.webp",
       "format": 3,
       "language": "Multi-Idioma",
       "genre": [
-        7,
-        8,
-        30
+        2,
+        3,
+        27
       ],
-      "size": "45,2 Gb",
+      "size": "10,4 Gb",
       "downloadMethods": [
         {
           "type": "terabox",
-          "link": "https://1024terabox.com/s/1x5C618b4tjCKvpCRX2qjCA",
-          "_id": "68e08df89e798a708ef8ca8b"
+          "link": "https://1024terabox.com/s/19CXslc_bq0QDoHJn2qQ3JQ",
+          "_id": "68e08df89e798a708ef8ca95"
         }
       ],
       "emulatorId": 2,
@@ -24099,8 +24099,8 @@
       "__v": 0,
       "createdAt": "2025-10-04T03:01:12.243Z",
       "updatedAt": "2026-06-12T04:32:54.345Z",
-      "oldImage": "hMLJrAJP7G.webp",
-      "isUpdate": true
+      "isUpdate": true,
+      "oldImage": "9QRxr8V6TP.webp"
     },
     {
       "isUpdate": false,
@@ -24324,6 +24324,34 @@
       "oldImage": "FzMV69PJNo.webp"
     },
     {
+      "_id": "68e08df89e798a708ef8ca8a",
+      "id": "yKaYhI6Z",
+      "name": "Hitman 2016 ",
+      "image": "hMLJrAJP7G.webp",
+      "format": 3,
+      "language": "Multi-Idioma",
+      "genre": [
+        7,
+        8,
+        30
+      ],
+      "size": "45,2 Gb",
+      "downloadMethods": [
+        {
+          "type": "terabox",
+          "link": "https://1024terabox.com/s/1x5C618b4tjCKvpCRX2qjCA",
+          "_id": "68e08df89e798a708ef8ca8b"
+        }
+      ],
+      "emulatorId": 2,
+      "captures": [],
+      "__v": 0,
+      "createdAt": "2025-10-04T03:01:12.243Z",
+      "updatedAt": "2026-06-12T04:32:54.345Z",
+      "oldImage": "hMLJrAJP7G.webp",
+      "isUpdate": true
+    },
+    {
       "_id": "68e08df89e798a708ef8ca82",
       "id": "1TZgK5O4",
       "name": "Hitman Blood Money ",
@@ -24351,34 +24379,6 @@
       "updatedAt": "2026-06-12T04:32:54.345Z",
       "isUpdate": true,
       "oldImage": "-ZBnAHt_tj.webp"
-    },
-    {
-      "_id": "68e08df89e798a708ef8ca94",
-      "id": "Cf1wEeKn",
-      "name": "Darksiders Genesis ",
-      "image": "9QRxr8V6TP.webp",
-      "format": 3,
-      "language": "Multi-Idioma",
-      "genre": [
-        2,
-        3,
-        27
-      ],
-      "size": "10,4 Gb",
-      "downloadMethods": [
-        {
-          "type": "terabox",
-          "link": "https://1024terabox.com/s/19CXslc_bq0QDoHJn2qQ3JQ",
-          "_id": "68e08df89e798a708ef8ca95"
-        }
-      ],
-      "emulatorId": 2,
-      "captures": [],
-      "__v": 0,
-      "createdAt": "2025-10-04T03:01:12.243Z",
-      "updatedAt": "2026-06-12T04:32:54.345Z",
-      "isUpdate": true,
-      "oldImage": "9QRxr8V6TP.webp"
     },
     {
       "_id": "68e08df89e798a708ef8ca92",
@@ -36424,6 +36424,39 @@
       "captures": [],
       "createdAt": "2026-12-26T23:21:40.587Z",
       "updatedAt": "2026-12-26T23:21:40.587Z",
+      "__v": 0
+    },
+    {
+      "_id": "6b304c737170794850ef883b",
+      "id": "i_BulX_F",
+      "name": "Left 4 Dead 2 (apk port)",
+      "image": "1798327410088-721fa3e1.webp",
+      "gameplayLink": "",
+      "format": 3,
+      "language": "Multi-Idioma",
+      "genre": [
+        48,
+        11,
+        21
+      ],
+      "size": "8GB",
+      "downloadMethods": [
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/AXXJB5Bq",
+          "_id": "6b304c737170794850ef883c"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/hguAJGaod",
+          "_id": "6b304c737170794850ef883d"
+        }
+      ],
+      "emulatorId": 10,
+      "isUpdate": false,
+      "captures": [],
+      "createdAt": "2026-12-26T23:23:31.557Z",
+      "updatedAt": "2026-12-26T23:23:31.557Z",
       "__v": 0
     },
     {
