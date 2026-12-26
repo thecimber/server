@@ -33985,27 +33985,37 @@
       "_id": "6a2827e837ad3ea450e5f616",
       "id": "lYueXvh8",
       "name": "Choo-choo Charles",
-      "image": "1781016551013-3edcdfbf.webp",
+      "image": "1798328535971-e419676f.webp",
       "gameplayLink": "",
       "format": 6,
       "language": "Multi-Idioma",
       "genre": [
-        7,
-        14
+        14,
+        7
       ],
       "size": "1GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1swWxr8y0hgeV59haasYKSQ",
-          "_id": "6a2827e837ad3ea450e5f617"
+          "_id": "6b3050d97170794850f01ac9"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/BbtNStmwo",
+          "_id": "6b3050d97170794850f01aca"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/BbtNStmwo",
+          "_id": "6b3050d97170794850f01acb"
         }
       ],
       "emulatorId": 10,
       "isUpdate": false,
       "captures": [],
       "createdAt": "2026-06-09T14:49:12.486Z",
-      "updatedAt": "2026-06-12T04:32:54.346Z",
+      "updatedAt": "2026-12-26T23:42:17.566Z",
       "__v": 0,
       "oldImage": "1781016551013-3edcdfbf.jpg"
     },
