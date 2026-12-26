@@ -7960,29 +7960,34 @@
       "_id": "68e08df59e798a708ef8c60b",
       "id": "P85PNZuh",
       "name": "Five Nights At Freddy's 2 v2.0.6",
-      "image": "Five Nights At Freddys 2 v2.0.6.webp",
+      "image": "1798328952823-94bea340.webp",
       "format": 6,
       "language": "Multi-Idioma",
       "genre": [
-        14,
         20,
-        31
+        112
       ],
-      "size": "115 Mb [8,1 Mb]",
+      "size": "115MB [8,1MB]",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1dkcBzGncN5hMQw_rW7sLBg",
-          "_id": "68e08df59e798a708ef8c60c"
+          "_id": "6b30527a7170794850f06761"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/c6qNWAIG5",
+          "_id": "6b30527a7170794850f06762"
         }
       ],
       "emulatorId": 10,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:09.417Z",
-      "updatedAt": "2026-06-12T04:32:54.344Z",
+      "updatedAt": "2026-12-26T23:49:14.694Z",
       "oldImage": "Five Nights At Freddys 2 v2.0.6.webp",
-      "isUpdate": true
+      "isUpdate": true,
+      "gameplayLink": ""
     },
     {
       "_id": "68e08df59e798a708ef8c609",
