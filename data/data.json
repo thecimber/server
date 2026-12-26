@@ -21350,28 +21350,34 @@
       "_id": "68e08df79e798a708ef8c96d",
       "id": "QVQ1G9dC",
       "name": "Batman Arkham Asylum GOTY",
-      "image": "ak-yWUr5IK.webp",
+      "image": "1798305070641-50215358.webp",
       "format": 3,
-      "language": "MULTI-IDIOM",
+      "language": "Multi-Idioma",
       "genre": [
-        2,
         7,
-        45
+        9,
+        8
       ],
-      "size": "7.8 Gb",
+      "size": "7,8GB",
       "downloadMethods": [
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/fHbu5RfS",
+          "_id": "6b2ff5307170794850ee9c5a"
+        },
         {
           "type": "Terabox",
           "link": "https://1024terabox.com/s/1QPxc6gf15Nqo4McNA8awJQ",
-          "_id": "68e08df79e798a708ef8c96e"
+          "_id": "6b2ff5307170794850ee9c5b"
         }
       ],
       "emulatorId": 2,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:11.680Z",
-      "updatedAt": "2026-06-12T04:32:54.345Z",
-      "oldImage": "ak-yWUr5IK.webp"
+      "updatedAt": "2026-12-26T17:11:12.807Z",
+      "oldImage": "ak-yWUr5IK.webp",
+      "gameplayLink": ""
     },
     {
       "_id": "68e08df79e798a708ef8c98f",
