@@ -36367,28 +36367,34 @@
       "_id": "6b2eb5ef2a191d23577b9608",
       "id": "i5PlnMIA",
       "name": "Drunken Goddess reflux (APK PORT)",
-      "image": "1798223341656-8ff3728d.webp",
+      "image": "1798321793059-60b995ba.webp",
       "gameplayLink": "",
       "format": 6,
       "language": "Multi-Idioma",
       "genre": [
         19,
         58,
-        79
+        79,
+        191
       ],
       "size": "1,5GB",
       "downloadMethods": [
         {
           "type": "cutty",
           "link": "https://cuty.io/PwNvzC1",
-          "_id": "6b2eb5ef2a191d23577b9609"
+          "_id": "6b3036827170794850ef5e92"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/mRW1Z",
+          "_id": "6b3036827170794850ef5e93"
         }
       ],
       "emulatorId": 10,
-      "isUpdate": false,
+      "isUpdate": true,
       "captures": [],
       "createdAt": "2026-12-31T18:29:03.431Z",
-      "updatedAt": "2026-12-31T18:29:03.431Z",
+      "updatedAt": "2026-12-26T21:49:54.835Z",
       "__v": 0
     },
     {
@@ -38234,6 +38240,14 @@
       "name": "Anime arena fighter",
       "createdAt": "2026-12-25T21:46:28.734Z",
       "updatedAt": "2026-12-25T21:46:28.734Z",
+      "__v": 0
+    },
+    {
+      "_id": "6b3036807170794850ef58c1",
+      "id": 191,
+      "name": "Apuestas",
+      "createdAt": "2026-12-26T21:49:52.577Z",
+      "updatedAt": "2026-12-26T21:49:52.577Z",
       "__v": 0
     }
   ],
