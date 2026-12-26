@@ -36194,6 +36194,39 @@
       "__v": 0
     },
     {
+      "_id": "6b2ffb517170794850eec505",
+      "id": "FsoZv93M",
+      "name": "Batman Arkham Asylum GOTY (APK PORT)",
+      "image": "1798306639406-46fed24a.webp",
+      "gameplayLink": "",
+      "format": 6,
+      "language": "Multi-Idioma",
+      "genre": [
+        7,
+        9,
+        8
+      ],
+      "size": "7,8GB",
+      "downloadMethods": [
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/8LEdF5AHQb8",
+          "_id": "6b2ffb517170794850eec506"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/fHbu5RfS",
+          "_id": "6b2ffb517170794850eec507"
+        }
+      ],
+      "emulatorId": 10,
+      "isUpdate": false,
+      "captures": [],
+      "createdAt": "2026-12-26T17:37:21.223Z",
+      "updatedAt": "2026-12-26T17:37:21.223Z",
+      "__v": 0
+    },
+    {
       "_id": "6b2eb5ef2a191d23577b9608",
       "id": "i5PlnMIA",
       "name": "Drunken Goddess reflux (APK PORT)",
