@@ -8002,32 +8002,36 @@
       "isUpdate": true
     },
     {
-      "isUpdate": false,
       "_id": "68e08df59e798a708ef8c601",
       "id": "SD1up3Ja",
       "name": "Bully v1.4.277",
-      "image": "Bully v1.4.277.webp",
+      "image": "1798328433016-0a342dc9.webp",
       "format": 6,
       "language": "Multi-Idioma",
       "genre": [
-        3,
-        12,
-        19
+        186
       ],
-      "size": "3.0 Gb",
+      "size": "3GB",
       "downloadMethods": [
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/7n2fhlAe",
+          "_id": "6b3050727170794850eff785"
+        },
         {
           "type": "Terabox",
           "link": "https://1024terabox.com/s/1KF9XR2-1LWgj1wpTzNDzEA",
-          "_id": "68e08df59e798a708ef8c602"
+          "_id": "6b3050727170794850eff786"
         }
       ],
       "emulatorId": 10,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:09.417Z",
-      "updatedAt": "2026-06-12T04:32:54.344Z",
-      "oldImage": "Bully v1.4.277.webp"
+      "updatedAt": "2026-12-26T23:40:34.647Z",
+      "oldImage": "Bully v1.4.277.webp",
+      "gameplayLink": "",
+      "isUpdate": true
     },
     {
       "_id": "68e08df59e798a708ef8c611",
