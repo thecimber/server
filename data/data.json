@@ -7899,29 +7899,34 @@
       "_id": "68e08df59e798a708ef8c60d",
       "id": "zOuiR3eo",
       "name": "Five Nights At Freddy's 3 v2.0.3",
-      "image": "Five Nights At Freddys 3 v2.0.3.webp",
+      "image": "1798328997757-0b0ffe9d.webp",
       "format": 6,
       "language": "Multi-Idioma",
       "genre": [
-        14,
         20,
-        31
+        112
       ],
-      "size": "105 Mb [8,1 Mb]",
+      "size": "105MB [8,1MB]",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1onCP5r4wQCQEVH68fjApqw",
-          "_id": "68e08df59e798a708ef8c60e"
+          "_id": "6b3052a77170794850f07917"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/NUbdQ19Ll6",
+          "_id": "6b3052a77170794850f07918"
         }
       ],
       "emulatorId": 10,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:09.417Z",
-      "updatedAt": "2026-06-12T04:32:54.344Z",
+      "updatedAt": "2026-12-26T23:49:59.385Z",
       "oldImage": "Five Nights At Freddys 3 v2.0.3.webp",
-      "isUpdate": true
+      "isUpdate": true,
+      "gameplayLink": ""
     },
     {
       "_id": "68e08df59e798a708ef8c607",
