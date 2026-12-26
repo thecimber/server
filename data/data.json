@@ -21346,7 +21346,6 @@
       "isUpdate": true
     },
     {
-      "isUpdate": false,
       "_id": "68e08df79e798a708ef8c96d",
       "id": "QVQ1G9dC",
       "name": "Batman Arkham Asylum GOTY",
@@ -21375,9 +21374,10 @@
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:11.680Z",
-      "updatedAt": "2026-12-26T17:11:12.807Z",
+      "updatedAt": "2026-12-26T17:11:12.844Z",
       "oldImage": "ak-yWUr5IK.webp",
-      "gameplayLink": ""
+      "gameplayLink": "",
+      "isUpdate": true
     },
     {
       "_id": "68e08df79e798a708ef8c98f",
