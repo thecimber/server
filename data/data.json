@@ -18528,6 +18528,35 @@
     },
     {
       "isUpdate": false,
+      "_id": "68e08df79e798a708ef8c900",
+      "id": "TfYxwjRF",
+      "name": "Tactical Breach wizards",
+      "image": "Tactical Breach wizards.webp",
+      "format": 3,
+      "language": "Multi-Idioma",
+      "genre": [
+        2,
+        28,
+        35,
+        83
+      ],
+      "size": "1.7 Gb",
+      "downloadMethods": [
+        {
+          "type": "terabox",
+          "link": "https://1024terabox.com/s/1uN7q8wp6_R6QUHZf6u6www",
+          "_id": "68e08df79e798a708ef8c901"
+        }
+      ],
+      "emulatorId": 2,
+      "captures": [],
+      "__v": 0,
+      "createdAt": "2025-10-04T03:01:11.296Z",
+      "updatedAt": "2026-06-12T04:32:54.345Z",
+      "oldImage": "Tactical Breach wizards.webp"
+    },
+    {
+      "isUpdate": false,
       "_id": "68e08df79e798a708ef8c916",
       "id": "xxEXqyHC",
       "name": "The Last Spell v1.2.18.7",
@@ -18553,33 +18582,6 @@
       "createdAt": "2025-10-04T03:01:11.296Z",
       "updatedAt": "2026-06-12T04:32:54.345Z",
       "oldImage": "Sv-fNvGReN.webp"
-    },
-    {
-      "_id": "68e08df79e798a708ef8c8f0",
-      "id": "7SqHMOcu",
-      "name": "Stellaris v3.14.15",
-      "image": "Stellaris v3.14.15.webp",
-      "format": 3,
-      "language": "Multi-Idioma",
-      "genre": [
-        19,
-        28
-      ],
-      "size": "14.7 Gb",
-      "downloadMethods": [
-        {
-          "type": "terabox",
-          "link": "https://1024terabox.com/s/1xrR0EQYKEfZDDC-k__QSQw",
-          "_id": "68e08df79e798a708ef8c8f1"
-        }
-      ],
-      "emulatorId": 2,
-      "captures": [],
-      "__v": 0,
-      "createdAt": "2025-10-04T03:01:11.296Z",
-      "updatedAt": "2026-06-12T04:32:54.345Z",
-      "oldImage": "Stellaris v3.14.15.webp",
-      "isUpdate": true
     },
     {
       "_id": "68e08df79e798a708ef8c926",
@@ -19503,25 +19505,22 @@
       "oldImage": "That's not my neighbor .webp"
     },
     {
-      "isUpdate": false,
-      "_id": "68e08df79e798a708ef8c900",
-      "id": "TfYxwjRF",
-      "name": "Tactical Breach wizards",
-      "image": "Tactical Breach wizards.webp",
+      "_id": "68e08df79e798a708ef8c8f0",
+      "id": "7SqHMOcu",
+      "name": "Stellaris v3.14.15",
+      "image": "Stellaris v3.14.15.webp",
       "format": 3,
       "language": "Multi-Idioma",
       "genre": [
-        2,
-        28,
-        35,
-        83
+        19,
+        28
       ],
-      "size": "1.7 Gb",
+      "size": "14.7 Gb",
       "downloadMethods": [
         {
           "type": "terabox",
-          "link": "https://1024terabox.com/s/1uN7q8wp6_R6QUHZf6u6www",
-          "_id": "68e08df79e798a708ef8c901"
+          "link": "https://1024terabox.com/s/1xrR0EQYKEfZDDC-k__QSQw",
+          "_id": "68e08df79e798a708ef8c8f1"
         }
       ],
       "emulatorId": 2,
@@ -19529,7 +19528,8 @@
       "__v": 0,
       "createdAt": "2025-10-04T03:01:11.296Z",
       "updatedAt": "2026-06-12T04:32:54.345Z",
-      "oldImage": "Tactical Breach wizards.webp"
+      "oldImage": "Stellaris v3.14.15.webp",
+      "isUpdate": true
     },
     {
       "_id": "68e08df79e798a708ef8c929",
@@ -36392,6 +36392,38 @@
       "captures": [],
       "createdAt": "2026-12-26T22:30:19.306Z",
       "updatedAt": "2026-12-26T22:30:19.306Z",
+      "__v": 0
+    },
+    {
+      "_id": "6b304c047170794850ef7c8c",
+      "id": "6OGAXEQw",
+      "name": "Left 4 Dead 2",
+      "image": "1798327298766-ec753f1a.webp",
+      "gameplayLink": "",
+      "format": 3,
+      "language": "Multi-Idioma",
+      "genre": [
+        48,
+        11
+      ],
+      "size": "8GB",
+      "downloadMethods": [
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/AXXJB5Bq",
+          "_id": "6b304c047170794850ef7c8d"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/hguAJGaod",
+          "_id": "6b304c047170794850ef7c8e"
+        }
+      ],
+      "emulatorId": 10,
+      "isUpdate": false,
+      "captures": [],
+      "createdAt": "2026-12-26T23:21:40.587Z",
+      "updatedAt": "2026-12-26T23:21:40.587Z",
       "__v": 0
     },
     {
