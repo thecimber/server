@@ -7472,29 +7472,33 @@
       "_id": "68e08df49e798a708ef8c5fc",
       "id": "RrXT66A-",
       "name": "Black Border 2 v2.5.0",
-      "image": "vicEDWq-xR.webp",
+      "image": "1798328154199-0418ea95.webp",
       "format": 6,
       "language": "Multi-Idioma",
       "genre": [
-        2,
-        35,
-        11
+        186
       ],
-      "size": "166 Mb",
+      "size": "166MB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/18jEfBq1wDYrp_r3b5yByKQ",
-          "_id": "68e08df49e798a708ef8c5fd"
+          "_id": "6b304f5b7170794850efe5cd"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/9DlwKlewrfZ",
+          "_id": "6b304f5b7170794850efe5ce"
         }
       ],
       "emulatorId": 10,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:08.892Z",
-      "updatedAt": "2026-06-12T04:32:54.344Z",
+      "updatedAt": "2026-12-26T23:35:55.706Z",
       "oldImage": "vicEDWq-xR.webp",
-      "isUpdate": true
+      "isUpdate": true,
+      "gameplayLink": ""
     },
     {
       "isUpdate": false,
