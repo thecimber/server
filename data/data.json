@@ -36262,6 +36262,41 @@
       "__v": 0
     },
     {
+      "_id": "6b301c757170794850eee336",
+      "id": "ZHzXCCJE",
+      "name": "Batman Arkham Origins (APK PORT)",
+      "image": "1798315124312-6507aba0.webp",
+      "gameplayLink": "",
+      "format": 6,
+      "language": "Multi-Idioma",
+      "genre": [
+        2,
+        3,
+        8,
+        12,
+        45
+      ],
+      "size": "16,6 GB",
+      "downloadMethods": [
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/nvzy3hUfhHGU",
+          "_id": "6b301c757170794850eee337"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/K1NRTP2DBZj",
+          "_id": "6b301c757170794850eee338"
+        }
+      ],
+      "emulatorId": 10,
+      "isUpdate": false,
+      "captures": [],
+      "createdAt": "2026-12-26T19:58:45.847Z",
+      "updatedAt": "2026-12-26T19:58:45.847Z",
+      "__v": 0
+    },
+    {
       "_id": "6b2eb5ef2a191d23577b9608",
       "id": "i5PlnMIA",
       "name": "Drunken Goddess reflux (APK PORT)",
