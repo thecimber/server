@@ -24817,28 +24817,35 @@
       "_id": "691bb5846336ec46e65194e9",
       "id": "AgnTeXhf",
       "name": "Bendy and The dark Revival",
-      "image": "1763423619602-4a3c8b50.webp",
+      "image": "1798328101987-a4aa70ba.webp",
       "format": 6,
       "language": "Multi-Idioma",
       "genre": [
+        11,
         2,
         3
       ],
-      "size": "3.0 GB",
+      "size": "3GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1s32fbJfe4MWQ-TvAE63PMA",
-          "_id": "691bb5846336ec46e65194ea"
+          "_id": "6b304f277170794850efd42d"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/IROl",
+          "_id": "6b304f277170794850efd42e"
         }
       ],
       "emulatorId": 10,
       "captures": [],
       "createdAt": "2025-11-17T23:53:40.598Z",
-      "updatedAt": "2026-06-12T04:32:54.345Z",
+      "updatedAt": "2026-12-26T23:35:03.915Z",
       "__v": 0,
       "oldImage": "1763423619602-4a3c8b50.webp",
-      "isUpdate": true
+      "isUpdate": true,
+      "gameplayLink": ""
     },
     {
       "_id": "691c9d9b6336ec46e651c5df",
