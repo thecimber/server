@@ -8228,29 +8228,34 @@
       "_id": "68e08df59e798a708ef8c613",
       "id": "bwUQysgR",
       "name": "Five Nights At Freddy's: sister location v2.0.4",
-      "image": "Five Nights At Freddy's: sister location v2.0.4.webp",
+      "image": "1798329043685-b404d7c1.webp",
       "format": 6,
       "language": "Multi-Idioma",
       "genre": [
-        14,
-        20,
-        31
+        31,
+        112
       ],
       "size": "296MB [8,1MB]",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/17isEn-QXOtgX5L3XQFHayw",
-          "_id": "68e08df59e798a708ef8c614"
+          "_id": "6b3052d57170794850f08acd"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/ubPb3eq3CDU",
+          "_id": "6b3052d57170794850f08ace"
         }
       ],
       "emulatorId": 10,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:09.418Z",
-      "updatedAt": "2026-06-12T04:32:54.344Z",
+      "updatedAt": "2026-12-26T23:50:45.219Z",
       "oldImage": "Five Nights At Freddy's: sister location v2.0.4.webp",
-      "isUpdate": true
+      "isUpdate": true,
+      "gameplayLink": ""
     },
     {
       "_id": "68e08df59e798a708ef8c619",
