@@ -35124,28 +35124,33 @@
       "_id": "6ad3f6a79cedb5d982bf3a9a",
       "id": "UtmFWq28",
       "name": "Naruto Shippuden Ultimate Ninja Generations",
-      "image": "1792276134263-ef9e4b62.webp",
+      "image": "1798331031734-5689281a.webp",
       "gameplayLink": "",
       "format": 6,
       "language": "Multi-Idioma",
       "genre": [
         22,
-        24,
-        10
+        10,
+        24
       ],
       "size": "5,3GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://bit.ly/4sdrRyD",
-          "_id": "6ad3f6a79cedb5d982bf3a9b"
+          "_id": "6b305a997170794850f1375c"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/fY6q0uIJ6XOJ",
+          "_id": "6b305a997170794850f1375d"
         }
       ],
       "emulatorId": 10,
       "isUpdate": false,
       "captures": [],
       "createdAt": "2026-10-17T22:28:55.758Z",
-      "updatedAt": "2026-10-17T22:28:55.758Z",
+      "updatedAt": "2026-12-27T00:23:53.391Z",
       "__v": 0
     },
     {
