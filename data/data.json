@@ -14894,7 +14894,6 @@
       "gameplayLink": ""
     },
     {
-      "isUpdate": false,
       "_id": "68e08df69e798a708ef8c7a3",
       "id": "-BOl37PG",
       "name": "Brotato",
@@ -14924,9 +14923,10 @@
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:10.635Z",
-      "updatedAt": "2026-12-27T21:54:21.465Z",
+      "updatedAt": "2026-12-27T21:54:21.499Z",
       "oldImage": "Brotato.webp",
-      "gameplayLink": ""
+      "gameplayLink": "",
+      "isUpdate": true
     },
     {
       "isUpdate": false,
