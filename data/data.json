@@ -25909,28 +25909,34 @@
       "_id": "696d5593c2b3eda099cef8ea",
       "id": "y1XH-wCL",
       "name": "Colin mcrae DiRT",
-      "image": "1768773010840-e83e71d0.webp",
+      "image": "1798410172943-d9654196.webp",
       "format": 3,
       "language": "Multi-Idioma",
       "genre": [
         13,
         19
       ],
-      "size": "5.7 GB",
+      "size": "5,7GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1rN1gcy1ZQjBmCIgnooMQ7A",
-          "_id": "696d5593c2b3eda099cef8eb"
+          "_id": "6b318fbe7170794850f97b8e"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/JYK8If",
+          "_id": "6b318fbe7170794850f97b8f"
         }
       ],
       "emulatorId": 2,
       "isUpdate": false,
       "captures": [],
       "createdAt": "2026-01-18T21:50:11.538Z",
-      "updatedAt": "2026-06-12T04:32:54.346Z",
+      "updatedAt": "2026-12-27T22:22:54.567Z",
       "__v": 0,
-      "oldImage": "1768773010840-e83e71d0.webp"
+      "oldImage": "1768773010840-e83e71d0.webp",
+      "gameplayLink": ""
     },
     {
       "_id": "696d560ac2b3eda099cf0031",
