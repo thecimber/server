@@ -27638,29 +27638,36 @@
       "_id": "69b42b71dc8e591e5cbbeef5",
       "id": "GCr766Y7",
       "name": "Tomb Raider I-III Remastered",
-      "image": "1773415280622-0479f1c1.webp",
+      "image": "1798342557590-b2fb6f3c.webp",
       "format": 12,
       "language": "Multi-Idioma",
       "genre": [
         2,
         3,
-        30
+        30,
+        12
       ],
-      "size": "5 Gb",
+      "size": "5GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1cKCOjeGeglF20rzcNH665w",
-          "_id": "69b42b71dc8e591e5cbbeef6"
+          "_id": "6b30879f7170794850f2fcbc"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/7Oq3ip",
+          "_id": "6b30879f7170794850f2fcbd"
         }
       ],
       "emulatorId": 10,
       "isUpdate": false,
       "captures": [],
       "createdAt": "2026-03-13T15:21:21.907Z",
-      "updatedAt": "2026-06-12T04:32:54.346Z",
+      "updatedAt": "2026-12-27T03:35:59.288Z",
       "__v": 0,
-      "oldImage": "1773415280622-0479f1c1.jpg"
+      "oldImage": "1773415280622-0479f1c1.jpg",
+      "gameplayLink": ""
     },
     {
       "_id": "69b5d875dc8e591e5cbc19f9",
