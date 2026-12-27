@@ -14028,33 +14028,39 @@
       "oldImage": "Assassins-creed-Brotherhood.webp"
     },
     {
-      "isUpdate": false,
       "_id": "68e08df59e798a708ef8c786",
       "id": "w6I6ZLbT",
       "name": "Assassin's Creed Unity",
-      "image": "Assassins-Creed-Unity.webp",
+      "image": "1798402704923-d874cfc3.webp",
       "format": 3,
       "language": "Multi-Idioma",
       "genre": [
         2,
-        7,
-        12,
-        8
+        3,
+        8,
+        12
       ],
-      "size": "32.01 GB",
+      "size": "32,01 GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1BTobX03XktQkFbSC0T7RlA",
-          "_id": "68e08df59e798a708ef8c787"
+          "_id": "6b3172927170794850f7020d"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/8E9GbwIIb",
+          "_id": "6b3172927170794850f7020e"
         }
       ],
       "emulatorId": 2,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:09.892Z",
-      "updatedAt": "2026-06-12T04:32:54.345Z",
-      "oldImage": "Assassins-Creed-Unity.webp"
+      "updatedAt": "2026-12-27T20:18:26.479Z",
+      "oldImage": "Assassins-Creed-Unity.webp",
+      "gameplayLink": "",
+      "isUpdate": true
     },
     {
       "_id": "68e08df59e798a708ef8c78a",
