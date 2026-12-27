@@ -36856,6 +36856,35 @@
       "__v": 0
     },
     {
+      "_id": "6b3098d47170794850f55e63",
+      "id": "rLHeYe_P",
+      "name": "Borderlands 2",
+      "image": "1798346962576-198f1e2a.webp",
+      "gameplayLink": "",
+      "format": 4,
+      "language": "Multi-Idioma",
+      "genre": [
+        2,
+        35,
+        66,
+        192
+      ],
+      "size": "5.4 Gb",
+      "downloadMethods": [
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/qoHm",
+          "_id": "6b3098d47170794850f55e64"
+        }
+      ],
+      "emulatorId": 9,
+      "isUpdate": false,
+      "captures": [],
+      "createdAt": "2026-12-27T04:49:24.269Z",
+      "updatedAt": "2026-12-27T04:49:24.269Z",
+      "__v": 0
+    },
+    {
       "_id": "6b2eb5ef2a191d23577b9608",
       "id": "i5PlnMIA",
       "name": "Drunken Goddess reflux (APK PORT)",
