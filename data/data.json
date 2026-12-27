@@ -14213,7 +14213,6 @@
       "oldImage": "Batman Arkham Knight .webp"
     },
     {
-      "isUpdate": false,
       "_id": "68e08df59e798a708ef8c78e",
       "id": "N3keaVAF",
       "name": "Batman Arkham City",
@@ -14244,9 +14243,10 @@
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:09.892Z",
-      "updatedAt": "2026-12-27T19:55:51.663Z",
+      "updatedAt": "2026-12-27T19:55:51.695Z",
       "oldImage": "Batman Arkham City.webp",
-      "gameplayLink": ""
+      "gameplayLink": "",
+      "isUpdate": true
     },
     {
       "isUpdate": false,
