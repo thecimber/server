@@ -9577,28 +9577,38 @@
       "_id": "68e08df59e798a708ef8c635",
       "id": "uWHDzvqC",
       "name": "Sonic The Hedgehog Absolute 2",
-      "image": "Sonic The Hedgehog Absolute 2.webp",
+      "image": "1798332983093-15d7d527.webp",
       "format": 6,
       "language": "Multi-Idioma",
       "genre": [
-        1,
-        32
+        2
       ],
-      "size": "269 Mb",
+      "size": "269MB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1elRmQ-Y9OGMLn5yl8tkDKw",
-          "_id": "68e08df59e798a708ef8c636"
+          "_id": "6b3062387170794850f281e4"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/5Osw1O",
+          "_id": "6b3062387170794850f281e5"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/5Osw1O",
+          "_id": "6b3062387170794850f281e6"
         }
       ],
       "emulatorId": 10,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:09.421Z",
-      "updatedAt": "2026-06-12T04:32:54.344Z",
+      "updatedAt": "2026-12-27T00:56:24.710Z",
       "oldImage": "Sonic The Hedgehog Absolute 2.webp",
-      "isUpdate": true
+      "isUpdate": true,
+      "gameplayLink": ""
     },
     {
       "_id": "68e08df59e798a708ef8c647",
