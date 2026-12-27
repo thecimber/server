@@ -24144,27 +24144,34 @@
       "isUpdate": false,
       "_id": "68e08df89e798a708ef8ca7a",
       "id": "BHMQxwyy",
-      "name": "Poppy PlayTime Chapter 4 ",
-      "image": "NY3m_pruuU.webp",
+      "name": "Poppy PlayTime Chapter 4",
+      "image": "1798331427491-911ee4b6.webp",
       "format": 6,
       "language": "Multi-Idioma",
       "genre": [
-        31
+        112,
+        20
       ],
-      "size": "1,9 Gb",
+      "size": "1,9GB",
       "downloadMethods": [
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/sjSR3PPgxK",
+          "_id": "6b305c257170794850f17f13"
+        },
         {
           "type": "Terabox",
           "link": "https://terabox.com/s/1Fx0hATvzSH8RMGHXkI4vUA",
-          "_id": "68e08df89e798a708ef8ca7b"
+          "_id": "6b305c257170794850f17f14"
         }
       ],
       "emulatorId": 10,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:12.243Z",
-      "updatedAt": "2026-06-12T04:32:54.345Z",
-      "oldImage": "NY3m_pruuU.webp"
+      "updatedAt": "2026-12-27T00:30:29.063Z",
+      "oldImage": "NY3m_pruuU.webp",
+      "gameplayLink": ""
     },
     {
       "_id": "68e08df89e798a708ef8ca98",
