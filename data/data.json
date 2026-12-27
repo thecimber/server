@@ -9266,7 +9266,7 @@
     {
       "_id": "68e08df59e798a708ef8c63f",
       "id": "2twv-x_Y",
-      "name": "Tmnt Shredder's Revenge Version: v1.2.4",
+      "name": "Tmnt Shredder's Revenge ",
       "image": "1XIiAYfYN8.webp",
       "format": 6,
       "language": "Multi-Idioma",
@@ -9281,15 +9281,21 @@
           "type": "terabox",
           "link": "https://1024terabox.com/s/1WEREZbNTl5idhnDOq6FDwg",
           "_id": "68e08df59e798a708ef8c640"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/xT3NK8LYpzA4",
+          "_id": "6b308c9c7170794850f3a7c0"
         }
       ],
       "emulatorId": 10,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:09.421Z",
-      "updatedAt": "2026-06-12T04:32:54.344Z",
+      "updatedAt": "2026-12-27T03:57:16.824Z",
       "oldImage": "1XIiAYfYN8.webp",
-      "isUpdate": true
+      "isUpdate": true,
+      "gameplayLink": ""
     },
     {
       "isUpdate": false,
