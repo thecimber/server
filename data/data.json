@@ -14200,7 +14200,6 @@
       "isUpdate": true
     },
     {
-      "isUpdate": false,
       "_id": "68e08df59e798a708ef8c782",
       "id": "qsDPxyJa",
       "name": "Assassin's Creed Origins",
@@ -14230,9 +14229,10 @@
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:09.892Z",
-      "updatedAt": "2026-12-27T21:56:21.943Z",
+      "updatedAt": "2026-12-27T21:56:24.501Z",
       "oldImage": "Assassins-Creed-Origins.webp",
-      "gameplayLink": ""
+      "gameplayLink": "",
+      "isUpdate": true
     },
     {
       "_id": "68e08df59e798a708ef8c790",
