@@ -25882,28 +25882,34 @@
       "_id": "696d54f9c2b3eda099ceee0a",
       "id": "B_wduDiN",
       "name": "Colin Mcrae DiRT 3 Complete Edition",
-      "image": "1768772856846-474df541.webp",
+      "image": "1798411241977-6ab21f00.webp",
       "format": 3,
       "language": "Multi-Idioma",
       "genre": [
         13,
-        2
+        19
       ],
-      "size": "7.7 GB",
+      "size": "7,7GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1wIn1WEZaQfNFK-DsjF-Gcg",
-          "_id": "696d54f9c2b3eda099ceee0b"
+          "_id": "6b3193eb7170794850f9a1e9"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/ieB2r5CVCv",
+          "_id": "6b3193eb7170794850f9a1ea"
         }
       ],
       "emulatorId": 2,
-      "isUpdate": false,
+      "isUpdate": true,
       "captures": [],
       "createdAt": "2026-01-18T21:47:37.625Z",
-      "updatedAt": "2026-06-12T04:32:54.346Z",
+      "updatedAt": "2026-12-27T22:40:43.698Z",
       "__v": 0,
-      "oldImage": "1768772856846-474df541.webp"
+      "oldImage": "1768772856846-474df541.webp",
+      "gameplayLink": ""
     },
     {
       "_id": "696d5593c2b3eda099cef8ea",
