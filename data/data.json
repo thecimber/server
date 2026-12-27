@@ -13322,28 +13322,31 @@
       "_id": "68e08df59e798a708ef8c776",
       "id": "6ETspZhv",
       "name": "ANNO MUTATIONEM",
-      "image": "ANNO MUTATIONEM.webp",
+      "image": "1798402277258-c277eed2.webp",
       "format": 3,
       "language": "Multi-Idioma",
-      "genre": [
-        2,
-        16
-      ],
-      "size": "8.7 Gb",
+      "genre": [],
+      "size": "8,7GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://terabox.com/s/1Sg1a2KfQjxgdb9zVxHXMOQ",
-          "_id": "68e08df59e798a708ef8c777"
+          "_id": "6b3170e77170794850f698f6"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/58w6ZQQ",
+          "_id": "6b3170e77170794850f698f7"
         }
       ],
       "emulatorId": 2,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:09.891Z",
-      "updatedAt": "2026-06-12T04:32:54.345Z",
+      "updatedAt": "2026-12-27T20:11:19.132Z",
       "isUpdate": true,
-      "oldImage": "ANNO MUTATIONEM.webp"
+      "oldImage": "ANNO MUTATIONEM.webp",
+      "gameplayLink": ""
     },
     {
       "isUpdate": false,
