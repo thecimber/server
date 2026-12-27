@@ -33376,12 +33376,14 @@
       "_id": "6a1c93142115222bbea9c7d4",
       "id": "oZWNtEmk",
       "name": "The Simpsons Hit and Run",
-      "image": "1780257543478-2600b16c.webp",
+      "image": "1798342297795-9140e48a.webp",
       "gameplayLink": "",
       "format": 6,
       "language": "Multi-Idioma",
       "genre": [
-        7,
+        2,
+        3,
+        12,
         67
       ],
       "size": "1,8GB",
@@ -33389,14 +33391,19 @@
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1k3enPnTxbRUyPd7uHbUoIA",
-          "_id": "6a1c93142115222bbea9c7d5"
+          "_id": "6b30869b7170794850f2d21f"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/zTwrbHeu",
+          "_id": "6b30869b7170794850f2d220"
         }
       ],
       "emulatorId": 10,
       "isUpdate": false,
       "captures": [],
       "createdAt": "2026-05-31T19:59:16.857Z",
-      "updatedAt": "2026-06-12T04:32:54.346Z",
+      "updatedAt": "2026-12-27T03:31:39.713Z",
       "__v": 0,
       "oldImage": "1780257543478-2600b16c.jpg"
     },
