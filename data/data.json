@@ -8095,28 +8095,33 @@
       "_id": "68e08df59e798a708ef8c617",
       "id": "yduy8Hya",
       "name": "Magical Drop IV v1.0",
-      "image": "Magical Drop IV v1.0.webp",
+      "image": "1798330595511-35fedc46.webp",
       "format": 6,
       "language": "Multi-Idioma",
       "genre": [
-        25,
-        28
+        3
       ],
-      "size": "224 Mb",
+      "size": "224MB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/19BBxURzfJYljeoz0VPNZqA",
-          "_id": "68e08df59e798a708ef8c618"
+          "_id": "6b3058e57170794850f0f5c6"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/UwHH6vTN8",
+          "_id": "6b3058e57170794850f0f5c7"
         }
       ],
       "emulatorId": 10,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:09.418Z",
-      "updatedAt": "2026-06-12T04:32:54.344Z",
+      "updatedAt": "2026-12-27T00:16:37.195Z",
       "oldImage": "Magical Drop IV v1.0.webp",
-      "isUpdate": true
+      "isUpdate": true,
+      "gameplayLink": ""
     },
     {
       "isUpdate": false,
