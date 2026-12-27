@@ -24141,7 +24141,6 @@
       "isUpdate": true
     },
     {
-      "isUpdate": false,
       "_id": "68e08df89e798a708ef8ca7a",
       "id": "BHMQxwyy",
       "name": "Poppy PlayTime Chapter 4",
@@ -24169,9 +24168,10 @@
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:12.243Z",
-      "updatedAt": "2026-12-27T00:30:29.063Z",
+      "updatedAt": "2026-12-27T00:30:29.113Z",
       "oldImage": "NY3m_pruuU.webp",
-      "gameplayLink": ""
+      "gameplayLink": "",
+      "isUpdate": true
     },
     {
       "_id": "68e08df89e798a708ef8ca98",
