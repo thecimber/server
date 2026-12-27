@@ -8166,29 +8166,39 @@
       "_id": "68e08df59e798a708ef8c61b",
       "id": "lBoqSTB9",
       "name": "Naruto Ultimate Ninja Storm",
-      "image": "Naruto Ultimate Ninja Storm.webp",
+      "image": "1798342692663-a1dd0e82.webp",
       "format": 6,
       "language": "Multi-Idioma",
       "genre": [
-        10,
-        22,
-        24
+        2,
+        3
       ],
-      "size": "3.21 Gb",
+      "size": "3,21GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/18FVu8seKe6WhKlEMSI2qrQ",
-          "_id": "68e08df59e798a708ef8c61c"
+          "_id": "6b3088267170794850f32d87"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/HRXaOM",
+          "_id": "6b3088267170794850f32d88"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/HRXaOM",
+          "_id": "6b3088267170794850f32d89"
         }
       ],
       "emulatorId": 10,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:09.418Z",
-      "updatedAt": "2026-06-12T04:32:54.344Z",
+      "updatedAt": "2026-12-27T03:38:14.224Z",
       "oldImage": "Naruto Ultimate Ninja Storm.webp",
-      "isUpdate": true
+      "isUpdate": true,
+      "gameplayLink": ""
     },
     {
       "isUpdate": false,
