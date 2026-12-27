@@ -14734,7 +14734,6 @@
       "oldImage": "aPNbsinRNR.webp"
     },
     {
-      "isUpdate": false,
       "_id": "68e08df69e798a708ef8c7af",
       "id": "ps0RGXbb",
       "name": "Call Of Duty Modern Warfare",
@@ -14763,9 +14762,10 @@
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:10.635Z",
-      "updatedAt": "2026-12-27T22:11:52.757Z",
+      "updatedAt": "2026-12-27T22:11:52.804Z",
       "oldImage": "Call Of Duty Modern Warfare .webp",
-      "gameplayLink": ""
+      "gameplayLink": "",
+      "isUpdate": true
     },
     {
       "_id": "68e08df69e798a708ef8c7e1",
