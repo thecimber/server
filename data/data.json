@@ -25131,7 +25131,7 @@
       "_id": "6953480dbfae0fe5e82a2115",
       "id": "RkM44GmG",
       "name": "ManEater",
-      "image": "1767065609986-eb00a664.webp",
+      "image": "1798330640639-b1541ca7.webp",
       "format": 6,
       "language": "Multi-Idioma",
       "genre": [
@@ -25139,21 +25139,32 @@
         12,
         19
       ],
-      "size": "3.7 Gb",
+      "size": "3,7GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://terabox.com/s/1Ysj6fgrCTB8R0_G-OKiHpQ",
-          "_id": "6953480dbfae0fe5e82a2116"
+          "_id": "6b3059127170794850f10799"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/sEJ8vSmxP1Uk",
+          "_id": "6b3059127170794850f1079a"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/sEJ8vSmxP1Uk",
+          "_id": "6b3059127170794850f1079b"
         }
       ],
       "emulatorId": 10,
       "captures": [],
       "createdAt": "2025-12-30T03:33:33.116Z",
-      "updatedAt": "2026-06-12T04:32:54.345Z",
+      "updatedAt": "2026-12-27T00:17:22.403Z",
       "__v": 0,
-      "isUpdate": false,
-      "oldImage": "1767065609986-eb00a664.webp"
+      "isUpdate": true,
+      "oldImage": "1767065609986-eb00a664.webp",
+      "gameplayLink": ""
     },
     {
       "_id": "69534870bfae0fe5e82a2bd8",
