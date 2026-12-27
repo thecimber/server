@@ -8124,32 +8124,43 @@
       "gameplayLink": ""
     },
     {
-      "isUpdate": false,
       "_id": "68e08df59e798a708ef8c61d",
       "id": "QetUEruQ",
       "name": "Prince of Persia: Lost Crown",
-      "image": "Prince of Persia: Lost Crown.webp",
+      "image": "1798331636068-bec86992.webp",
       "format": 6,
       "language": "Multi-Idioma",
       "genre": [
-        1,
         7,
-        38
+        2,
+        3
       ],
-      "size": "2.22 Gb",
+      "size": "2,22GB",
       "downloadMethods": [
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/cmmniXDN",
+          "_id": "6b305cf57170794850f1a2fd"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/cmmniXDN",
+          "_id": "6b305cf57170794850f1a2fe"
+        },
         {
           "type": "Terabox",
           "link": "https://1024terabox.com/s/1ad0zUwic1cW-aYwTcyym-Q",
-          "_id": "68e08df59e798a708ef8c61e"
+          "_id": "6b305cf57170794850f1a2ff"
         }
       ],
       "emulatorId": 10,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:09.418Z",
-      "updatedAt": "2026-06-12T04:32:54.344Z",
-      "oldImage": "Prince of Persia: Lost Crown.webp"
+      "updatedAt": "2026-12-27T00:33:57.642Z",
+      "oldImage": "Prince of Persia: Lost Crown.webp",
+      "gameplayLink": "",
+      "isUpdate": true
     },
     {
       "_id": "68e08df59e798a708ef8c61b",
@@ -38842,4 +38853,4 @@
       "__v": 0
     }
   ]
-}
+}}
