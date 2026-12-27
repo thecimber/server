@@ -25586,30 +25586,42 @@
     {
       "_id": "69534870bfae0fe5e82a2bd8",
       "id": "KZDYmmHL",
-      "name": "Car Dealer Simulator ",
-      "image": "1767065712276-da15699e.webp",
+      "name": "Car Dealer Simulator",
+      "image": "1798409888675-0c9dc1df.webp",
       "format": 3,
       "language": "Multi-Idioma",
       "genre": [
-        19,
         12,
-        42
+        19,
+        3,
+        193
       ],
-      "size": "16 GB",
+      "size": "16GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://terabox.com/s/1LUg8xBCAt-ZSfAz6jXk_qg",
-          "_id": "69534870bfae0fe5e82a2bd9"
+          "_id": "6b318ea27170794850f91cc2"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/jYnO6",
+          "_id": "6b318ea27170794850f91cc3"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/jYnO6",
+          "_id": "6b318ea27170794850f91cc4"
         }
       ],
       "emulatorId": 2,
       "captures": [],
       "createdAt": "2025-12-30T03:35:12.846Z",
-      "updatedAt": "2026-06-12T04:32:54.346Z",
+      "updatedAt": "2026-12-27T22:18:10.422Z",
       "__v": 0,
       "isUpdate": true,
-      "oldImage": "1767065712276-da15699e.webp"
+      "oldImage": "1767065712276-da15699e.webp",
+      "gameplayLink": ""
     },
     {
       "_id": "695415d6bfae0fe5e82a3c1e",
@@ -39115,6 +39127,14 @@
       "name": "Semi mundo abierto",
       "createdAt": "2026-12-27T04:41:26.518Z",
       "updatedAt": "2026-12-27T04:41:26.518Z",
+      "__v": 0
+    },
+    {
+      "_id": "6b318ea07170794850f91675",
+      "id": 193,
+      "name": "Carros",
+      "createdAt": "2026-12-27T22:18:08.066Z",
+      "updatedAt": "2026-12-27T22:18:08.066Z",
       "__v": 0
     }
   ],
