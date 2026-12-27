@@ -25942,28 +25942,39 @@
       "_id": "696d560ac2b3eda099cf0031",
       "id": "q2y6rdVQ",
       "name": "Colin Mcrae DiRT 2",
-      "image": "1768773130226-ed691618.webp",
+      "image": "1798411091364-723e59db.webp",
       "format": 3,
       "language": "Multi-Idioma",
       "genre": [
         13,
         19
       ],
-      "size": "6.2 Gb",
+      "size": "6,2GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1swtrGeCc6sZvAKH88T48Zw",
-          "_id": "696d560ac2b3eda099cf0032"
+          "_id": "6b3193557170794850f98ed2"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/HyGsAFH",
+          "_id": "6b3193557170794850f98ed3"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/HyGsAFH",
+          "_id": "6b3193557170794850f98ed4"
         }
       ],
       "emulatorId": 2,
       "isUpdate": false,
       "captures": [],
       "createdAt": "2026-01-18T21:52:10.847Z",
-      "updatedAt": "2026-06-12T04:32:54.346Z",
+      "updatedAt": "2026-12-27T22:38:13.328Z",
       "__v": 0,
-      "oldImage": "1768773130226-ed691618.webp"
+      "oldImage": "1768773130226-ed691618.webp",
+      "gameplayLink": ""
     },
     {
       "_id": "696d5d25c2b3eda099cf0ebf",
