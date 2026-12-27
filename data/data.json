@@ -15273,7 +15273,6 @@
       "gameplayLink": ""
     },
     {
-      "isUpdate": false,
       "_id": "68e08df69e798a708ef8c79b",
       "id": "vg78txVS",
       "name": "Bioweaver",
@@ -15303,9 +15302,10 @@
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:10.635Z",
-      "updatedAt": "2026-12-27T21:54:42.688Z",
+      "updatedAt": "2026-12-27T21:54:45.591Z",
       "oldImage": "Bioweaver.webp",
-      "gameplayLink": ""
+      "gameplayLink": "",
+      "isUpdate": true
     },
     {
       "isUpdate": false,
