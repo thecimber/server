@@ -14219,14 +14219,20 @@
           "type": "terabox",
           "link": "https://1024terabox.com/s/1rDc45r40UmIrq1jo_XHvBA",
           "_id": "68e08df59e798a708ef8c783"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/UUoeEntJ",
+          "_id": "6b3189857170794850f859e6"
         }
       ],
       "emulatorId": 2,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:09.892Z",
-      "updatedAt": "2026-06-12T04:32:54.345Z",
-      "oldImage": "Assassins-Creed-Origins.webp"
+      "updatedAt": "2026-12-27T21:56:21.943Z",
+      "oldImage": "Assassins-Creed-Origins.webp",
+      "gameplayLink": ""
     },
     {
       "_id": "68e08df59e798a708ef8c790",
