@@ -13692,7 +13692,7 @@
       "_id": "68e08df59e798a708ef8c77e",
       "id": "Wm9Zzj8f",
       "name": "Assassin's Creed Chronicles India",
-      "image": "Assassins-Creed-Chronicles-India.webp",
+      "image": "1798402508945-faa7cc2d.webp",
       "format": 3,
       "language": "Multi-Idioma",
       "genre": [
@@ -13701,20 +13701,26 @@
         8,
         12
       ],
-      "size": "3.0 Gb",
+      "size": "3 GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1fFcrIRSAC0dEvmkFAWH6jA",
-          "_id": "68e08df59e798a708ef8c77f"
+          "_id": "6b3171cf7170794850f6d09f"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/WdGzb",
+          "_id": "6b3171cf7170794850f6d0a0"
         }
       ],
       "emulatorId": 2,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:09.891Z",
-      "updatedAt": "2026-06-12T04:32:54.345Z",
-      "oldImage": "Assassins-Creed-Chronicles-India.webp"
+      "updatedAt": "2026-12-27T20:15:11.986Z",
+      "oldImage": "Assassins-Creed-Chronicles-India.webp",
+      "gameplayLink": ""
     },
     {
       "_id": "68e08df59e798a708ef8c768",
