@@ -10378,28 +10378,39 @@
       "_id": "68e08df59e798a708ef8c639",
       "id": "cm0qy3hD",
       "name": "Sonic The Hedgehog Triple Trouble 16-BIT",
-      "image": "Sonic The Hedgehog Triple Trouble 16-BIT.webp",
+      "image": "1798333033981-7f197c4e.webp",
       "format": 6,
       "language": "Multi-Idioma",
       "genre": [
-        1,
-        32
+        2,
+        3
       ],
-      "size": "113 Mb",
+      "size": "113MB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1HghoGVxNd5P_GJ3fnf4moQ",
-          "_id": "68e08df59e798a708ef8c63a"
+          "_id": "6b30626b7170794850f29412"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/Y2iWWat4",
+          "_id": "6b30626b7170794850f29413"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/Y2iWWat4",
+          "_id": "6b30626b7170794850f29414"
         }
       ],
       "emulatorId": 10,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:09.421Z",
-      "updatedAt": "2026-06-12T04:32:54.344Z",
+      "updatedAt": "2026-12-27T00:57:15.570Z",
       "oldImage": "Sonic The Hedgehog Triple Trouble 16-BIT.webp",
-      "isUpdate": true
+      "isUpdate": true,
+      "gameplayLink": ""
     },
     {
       "_id": "68e08df59e798a708ef8c6a8",
