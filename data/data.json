@@ -13379,29 +13379,35 @@
       "_id": "68e08df59e798a708ef8c76e",
       "id": "Opa5vIQq",
       "name": "Alan Wake",
-      "image": "Alan Wake.webp",
+      "image": "1798401841309-912843a3.webp",
       "format": 3,
       "language": "Multi-Idioma",
       "genre": [
+        31,
         2,
         3,
-        31,
         63
       ],
-      "size": "8.7 Gb",
+      "size": "8,7GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1veiypUFlOsEDSS1SdCf1fA",
-          "_id": "68e08df59e798a708ef8c76f"
+          "_id": "6b316f327170794850f63c8b"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/GQlr5",
+          "_id": "6b316f327170794850f63c8c"
         }
       ],
       "emulatorId": 2,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:09.891Z",
-      "updatedAt": "2026-06-12T04:32:54.344Z",
-      "oldImage": "Alan Wake.webp"
+      "updatedAt": "2026-12-27T20:04:02.934Z",
+      "oldImage": "Alan Wake.webp",
+      "gameplayLink": ""
     },
     {
       "_id": "68e08df59e798a708ef8c762",
