@@ -35058,28 +35058,33 @@
       "_id": "6a51bff514dabecb3ed30be1",
       "id": "rH2lid95",
       "name": "A Way Out",
-      "image": "1783742452505-c8bc4910.webp",
+      "image": "1798401748327-a7e0e7ee.webp",
       "gameplayLink": "",
       "format": 3,
       "language": "Multi-Idioma",
       "genre": [
         2,
         3,
-        17
+        113
       ],
       "size": "22,1GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1GrKQM-nocXGDOiYdssA8JQ",
-          "_id": "6a51bff514dabecb3ed30be2"
+          "_id": "6b316ed67170794850f617b4"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/RMxgMf8y",
+          "_id": "6b316ed67170794850f617b5"
         }
       ],
       "emulatorId": 2,
       "isUpdate": false,
       "captures": [],
       "createdAt": "2026-07-11T04:00:53.997Z",
-      "updatedAt": "2026-07-11T04:00:53.997Z",
+      "updatedAt": "2026-12-27T20:02:30.175Z",
       "__v": 0
     },
     {
