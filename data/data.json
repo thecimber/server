@@ -8436,29 +8436,33 @@
       "_id": "68e08df59e798a708ef8c623",
       "id": "PTp-CLyH",
       "name": "Sonic 3 A.I.R [AIR]",
-      "image": "Sonic 3 A.I.R [AIR].webp",
+      "image": "1798332249416-656b4928.webp",
       "format": 6,
       "language": "Multi-Idioma",
       "genre": [
-        1,
-        32,
-        33
+        2
       ],
-      "size": "170 Mb",
+      "size": "170MB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1ryv1bcCJyUonyOW4qr1ChQ",
-          "_id": "68e08df59e798a708ef8c624"
+          "_id": "6b305f5b7170794850f20923"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/DmKXPsVaQOI",
+          "_id": "6b305f5b7170794850f20924"
         }
       ],
       "emulatorId": 10,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:09.420Z",
-      "updatedAt": "2026-06-12T04:32:54.344Z",
+      "updatedAt": "2026-12-27T00:44:11.209Z",
       "oldImage": "Sonic 3 A.I.R [AIR].webp",
-      "isUpdate": true
+      "isUpdate": true,
+      "gameplayLink": ""
     },
     {
       "_id": "68e08df59e798a708ef8c631",
