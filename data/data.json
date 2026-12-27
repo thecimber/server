@@ -8513,7 +8513,6 @@
       "gameplayLink": ""
     },
     {
-      "isUpdate": false,
       "_id": "68e08df59e798a708ef8c621",
       "id": "qtO25Xtc",
       "name": "Resident Evil 4 Mobile Edition",
@@ -8541,9 +8540,10 @@
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:09.420Z",
-      "updatedAt": "2026-12-27T03:36:44.064Z",
+      "updatedAt": "2026-12-27T03:36:44.099Z",
       "oldImage": "Resident Evil 4 Mobile Edition.webp",
-      "gameplayLink": ""
+      "gameplayLink": "",
+      "isUpdate": true
     },
     {
       "_id": "68e08df59e798a708ef8c625",
