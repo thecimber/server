@@ -8211,7 +8211,7 @@
       "isUpdate": false,
       "_id": "68e08df59e798a708ef8c61f",
       "id": "HY0P0sGh",
-      "name": "R.E.P.O v1.0.9 [REPO]",
+      "name": "R.E.P.O [REPO]",
       "image": "repo.webp",
       "format": 6,
       "language": "Español",
@@ -8222,17 +8222,23 @@
       "size": "8.01 Mb",
       "downloadMethods": [
         {
-          "type": "Terabox",
+          "type": "terabox",
           "link": "https://1024terabox.com/s/1EktatH2Fg0sLGR93H3M0SA",
           "_id": "68e08df59e798a708ef8c620"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/GBVld",
+          "_id": "6b308eda7170794850f49b7d"
         }
       ],
       "emulatorId": 10,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:09.418Z",
-      "updatedAt": "2026-06-12T04:32:54.344Z",
-      "oldImage": "repo.webp"
+      "updatedAt": "2026-12-27T04:06:50.406Z",
+      "oldImage": "repo.webp",
+      "gameplayLink": ""
     },
     {
       "_id": "68e08df59e798a708ef8c615",
