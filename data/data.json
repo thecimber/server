@@ -8550,29 +8550,34 @@
       "_id": "68e08df59e798a708ef8c627",
       "id": "zjYRYr9P",
       "name": "Sonic Mania Plus v5.2.2",
-      "image": "Sonic Mania Plus v5.2.2.webp",
+      "image": "1798332299280-31782046.webp",
       "format": 6,
       "language": "Multi-Idioma",
       "genre": [
-        1,
-        32,
-        33
+        3,
+        1
       ],
-      "size": "236 Mb",
+      "size": "236MB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1_kK80qW2LUbumWz-jmHI_Q",
-          "_id": "68e08df59e798a708ef8c628"
+          "_id": "6b305f8c7170794850f21b36"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/5lTifZo4P",
+          "_id": "6b305f8c7170794850f21b37"
         }
       ],
       "emulatorId": 10,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:09.420Z",
-      "updatedAt": "2026-06-12T04:32:54.344Z",
+      "updatedAt": "2026-12-27T00:45:00.842Z",
       "oldImage": "Sonic Mania Plus v5.2.2.webp",
-      "isUpdate": true
+      "isUpdate": true,
+      "gameplayLink": ""
     },
     {
       "_id": "68e08df59e798a708ef8c63d",
