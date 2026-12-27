@@ -8517,28 +8517,33 @@
       "_id": "68e08df59e798a708ef8c621",
       "id": "qtO25Xtc",
       "name": "Resident Evil 4 Mobile Edition",
-      "image": "Resident Evil 4 Mobile Edition.webp",
+      "image": "1798342602499-5880e12a.webp",
       "format": 6,
       "language": "Multi-Idioma",
       "genre": [
-        2,
-        14,
-        30
+        31,
+        112
       ],
-      "size": "200 Mb",
+      "size": "200MB",
       "downloadMethods": [
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/8DDaIg",
+          "_id": "6b3087cc7170794850f30f0b"
+        },
         {
           "type": "Terabox",
           "link": "https://1024terabox.com/s/19nbpbnv-Rz8PxQzo-Z09tg",
-          "_id": "68e08df59e798a708ef8c622"
+          "_id": "6b3087cc7170794850f30f0c"
         }
       ],
       "emulatorId": 10,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:09.420Z",
-      "updatedAt": "2026-06-12T04:32:54.344Z",
-      "oldImage": "Resident Evil 4 Mobile Edition.webp"
+      "updatedAt": "2026-12-27T03:36:44.064Z",
+      "oldImage": "Resident Evil 4 Mobile Edition.webp",
+      "gameplayLink": ""
     },
     {
       "_id": "68e08df59e798a708ef8c625",
