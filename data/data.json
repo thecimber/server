@@ -14216,8 +14216,8 @@
       "isUpdate": false,
       "_id": "68e08df59e798a708ef8c78e",
       "id": "N3keaVAF",
-      "name": "Batman Arkham City ",
-      "image": "Batman Arkham City.webp",
+      "name": "Batman Arkham City",
+      "image": "1798401349242-8a3cf795.webp",
       "format": 3,
       "language": "Multi-Idioma",
       "genre": [
@@ -14227,20 +14227,26 @@
         12,
         45
       ],
-      "size": "16.2 Gb",
+      "size": "16,2 GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/16OUDbYpi9OmpskmNNFkmzQ",
-          "_id": "68e08df59e798a708ef8c78f"
+          "_id": "6b316d477170794850f5e06c"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/DQOsquSXnK",
+          "_id": "6b316d477170794850f5e06d"
         }
       ],
       "emulatorId": 2,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:09.892Z",
-      "updatedAt": "2026-06-12T04:32:54.345Z",
-      "oldImage": "Batman Arkham City.webp"
+      "updatedAt": "2026-12-27T19:55:51.663Z",
+      "oldImage": "Batman Arkham City.webp",
+      "gameplayLink": ""
     },
     {
       "isUpdate": false,
@@ -38976,6 +38982,15 @@
       "deleted": false,
       "createdAt": "2026-11-26T05:39:03.538Z",
       "updatedAt": "2026-11-26T05:39:03.538Z",
+      "__v": 0
+    },
+    {
+      "_id": "6b31636a7170794850f5d389",
+      "id": 21,
+      "name": "XEX/GOD/ISO",
+      "deleted": false,
+      "createdAt": "2026-12-27T19:13:46.778Z",
+      "updatedAt": "2026-12-27T19:13:46.778Z",
       "__v": 0
     }
   ]
