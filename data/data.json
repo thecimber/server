@@ -25291,18 +25291,17 @@
       "oldImage": "1767122325266-d8d477de.webp"
     },
     {
-      "isUpdate": false,
       "_id": "695566bcbfae0fe5e82a75da",
       "id": "CcQZBDTB",
-      "name": "Project Zomboid ",
-      "image": "1767204539871-f92d92cd.webp",
+      "name": "Project Zomboid",
+      "image": "1798331948733-3c0198f2.webp",
       "format": 6,
       "language": "Multi-Idioma",
       "genre": [
-        2,
-        3,
         21,
+        3,
         12,
+        2,
         48
       ],
       "size": "2,5GB",
@@ -25310,15 +25309,27 @@
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1NByLkJE8C9OJzW_P3S2v5Q",
-          "_id": "695566bcbfae0fe5e82a75db"
+          "_id": "6b305e2e7170794850f1b509"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/llagiW5",
+          "_id": "6b305e2e7170794850f1b50a"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/llagiW5",
+          "_id": "6b305e2e7170794850f1b50b"
         }
       ],
       "emulatorId": 10,
       "captures": [],
       "createdAt": "2025-12-31T18:09:00.732Z",
-      "updatedAt": "2026-06-12T04:32:54.346Z",
+      "updatedAt": "2026-12-27T00:39:10.485Z",
       "__v": 0,
-      "oldImage": "1767204539871-f92d92cd.webp"
+      "oldImage": "1767204539871-f92d92cd.webp",
+      "gameplayLink": "",
+      "isUpdate": true
     },
     {
       "_id": "69605c76bfae0fe5e82aa06c",
