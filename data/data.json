@@ -18709,34 +18709,6 @@
       "isUpdate": true
     },
     {
-      "isUpdate": false,
-      "_id": "68e08df79e798a708ef8c8e2",
-      "id": "KLeQOzJI",
-      "name": "Silent Hill 2",
-      "image": "Silent Hill 2.webp",
-      "format": 3,
-      "language": "Multi-Idioma",
-      "genre": [
-        14,
-        20,
-        31
-      ],
-      "size": "6.2 Gb",
-      "downloadMethods": [
-        {
-          "type": "Terabox",
-          "link": "https://1024terabox.com/s/1p_T_XikQX8-T3S1IPbEsHQ",
-          "_id": "68e08df79e798a708ef8c8e3"
-        }
-      ],
-      "emulatorId": 2,
-      "captures": [],
-      "__v": 0,
-      "createdAt": "2025-10-04T03:01:11.296Z",
-      "updatedAt": "2026-06-12T04:32:54.345Z",
-      "oldImage": "Silent Hill 2.webp"
-    },
-    {
       "_id": "68e08df79e798a708ef8c926",
       "id": "EwNHLQYn",
       "name": "The Walking Dead Season Two (A Telltale Game Series)",
@@ -18762,6 +18734,33 @@
       "updatedAt": "2026-06-12T04:32:54.345Z",
       "isUpdate": true,
       "oldImage": "G5cX-lTgQC.webp"
+    },
+    {
+      "_id": "68e08df79e798a708ef8c918",
+      "id": "kIPKx4K1",
+      "name": "The Longing v1.8.0",
+      "image": "ocuFy-kww2.webp",
+      "format": 3,
+      "language": "Multi-Idioma",
+      "genre": [
+        3,
+        34
+      ],
+      "size": "605 Mb",
+      "downloadMethods": [
+        {
+          "type": "terabox",
+          "link": "https://1024terabox.com/s/1f0Cvp8xGOocw2sVffWGhFw",
+          "_id": "68e08df79e798a708ef8c919"
+        }
+      ],
+      "emulatorId": 2,
+      "captures": [],
+      "__v": 0,
+      "createdAt": "2025-10-04T03:01:11.296Z",
+      "updatedAt": "2026-06-12T04:32:54.345Z",
+      "oldImage": "ocuFy-kww2.webp",
+      "isUpdate": true
     },
     {
       "isUpdate": false,
@@ -19489,22 +19488,24 @@
       "isUpdate": true
     },
     {
-      "_id": "68e08df79e798a708ef8c918",
-      "id": "kIPKx4K1",
-      "name": "The Longing v1.8.0",
-      "image": "ocuFy-kww2.webp",
+      "isUpdate": false,
+      "_id": "68e08df79e798a708ef8c8e2",
+      "id": "KLeQOzJI",
+      "name": "Silent Hill 2",
+      "image": "Silent Hill 2.webp",
       "format": 3,
       "language": "Multi-Idioma",
       "genre": [
-        3,
-        34
+        14,
+        20,
+        31
       ],
-      "size": "605 Mb",
+      "size": "6.2 Gb",
       "downloadMethods": [
         {
-          "type": "terabox",
-          "link": "https://1024terabox.com/s/1f0Cvp8xGOocw2sVffWGhFw",
-          "_id": "68e08df79e798a708ef8c919"
+          "type": "Terabox",
+          "link": "https://1024terabox.com/s/1p_T_XikQX8-T3S1IPbEsHQ",
+          "_id": "68e08df79e798a708ef8c8e3"
         }
       ],
       "emulatorId": 2,
@@ -19512,8 +19513,7 @@
       "__v": 0,
       "createdAt": "2025-10-04T03:01:11.296Z",
       "updatedAt": "2026-06-12T04:32:54.345Z",
-      "oldImage": "ocuFy-kww2.webp",
-      "isUpdate": true
+      "oldImage": "Silent Hill 2.webp"
     },
     {
       "_id": "68e08df79e798a708ef8c922",
@@ -37125,6 +37125,35 @@
       "captures": [],
       "createdAt": "2026-12-27T03:38:54.629Z",
       "updatedAt": "2026-12-27T03:38:54.629Z",
+      "__v": 0
+    },
+    {
+      "_id": "6b308b727170794850f34c3e",
+      "id": "VrDALiBx",
+      "name": "The Legends Of Zelda breath Of the wild (Apk port)",
+      "image": "1798343536125-f978b96a.webp",
+      "gameplayLink": "",
+      "format": 6,
+      "language": "Multi-Idioma",
+      "genre": [
+        2,
+        3,
+        12,
+        9
+      ],
+      "size": "16.9 Gb",
+      "downloadMethods": [
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/FTGwZ5Kb",
+          "_id": "6b308b727170794850f34c3f"
+        }
+      ],
+      "emulatorId": 10,
+      "isUpdate": false,
+      "captures": [],
+      "createdAt": "2026-12-27T03:52:18.029Z",
+      "updatedAt": "2026-12-27T03:52:18.029Z",
       "__v": 0
     },
     {
