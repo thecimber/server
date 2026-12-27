@@ -20052,7 +20052,7 @@
     {
       "_id": "68e08df79e798a708ef8c969",
       "id": "rRubxWY-",
-      "name": "Kingdom Two Crowns APK v2.1.4",
+      "name": "Kingdom Two Crowns APK",
       "image": "SUuwaBO0ed.webp",
       "format": 6,
       "language": "Multi-Idioma",
@@ -20066,15 +20066,21 @@
           "type": "terabox",
           "link": "https://1024terabox.com/s/1iUSWv5jWFHaRne_9ziZT7w",
           "_id": "68e08df79e798a708ef8c96a"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/y0p7GBFmM",
+          "_id": "6b308c4c7170794850f38941"
         }
       ],
       "emulatorId": 10,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:11.679Z",
-      "updatedAt": "2026-06-12T04:32:54.345Z",
+      "updatedAt": "2026-12-27T03:55:56.167Z",
       "oldImage": "SUuwaBO0ed.webp",
-      "isUpdate": true
+      "isUpdate": true,
+      "gameplayLink": ""
     },
     {
       "_id": "68e08df79e798a708ef8c92f",
