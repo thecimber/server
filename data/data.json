@@ -14806,28 +14806,40 @@
       "isUpdate": false,
       "_id": "68e08df69e798a708ef8c7ad",
       "id": "KIciMSRh",
-      "name": "Call Of Duty Ghosts ",
-      "image": "Call Of Duty Ghosts .webp",
+      "name": "Call Of Duty Ghosts",
+      "image": "1798409607565-ac2f74b6.webp",
       "format": 3,
       "language": "Multi-Idioma",
       "genre": [
+        35,
         2,
-        11
+        185
       ],
-      "size": "30.6 Gb",
+      "size": "30,6GB",
       "downloadMethods": [
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/XqaytICl",
+          "_id": "6b318d897170794850f8f09d"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/XqaytICl",
+          "_id": "6b318d897170794850f8f09e"
+        },
         {
           "type": "Terabox",
           "link": "https://1024terabox.com/s/1rByx32Us-KQKAp-I8BoB6A",
-          "_id": "68e08df69e798a708ef8c7ae"
+          "_id": "6b318d897170794850f8f09f"
         }
       ],
       "emulatorId": 2,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:10.635Z",
-      "updatedAt": "2026-06-12T04:32:54.345Z",
-      "oldImage": "Call Of Duty Ghosts .webp"
+      "updatedAt": "2026-12-27T22:13:29.202Z",
+      "oldImage": "Call Of Duty Ghosts .webp",
+      "gameplayLink": ""
     },
     {
       "isUpdate": false,
