@@ -32257,8 +32257,8 @@
     {
       "_id": "6a15a76cac4186cff4209ab9",
       "id": "RJxQMJfG",
-      "name": "Slime Rancher ",
-      "image": "1779804009854-f84fa663.webp",
+      "name": "Slime Rancher",
+      "image": "1798332197437-77d12e2e.webp",
       "format": 6,
       "language": "Multi-Idioma",
       "genre": [
@@ -32267,21 +32267,27 @@
         19,
         60
       ],
-      "size": "610 Mb",
+      "size": "610MB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1j6z-Yew7iNbu4tzI1TMg0g",
-          "_id": "6a15a76cac4186cff4209aba"
+          "_id": "6b305f277170794850f1f716"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/TbcBBI",
+          "_id": "6b305f277170794850f1f717"
         }
       ],
       "emulatorId": 10,
-      "isUpdate": false,
+      "isUpdate": true,
       "captures": [],
       "createdAt": "2026-05-29T14:00:12.329Z",
-      "updatedAt": "2026-06-12T04:32:54.346Z",
+      "updatedAt": "2026-12-27T00:43:19.266Z",
       "__v": 0,
-      "oldImage": "1779804009854-f84fa663.jpeg"
+      "oldImage": "1779804009854-f84fa663.jpeg",
+      "gameplayLink": ""
     },
     {
       "_id": "6a19cf4086205522b193531f",
