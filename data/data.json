@@ -14218,7 +14218,6 @@
       "oldImage": "Assassins-Creed-Origins.webp"
     },
     {
-      "isUpdate": false,
       "_id": "68e08df59e798a708ef8c790",
       "id": "wzTqK0gR",
       "name": "Batman Arkham Knight",
@@ -14249,9 +14248,10 @@
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:09.892Z",
-      "updatedAt": "2026-12-27T20:34:25.804Z",
+      "updatedAt": "2026-12-27T20:34:25.851Z",
       "oldImage": "Batman Arkham Knight .webp",
-      "gameplayLink": ""
+      "gameplayLink": "",
+      "isUpdate": true
     },
     {
       "isUpdate": false,
