@@ -18709,6 +18709,34 @@
       "isUpdate": true
     },
     {
+      "isUpdate": false,
+      "_id": "68e08df79e798a708ef8c8e2",
+      "id": "KLeQOzJI",
+      "name": "Silent Hill 2",
+      "image": "Silent Hill 2.webp",
+      "format": 3,
+      "language": "Multi-Idioma",
+      "genre": [
+        14,
+        20,
+        31
+      ],
+      "size": "6.2 Gb",
+      "downloadMethods": [
+        {
+          "type": "Terabox",
+          "link": "https://1024terabox.com/s/1p_T_XikQX8-T3S1IPbEsHQ",
+          "_id": "68e08df79e798a708ef8c8e3"
+        }
+      ],
+      "emulatorId": 2,
+      "captures": [],
+      "__v": 0,
+      "createdAt": "2025-10-04T03:01:11.296Z",
+      "updatedAt": "2026-06-12T04:32:54.345Z",
+      "oldImage": "Silent Hill 2.webp"
+    },
+    {
       "_id": "68e08df79e798a708ef8c926",
       "id": "EwNHLQYn",
       "name": "The Walking Dead Season Two (A Telltale Game Series)",
@@ -18734,33 +18762,6 @@
       "updatedAt": "2026-06-12T04:32:54.345Z",
       "isUpdate": true,
       "oldImage": "G5cX-lTgQC.webp"
-    },
-    {
-      "_id": "68e08df79e798a708ef8c918",
-      "id": "kIPKx4K1",
-      "name": "The Longing v1.8.0",
-      "image": "ocuFy-kww2.webp",
-      "format": 3,
-      "language": "Multi-Idioma",
-      "genre": [
-        3,
-        34
-      ],
-      "size": "605 Mb",
-      "downloadMethods": [
-        {
-          "type": "terabox",
-          "link": "https://1024terabox.com/s/1f0Cvp8xGOocw2sVffWGhFw",
-          "_id": "68e08df79e798a708ef8c919"
-        }
-      ],
-      "emulatorId": 2,
-      "captures": [],
-      "__v": 0,
-      "createdAt": "2025-10-04T03:01:11.296Z",
-      "updatedAt": "2026-06-12T04:32:54.345Z",
-      "oldImage": "ocuFy-kww2.webp",
-      "isUpdate": true
     },
     {
       "isUpdate": false,
@@ -19488,24 +19489,22 @@
       "isUpdate": true
     },
     {
-      "isUpdate": false,
-      "_id": "68e08df79e798a708ef8c8e2",
-      "id": "KLeQOzJI",
-      "name": "Silent Hill 2",
-      "image": "Silent Hill 2.webp",
+      "_id": "68e08df79e798a708ef8c918",
+      "id": "kIPKx4K1",
+      "name": "The Longing v1.8.0",
+      "image": "ocuFy-kww2.webp",
       "format": 3,
       "language": "Multi-Idioma",
       "genre": [
-        14,
-        20,
-        31
+        3,
+        34
       ],
-      "size": "6.2 Gb",
+      "size": "605 Mb",
       "downloadMethods": [
         {
-          "type": "Terabox",
-          "link": "https://1024terabox.com/s/1p_T_XikQX8-T3S1IPbEsHQ",
-          "_id": "68e08df79e798a708ef8c8e3"
+          "type": "terabox",
+          "link": "https://1024terabox.com/s/1f0Cvp8xGOocw2sVffWGhFw",
+          "_id": "68e08df79e798a708ef8c919"
         }
       ],
       "emulatorId": 2,
@@ -19513,7 +19512,8 @@
       "__v": 0,
       "createdAt": "2025-10-04T03:01:11.296Z",
       "updatedAt": "2026-06-12T04:32:54.345Z",
-      "oldImage": "Silent Hill 2.webp"
+      "oldImage": "ocuFy-kww2.webp",
+      "isUpdate": true
     },
     {
       "_id": "68e08df79e798a708ef8c922",
@@ -37105,32 +37105,6 @@
       "captures": [],
       "createdAt": "2026-12-27T03:37:26.473Z",
       "updatedAt": "2026-12-27T03:37:26.473Z",
-      "__v": 0
-    },
-    {
-      "_id": "6b30884e7170794850f33fe4",
-      "id": "CNYpqhbM",
-      "name": "Shambles: Sons of Apocalypse APK",
-      "image": "1798342733056-ac662ec1.webp",
-      "gameplayLink": "",
-      "format": 6,
-      "language": "Multi-Idioma",
-      "genre": [
-        123
-      ],
-      "size": "1.5GB",
-      "downloadMethods": [
-        {
-          "type": "cutty",
-          "link": "https://cuty.io/R1AAbhE",
-          "_id": "6b30884e7170794850f33fe5"
-        }
-      ],
-      "emulatorId": 10,
-      "isUpdate": false,
-      "captures": [],
-      "createdAt": "2026-12-27T03:38:54.629Z",
-      "updatedAt": "2026-12-27T03:38:54.629Z",
       "__v": 0
     },
     {
