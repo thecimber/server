@@ -8280,29 +8280,38 @@
       "_id": "68e08df59e798a708ef8c619",
       "id": "BD7Q1iG0",
       "name": "Minecraft Version: v1.26.10.21 Beta",
-      "image": "Minecraft Version: v1.21.70.24 Beta.webp",
+      "image": "1798330849222-393787de.webp",
       "format": 6,
       "language": "Multi-Idioma",
       "genre": [
-        12,
-        39,
-        41
+        21
       ],
-      "size": "819 Mb",
+      "size": "900MB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1O-j-i4wxvEqUws7AvfjwIw",
-          "_id": "68e08df59e798a708ef8c61a"
+          "_id": "6b3059e27170794850f11989"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/W0h5EibovmI",
+          "_id": "6b3059e27170794850f1198a"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/W0h5EibovmI",
+          "_id": "6b3059e27170794850f1198b"
         }
       ],
       "emulatorId": 10,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:09.418Z",
-      "updatedAt": "2026-06-12T04:32:54.344Z",
+      "updatedAt": "2026-12-27T00:20:50.848Z",
       "isUpdate": true,
-      "oldImage": "Minecraft Version: v1.21.70.24 Beta.webp"
+      "oldImage": "Minecraft Version: v1.21.70.24 Beta.webp",
+      "gameplayLink": ""
     },
     {
       "_id": "68e08df59e798a708ef8c629",
