@@ -9851,28 +9851,34 @@
       "_id": "68e08df59e798a708ef8c63b",
       "id": "ZSZ0YBm7",
       "name": "Sonic Unleashed",
-      "image": "Sonic Unleashed.webp",
+      "image": "1798333084147-cdb7cd8b.webp",
       "format": 6,
       "language": "Multi-Idioma",
       "genre": [
-        1,
-        13
+        2,
+        3
       ],
-      "size": "598 Mb",
+      "size": "598MB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1wAR56iBEbCTetUZS-VKVpQ",
-          "_id": "68e08df59e798a708ef8c63c"
+          "_id": "6b30629d7170794850f2a646"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/93GVT",
+          "_id": "6b30629d7170794850f2a647"
         }
       ],
       "emulatorId": 10,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:09.421Z",
-      "updatedAt": "2026-06-12T04:32:54.344Z",
+      "updatedAt": "2026-12-27T00:58:05.701Z",
       "oldImage": "Sonic Unleashed.webp",
-      "isUpdate": true
+      "isUpdate": true,
+      "gameplayLink": ""
     },
     {
       "_id": "68e08df59e798a708ef8c643",
