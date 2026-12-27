@@ -13553,28 +13553,31 @@
       "_id": "68e08df59e798a708ef8c772",
       "id": "KEWBoSXF",
       "name": "Ambidextro",
-      "image": "Ambidextro.webp",
+      "image": "1798401978032-b0f70ae0.webp",
       "format": 3,
       "language": "Multi-Idioma",
-      "genre": [
-        1,
-        32
-      ],
-      "size": "168 Mb",
+      "genre": [],
+      "size": "168MB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://terabox.com/s/1wtPWHzanHq5nAf2twJxarQ",
-          "_id": "68e08df59e798a708ef8c773"
+          "_id": "6b316fbb7170794850f673e5"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/KGPioAf",
+          "_id": "6b316fbb7170794850f673e6"
         }
       ],
       "emulatorId": 2,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:09.891Z",
-      "updatedAt": "2026-06-12T04:32:54.344Z",
+      "updatedAt": "2026-12-27T20:06:19.548Z",
       "isUpdate": true,
-      "oldImage": "Ambidextro.webp"
+      "oldImage": "Ambidextro.webp",
+      "gameplayLink": ""
     },
     {
       "isUpdate": false,
