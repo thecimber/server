@@ -34640,7 +34640,7 @@
       "_id": "6a2deb4b14dabecb3ecfd6c3",
       "id": "XsGrVgGu",
       "name": "Blasphemous 2",
-      "image": "1781394249627-6a107338.webp",
+      "image": "1798408263389-38e32e8c.webp",
       "gameplayLink": "",
       "format": 3,
       "language": "Multi-Idioma",
@@ -34654,14 +34654,19 @@
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1211kZ8hWHBmJJqRCUeK0Vw",
-          "_id": "6a2deb4b14dabecb3ecfd6c4"
+          "_id": "6b3188497170794850f7ab1a"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/k6C97",
+          "_id": "6b3188497170794850f7ab1b"
         }
       ],
       "emulatorId": 2,
-      "isUpdate": false,
+      "isUpdate": true,
       "captures": [],
       "createdAt": "2026-06-13T23:44:11.076Z",
-      "updatedAt": "2026-06-13T23:44:11.076Z",
+      "updatedAt": "2026-12-27T21:51:05.255Z",
       "__v": 0
     },
     {
