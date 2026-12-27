@@ -36801,6 +36801,38 @@
       "__v": 0
     },
     {
+      "_id": "6b305eb37170794850f1d908",
+      "id": "iCIMqZNn",
+      "name": "R.E.P.O [REPO] v1.0.1",
+      "image": "1798332081579-76c126a3.webp",
+      "gameplayLink": "",
+      "format": 6,
+      "language": "Multi-Idioma",
+      "genre": [
+        31,
+        112
+      ],
+      "size": "42MB [8,1MB]",
+      "downloadMethods": [
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/GBVld",
+          "_id": "6b305eb37170794850f1d909"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/GBVld",
+          "_id": "6b305eb37170794850f1d90a"
+        }
+      ],
+      "emulatorId": 10,
+      "isUpdate": false,
+      "captures": [],
+      "createdAt": "2026-12-27T00:41:23.134Z",
+      "updatedAt": "2026-12-27T00:41:23.134Z",
+      "__v": 0
+    },
+    {
       "_id": "6b2eb5ef2a191d23577b9608",
       "id": "i5PlnMIA",
       "name": "Drunken Goddess reflux (APK PORT)",
