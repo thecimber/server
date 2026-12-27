@@ -13474,7 +13474,6 @@
       "gameplayLink": ""
     },
     {
-      "isUpdate": false,
       "_id": "68e08df59e798a708ef8c76c",
       "id": "tq2y2LLk",
       "name": "Abiotic Factor",
@@ -13504,9 +13503,10 @@
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:09.891Z",
-      "updatedAt": "2026-12-27T20:03:17.786Z",
+      "updatedAt": "2026-12-27T20:03:17.836Z",
       "oldImage": "Abiotic Factor.webp",
-      "gameplayLink": ""
+      "gameplayLink": "",
+      "isUpdate": true
     },
     {
       "_id": "68e08df59e798a708ef8c760",
