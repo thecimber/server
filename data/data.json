@@ -8328,28 +8328,38 @@
       "_id": "68e08df59e798a708ef8c629",
       "id": "3v-EJtv1",
       "name": "Sonic Maps",
-      "image": "Sonic Maps.webp",
+      "image": "1798332339726-21d30d52.webp",
       "format": 6,
       "language": "Multi-Idioma",
       "genre": [
-        1,
-        32
+        2
       ],
-      "size": "100 Mb",
+      "size": "100MB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1lU23peTehxfFsy3mJId5gw",
-          "_id": "68e08df59e798a708ef8c62a"
+          "_id": "6b305fb57170794850f22d4d"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/6KnciQHC7wyy",
+          "_id": "6b305fb57170794850f22d4e"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/6KnciQHC7wyy",
+          "_id": "6b305fb57170794850f22d4f"
         }
       ],
       "emulatorId": 10,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:09.420Z",
-      "updatedAt": "2026-06-12T04:32:54.344Z",
+      "updatedAt": "2026-12-27T00:45:41.313Z",
       "oldImage": "Sonic Maps.webp",
-      "isUpdate": true
+      "isUpdate": true,
+      "gameplayLink": ""
     },
     {
       "_id": "68e08df59e798a708ef8c62b",
