@@ -35152,27 +35152,32 @@
       "_id": "6ad3f5559cedb5d982bf2bc0",
       "id": "wMCdYlsR",
       "name": "Sifu",
-      "image": "1792275795871-fe993b43.webp",
+      "image": "1798332146624-5e8e0ea7.webp",
       "gameplayLink": "",
       "format": 6,
       "language": "Multi-Idioma",
       "genre": [
-        43,
-        2
+        2,
+        43
       ],
       "size": "1,4GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1Q_KPykdIEvuV7SWbyZkblA",
-          "_id": "6ad3f5559cedb5d982bf2bc1"
+          "_id": "6b305ef47170794850f1e50c"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/pe2oSpwgT",
+          "_id": "6b305ef47170794850f1e50d"
         }
       ],
       "emulatorId": 10,
       "isUpdate": false,
       "captures": [],
       "createdAt": "2026-10-17T22:23:17.272Z",
-      "updatedAt": "2026-10-17T22:31:45.144Z",
+      "updatedAt": "2026-12-27T00:42:28.229Z",
       "__v": 0
     },
     {
