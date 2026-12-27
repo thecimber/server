@@ -13349,11 +13349,10 @@
       "gameplayLink": ""
     },
     {
-      "isUpdate": false,
       "_id": "68e08df59e798a708ef8c780",
       "id": "tuhovOgd",
-      "name": "Assassin's Creed Chronicles Russia",
-      "image": "Assassins-Creed-Chronicles-Russia .webp",
+      "name": "Assassin's Creed Chronicles Russia ",
+      "image": "1798402544893-feb02a8d.webp",
       "format": 3,
       "language": "Multi-Idioma",
       "genre": [
@@ -13362,20 +13361,27 @@
         8,
         12
       ],
-      "size": "5.0 Gb",
+      "size": "5,0 GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1Q6GHhwuTac6u1sPh7EFwKQ",
-          "_id": "68e08df59e798a708ef8c781"
+          "_id": "6b3171f27170794850f6e326"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/wbUCgZqmxeH6",
+          "_id": "6b3171f27170794850f6e327"
         }
       ],
       "emulatorId": 2,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:09.891Z",
-      "updatedAt": "2026-06-12T04:32:54.345Z",
-      "oldImage": "Assassins-Creed-Chronicles-Russia .webp"
+      "updatedAt": "2026-12-27T20:15:46.496Z",
+      "oldImage": "Assassins-Creed-Chronicles-Russia .webp",
+      "gameplayLink": "",
+      "isUpdate": true
     },
     {
       "_id": "68e08df59e798a708ef8c76e",
