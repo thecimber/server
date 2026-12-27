@@ -28627,29 +28627,34 @@
       "_id": "69b6cf20dc8e591e5cbff7f4",
       "id": "Y09XA_7Y",
       "name": "Hitman GO",
-      "image": "1773588255652-79d88350.webp",
+      "image": "1798329711335-33f62d1a.webp",
       "format": 6,
       "language": "Multi-Idioma",
       "genre": [
-        2,
         8,
-        35
+        2
       ],
-      "size": "512 Mb",
+      "size": "512MB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/15m50qL168N6YyRhcx5tklg",
-          "_id": "69b6cf20dc8e591e5cbff7f5"
+          "_id": "6b3055707170794850f0c040"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/PVaehaJa",
+          "_id": "6b3055707170794850f0c041"
         }
       ],
       "emulatorId": 10,
-      "isUpdate": false,
+      "isUpdate": true,
       "captures": [],
       "createdAt": "2026-03-15T15:24:16.189Z",
-      "updatedAt": "2026-06-12T04:32:54.346Z",
+      "updatedAt": "2026-12-27T00:01:52.943Z",
       "__v": 0,
-      "oldImage": "1773588255652-79d88350.jpg"
+      "oldImage": "1773588255652-79d88350.jpg",
+      "gameplayLink": ""
     },
     {
       "_id": "69b6cf58dc8e591e5cc00422",
