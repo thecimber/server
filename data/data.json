@@ -8365,28 +8365,33 @@
       "_id": "68e08df59e798a708ef8c62b",
       "id": "ta63KeFg",
       "name": "Sonic Momentum",
-      "image": "Sonic Momentum.webp",
+      "image": "1798332728165-eaef79d0.webp",
       "format": 6,
       "language": "Multi-Idioma",
       "genre": [
-        1,
-        32
+        3
       ],
-      "size": "54 Mb",
+      "size": "54MB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1mBhiLFI7_smK0HZ05l0hcQ",
-          "_id": "68e08df59e798a708ef8c62c"
+          "_id": "6b3061397170794850f23f6e"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/sZFAUY0O",
+          "_id": "6b3061397170794850f23f6f"
         }
       ],
       "emulatorId": 10,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:09.420Z",
-      "updatedAt": "2026-06-12T04:32:54.344Z",
+      "updatedAt": "2026-12-27T00:52:09.751Z",
       "oldImage": "Sonic Momentum.webp",
-      "isUpdate": true
+      "isUpdate": true,
+      "gameplayLink": ""
     },
     {
       "_id": "68e08df59e798a708ef8c62f",
