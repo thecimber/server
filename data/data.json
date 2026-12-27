@@ -29899,29 +29899,36 @@
     {
       "_id": "69ca966ef97f1bcce353c6b3",
       "id": "GLeSzV17",
-      "name": "Cult Of the Lamb ",
-      "image": "1774884461161-18a935cb.webp",
+      "name": "Cult Of the Lamb",
+      "image": "1798411539334-a5046256.webp",
       "format": 3,
       "language": "Multi-Idioma",
       "genre": [
-        7,
+        2,
+        3,
         19
       ],
-      "size": "4.4 Gb",
+      "size": "4,4GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1pFeehOTTKNdDsOU4bfsbHw",
-          "_id": "69ca966ef97f1bcce353c6b4"
+          "_id": "6b3195147170794850f9ee26"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/j8gjtFOYWjf9",
+          "_id": "6b3195147170794850f9ee27"
         }
       ],
       "emulatorId": 2,
-      "isUpdate": false,
+      "isUpdate": true,
       "captures": [],
       "createdAt": "2026-03-30T15:27:42.568Z",
-      "updatedAt": "2026-06-12T04:32:54.346Z",
+      "updatedAt": "2026-12-27T22:45:40.996Z",
       "__v": 0,
-      "oldImage": "1774884461161-18a935cb.jpg"
+      "oldImage": "1774884461161-18a935cb.jpg",
+      "gameplayLink": ""
     },
     {
       "_id": "69d2b2fdf97f1bcce3542115",
@@ -39392,4 +39399,4 @@
       "__v": 0
     }
   ]
-}
+}}
