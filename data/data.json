@@ -35283,13 +35283,13 @@
       "_id": "6a51bf5f14dabecb3ed2f837",
       "id": "S_jhE43a",
       "name": "Crysis Remastered",
-      "image": "1783742301948-343eee8a.webp",
+      "image": "1798411484583-ac22f930.webp",
       "gameplayLink": "",
       "format": 3,
       "language": "Multi-Idioma",
       "genre": [
         35,
-        7,
+        2,
         50
       ],
       "size": "19,5GB",
@@ -35297,14 +35297,19 @@
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/15PPF-oA5-ImxY-31fj97RA",
-          "_id": "6a51bf5f14dabecb3ed2f838"
+          "_id": "6b3194de7170794850f9db12"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/fNtCt5wK",
+          "_id": "6b3194de7170794850f9db13"
         }
       ],
       "emulatorId": 2,
       "isUpdate": false,
       "captures": [],
       "createdAt": "2026-07-11T03:58:23.550Z",
-      "updatedAt": "2026-07-11T03:58:23.550Z",
+      "updatedAt": "2026-12-27T22:44:46.288Z",
       "__v": 0
     },
     {
@@ -39387,4 +39392,4 @@
       "__v": 0
     }
   ]
-}}
+}
