@@ -14942,7 +14942,6 @@
       "isUpdate": true
     },
     {
-      "isUpdate": false,
       "_id": "68e08df69e798a708ef8c7ab",
       "id": "G3wWCgcY",
       "name": "Call Of Duty Black Ops",
@@ -14972,9 +14971,10 @@
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:10.635Z",
-      "updatedAt": "2026-12-27T21:57:56.960Z",
+      "updatedAt": "2026-12-27T21:57:57.007Z",
       "oldImage": "Call Of Duty Black Ops .webp",
-      "gameplayLink": ""
+      "gameplayLink": "",
+      "isUpdate": true
     },
     {
       "_id": "68e08df69e798a708ef8c7b9",
