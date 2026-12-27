@@ -28659,30 +28659,36 @@
     {
       "_id": "69b6cf58dc8e591e5cc00422",
       "id": "t2mpFmoY",
-      "name": "Hitman Sniper ",
-      "image": "1773588312316-e51825ad.webp",
+      "name": "Hitman Sniper",
+      "image": "1798329788996-1bccbb61.webp",
       "format": 6,
       "language": "Multi-Idioma",
       "genre": [
-        2,
         8,
+        2,
         35
       ],
-      "size": "622 Mb",
+      "size": "622MB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1V3GPhFMvmXVFMtRuKtekwg",
-          "_id": "69b6cf58dc8e591e5cc00423"
+          "_id": "6b3055be7170794850f0d20b"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/9TC5MQ",
+          "_id": "6b3055be7170794850f0d20c"
         }
       ],
       "emulatorId": 10,
       "isUpdate": false,
       "captures": [],
       "createdAt": "2026-03-15T15:25:12.879Z",
-      "updatedAt": "2026-06-12T04:32:54.346Z",
+      "updatedAt": "2026-12-27T00:03:10.512Z",
       "__v": 0,
-      "oldImage": "1773588312316-e51825ad.jpg"
+      "oldImage": "1773588312316-e51825ad.jpg",
+      "gameplayLink": ""
     },
     {
       "_id": "69b8d98b92a5ad4621a5bb1c",
