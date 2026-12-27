@@ -37195,6 +37195,34 @@
       "__v": 0
     },
     {
+      "_id": "6b318e777170794850f91026",
+      "id": "oeWjUkT4",
+      "name": "Call Of Duty Modern Warfare 3",
+      "image": "1798409845916-b2fcb4c7.webp",
+      "gameplayLink": "",
+      "format": 3,
+      "language": "Multi-Idioma",
+      "genre": [
+        35,
+        11,
+        66
+      ],
+      "size": "18 GB",
+      "downloadMethods": [
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/4Ab1PaXk",
+          "_id": "6b318e777170794850f91027"
+        }
+      ],
+      "emulatorId": 2,
+      "isUpdate": false,
+      "captures": [],
+      "createdAt": "2026-12-27T22:17:27.759Z",
+      "updatedAt": "2026-12-27T22:17:27.759Z",
+      "__v": 0
+    },
+    {
       "_id": "6b2eb5ef2a191d23577b9608",
       "id": "i5PlnMIA",
       "name": "Drunken Goddess reflux (APK PORT)",
