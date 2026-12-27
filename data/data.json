@@ -14059,14 +14059,20 @@
           "type": "terabox",
           "link": "https://1024terabox.com/s/17Xv2ToUiBORvcNP5fP75Ow",
           "_id": "68e08df59e798a708ef8c793"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/nvzy3hUfhHGU",
+          "_id": "6b316e947170794850f5f2f3"
         }
       ],
       "emulatorId": 2,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:09.892Z",
-      "updatedAt": "2026-06-12T04:32:54.345Z",
-      "oldImage": "Batman Arkham Origins .webp"
+      "updatedAt": "2026-12-27T20:01:24.181Z",
+      "oldImage": "Batman Arkham Origins .webp",
+      "gameplayLink": ""
     },
     {
       "isUpdate": false,
