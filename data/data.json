@@ -25382,28 +25382,34 @@
       "_id": "6923f55e6336ec46e6537f04",
       "id": "dKtycxBs",
       "name": "Bob Esponja Titanes de la Marea",
-      "image": "1763964253628-5777ea83.webp",
+      "image": "1798408418514-cb1e14fb.webp",
       "format": 3,
       "language": "Multi-Idioma",
       "genre": [
         2,
         1
       ],
-      "size": "9.3 Gb",
+      "size": "9,3GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://terabox.com/s/13dVhDEjbZovUMFQAj4BclA",
-          "_id": "6923f55e6336ec46e6537f05"
+          "_id": "6b3188e47170794850f7d08b"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/Oe9f0eEt",
+          "_id": "6b3188e47170794850f7d08c"
         }
       ],
       "emulatorId": 2,
       "captures": [],
       "createdAt": "2025-11-24T06:04:14.300Z",
-      "updatedAt": "2026-06-12T04:32:54.345Z",
+      "updatedAt": "2026-12-27T21:53:40.131Z",
       "__v": 0,
       "isUpdate": true,
-      "oldImage": "1763964253628-5777ea83.webp"
+      "oldImage": "1763964253628-5777ea83.webp",
+      "gameplayLink": ""
     },
     {
       "_id": "6924a1c76336ec46e653a3f0",
