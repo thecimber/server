@@ -24355,23 +24355,23 @@
       "isUpdate": true
     },
     {
-      "_id": "68e08df89e798a708ef8ca9a",
-      "id": "3lsgWRaY",
-      "name": "Darksiders 3 ",
-      "image": "OQ-EyUm_nH.webp",
+      "_id": "68e08df89e798a708ef8ca96",
+      "id": "VsvfU9db",
+      "name": "Darksiders Warmastered Edition ",
+      "image": "TxBlBdVIVm.webp",
       "format": 3,
       "language": "Multi-Idioma",
       "genre": [
-        3,
-        9,
-        16
+        7,
+        27,
+        9
       ],
-      "size": "23,8 Gb",
+      "size": "23,5 Gb",
       "downloadMethods": [
         {
           "type": "terabox",
-          "link": "https://1024terabox.com/s/1lVOpl8u2RvVquywLwhRmYg",
-          "_id": "68e08df89e798a708ef8ca9b"
+          "link": "https://1024terabox.com/s/1nyY3N1UR2zOZBW6ltrRgpg",
+          "_id": "68e08df89e798a708ef8ca97"
         }
       ],
       "emulatorId": 2,
@@ -24380,7 +24380,7 @@
       "createdAt": "2025-10-04T03:01:12.243Z",
       "updatedAt": "2026-06-12T04:32:54.345Z",
       "isUpdate": true,
-      "oldImage": "OQ-EyUm_nH.webp"
+      "oldImage": "TxBlBdVIVm.webp"
     },
     {
       "_id": "68e08df89e798a708ef8ca7e",
@@ -24502,34 +24502,6 @@
       "oldImage": "FzMV69PJNo.webp"
     },
     {
-      "_id": "68e08df89e798a708ef8ca96",
-      "id": "VsvfU9db",
-      "name": "Darksiders Warmastered Edition ",
-      "image": "TxBlBdVIVm.webp",
-      "format": 3,
-      "language": "Multi-Idioma",
-      "genre": [
-        7,
-        27,
-        9
-      ],
-      "size": "23,5 Gb",
-      "downloadMethods": [
-        {
-          "type": "terabox",
-          "link": "https://1024terabox.com/s/1nyY3N1UR2zOZBW6ltrRgpg",
-          "_id": "68e08df89e798a708ef8ca97"
-        }
-      ],
-      "emulatorId": 2,
-      "captures": [],
-      "__v": 0,
-      "createdAt": "2025-10-04T03:01:12.243Z",
-      "updatedAt": "2026-06-12T04:32:54.345Z",
-      "isUpdate": true,
-      "oldImage": "TxBlBdVIVm.webp"
-    },
-    {
       "isUpdate": false,
       "_id": "68e08df89e798a708ef8caa0",
       "id": "yte79bff",
@@ -24556,6 +24528,34 @@
       "createdAt": "2025-10-04T03:01:12.243Z",
       "updatedAt": "2026-06-12T04:32:54.345Z",
       "oldImage": "Aojfdsjo-32.webp"
+    },
+    {
+      "_id": "68e08df89e798a708ef8ca9a",
+      "id": "3lsgWRaY",
+      "name": "Darksiders 3 ",
+      "image": "OQ-EyUm_nH.webp",
+      "format": 3,
+      "language": "Multi-Idioma",
+      "genre": [
+        3,
+        9,
+        16
+      ],
+      "size": "23,8 Gb",
+      "downloadMethods": [
+        {
+          "type": "terabox",
+          "link": "https://1024terabox.com/s/1lVOpl8u2RvVquywLwhRmYg",
+          "_id": "68e08df89e798a708ef8ca9b"
+        }
+      ],
+      "emulatorId": 2,
+      "captures": [],
+      "__v": 0,
+      "createdAt": "2025-10-04T03:01:12.243Z",
+      "updatedAt": "2026-06-12T04:32:54.345Z",
+      "isUpdate": true,
+      "oldImage": "OQ-EyUm_nH.webp"
     },
     {
       "_id": "68e08df89e798a708ef8ca86",
@@ -36734,33 +36734,6 @@
       "captures": [],
       "createdAt": "2026-12-26T23:23:31.557Z",
       "updatedAt": "2026-12-26T23:23:31.557Z",
-      "__v": 0
-    },
-    {
-      "_id": "6b304e5a7170794850efbcc1",
-      "id": "nbpZbT3D",
-      "name": "Ages of Conflict World War Sim APK",
-      "image": "1798327896540-203f9fc8.webp",
-      "gameplayLink": "",
-      "format": 6,
-      "language": "Multi-Idioma",
-      "genre": [
-        19,
-        66
-      ],
-      "size": "124MB",
-      "downloadMethods": [
-        {
-          "type": "cutty",
-          "link": "https://cuty.io/XKUMmT6o6YgM",
-          "_id": "6b304e5a7170794850efbcc2"
-        }
-      ],
-      "emulatorId": 10,
-      "isUpdate": false,
-      "captures": [],
-      "createdAt": "2026-12-26T23:31:38.296Z",
-      "updatedAt": "2026-12-26T23:31:38.296Z",
       "__v": 0
     },
     {
