@@ -15006,28 +15006,31 @@
       "_id": "68e08df69e798a708ef8c7b9",
       "id": "J7JLzopc",
       "name": "Cataclismo",
-      "image": "uTwVzRjOBO.webp",
+      "image": "1798410016908-7fdbb681.webp",
       "format": 3,
       "language": "Multi-Idioma",
-      "genre": [
-        28,
-        41
-      ],
-      "size": "2.4 Gb",
+      "genre": [],
+      "size": "2,4GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://terabox.com/s/1-QzK9aiXilgoWHSEISbFKw",
-          "_id": "68e08df69e798a708ef8c7ba"
+          "_id": "6b318f227170794850f942a6"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/n4Ro5YGL2",
+          "_id": "6b318f227170794850f942a7"
         }
       ],
       "emulatorId": 2,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:10.635Z",
-      "updatedAt": "2026-06-12T04:32:54.345Z",
+      "updatedAt": "2026-12-27T22:20:18.514Z",
       "isUpdate": true,
-      "oldImage": "uTwVzRjOBO.webp"
+      "oldImage": "uTwVzRjOBO.webp",
+      "gameplayLink": ""
     },
     {
       "_id": "68e08df69e798a708ef8c7bd",
