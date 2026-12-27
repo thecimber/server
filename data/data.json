@@ -20459,13 +20459,14 @@
     {
       "_id": "68e08df79e798a708ef8c965",
       "id": "Q0O-v1OV",
-      "name": "9th Dawn Remake RPG APK v1.184",
+      "name": "9th Dawn Remake RPG APK",
       "image": "PGLMRFHU_a.webp",
       "format": 6,
       "language": "Multi-Idioma",
       "genre": [
+        41,
         16,
-        41
+        93
       ],
       "size": "407 Mb",
       "downloadMethods": [
@@ -20473,15 +20474,21 @@
           "type": "terabox",
           "link": "https://1024terabox.com/s/1Mp01hAUidiN9Pg0dd2OvGw",
           "_id": "68e08df79e798a708ef8c966"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/RQGl61rYew",
+          "_id": "6b308d427170794850f3e4ba"
         }
       ],
       "emulatorId": 10,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:11.679Z",
-      "updatedAt": "2026-06-12T04:32:54.345Z",
+      "updatedAt": "2026-12-27T04:00:02.880Z",
       "oldImage": "PGLMRFHU_a.webp",
-      "isUpdate": true
+      "isUpdate": true,
+      "gameplayLink": ""
     },
     {
       "_id": "68e08df79e798a708ef8c943",
