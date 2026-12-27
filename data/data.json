@@ -14093,31 +14093,34 @@
       "gameplayLink": ""
     },
     {
-      "isUpdate": false,
       "_id": "68e08df59e798a708ef8c78c",
       "id": "JidwcSBR",
       "name": "Barony v4.3.1",
-      "image": "LzIAbFEmZR.webp",
+      "image": "1798403609753-3967bdba.webp",
       "format": 3,
       "language": "Multi-Idioma",
-      "genre": [
-        16,
-        41
-      ],
-      "size": "643 Mb",
+      "genre": [],
+      "size": "643MB",
       "downloadMethods": [
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/rMhDt",
+          "_id": "6b31761b7170794850f72772"
+        },
         {
           "type": "Terabox",
           "link": "ttps://1024terabox.com/s/1Dp30oB56RENsCw5k7qOopA",
-          "_id": "68e08df59e798a708ef8c78d"
+          "_id": "6b31761b7170794850f72773"
         }
       ],
       "emulatorId": 2,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:09.892Z",
-      "updatedAt": "2026-06-12T04:32:54.345Z",
-      "oldImage": "LzIAbFEmZR.webp"
+      "updatedAt": "2026-12-27T20:33:31.588Z",
+      "oldImage": "LzIAbFEmZR.webp",
+      "gameplayLink": "",
+      "isUpdate": true
     },
     {
       "_id": "68e08df59e798a708ef8c78e",
