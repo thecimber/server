@@ -8205,29 +8205,38 @@
       "_id": "68e08df59e798a708ef8c615",
       "id": "gY2_RF-T",
       "name": "Hitman Blood Money reprisal",
-      "image": "Hitman Blood Money reprisal.webp",
+      "image": "1798329670256-a2175aff.webp",
       "format": 6,
       "language": "Multi-Idioma",
       "genre": [
-        2,
-        8,
-        30
+        2
       ],
-      "size": "686 Mb",
+      "size": "686MB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/11-ms30forQiy5sb-reV-aw",
-          "_id": "68e08df59e798a708ef8c616"
+          "_id": "6b3055477170794850f0ae7b"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/7yl0j9aFCql",
+          "_id": "6b3055477170794850f0ae7c"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/7yl0j9aFCql",
+          "_id": "6b3055477170794850f0ae7d"
         }
       ],
       "emulatorId": 10,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:09.418Z",
-      "updatedAt": "2026-06-12T04:32:54.344Z",
+      "updatedAt": "2026-12-27T00:01:11.945Z",
       "oldImage": "Hitman Blood Money reprisal.webp",
-      "isUpdate": true
+      "isUpdate": true,
+      "gameplayLink": ""
     },
     {
       "_id": "68e08df59e798a708ef8c613",
