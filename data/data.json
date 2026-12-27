@@ -24254,7 +24254,6 @@
       "isUpdate": true
     },
     {
-      "isUpdate": false,
       "_id": "68e08df89e798a708ef8ca80",
       "id": "JN8QRODn",
       "name": "Poppy PlayTime Chapter 3",
@@ -24282,9 +24281,10 @@
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:12.243Z",
-      "updatedAt": "2026-12-27T00:29:55.250Z",
+      "updatedAt": "2026-12-27T00:29:55.285Z",
       "oldImage": "D3b1as4L9L.webp",
-      "gameplayLink": ""
+      "gameplayLink": "",
+      "isUpdate": true
     },
     {
       "_id": "68e08df89e798a708ef8ca88",
