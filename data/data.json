@@ -13755,29 +13755,33 @@
       "_id": "68e08df59e798a708ef8c778",
       "id": "JXGhRd3A",
       "name": "Another Crab's Treasure v2.0.000",
-      "image": "94y7yDh3Jj.webp",
+      "image": "1798402322118-8443c307.webp",
       "format": 3,
       "language": "Multi-Idioma",
       "genre": [
-        3,
-        7,
-        16
+        120
       ],
-      "size": "2.9 Gb",
+      "size": "2.9GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://terabox.com/s/1rSyOn4MTBrdpRDMJ--0Rig",
-          "_id": "68e08df59e798a708ef8c779"
+          "_id": "6b3171147170794850f6ab74"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/3hRS6YEj",
+          "_id": "6b3171147170794850f6ab75"
         }
       ],
       "emulatorId": 2,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:09.891Z",
-      "updatedAt": "2026-06-12T04:32:54.345Z",
+      "updatedAt": "2026-12-27T20:12:04.097Z",
       "isUpdate": true,
-      "oldImage": "94y7yDh3Jj.webp"
+      "oldImage": "94y7yDh3Jj.webp",
+      "gameplayLink": ""
     },
     {
       "isUpdate": false,
