@@ -14162,8 +14162,8 @@
       "isUpdate": false,
       "_id": "68e08df59e798a708ef8c794",
       "id": "P68MNAWw",
-      "name": "Batman The Enemy Within ",
-      "image": "Batman The Enemy Within .webp",
+      "name": "Batman The Enemy Within",
+      "image": "1798403714549-fb8d8727.webp",
       "format": 3,
       "language": "Multi-Idioma",
       "genre": [
@@ -14173,20 +14173,31 @@
         12,
         45
       ],
-      "size": "34.9 Gb",
+      "size": "34,9 GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/16M2Iv0xAE8yNN7tYZsVXag",
-          "_id": "68e08df59e798a708ef8c795"
+          "_id": "6b3176847170794850f74ca7"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/wX8Be5Iihcs",
+          "_id": "6b3176847170794850f74ca8"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/wX8Be5Iihcs",
+          "_id": "6b3176847170794850f74ca9"
         }
       ],
       "emulatorId": 2,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:09.892Z",
-      "updatedAt": "2026-06-12T04:32:54.345Z",
-      "oldImage": "Batman The Enemy Within .webp"
+      "updatedAt": "2026-12-27T20:35:16.916Z",
+      "oldImage": "Batman The Enemy Within .webp",
+      "gameplayLink": ""
     },
     {
       "isUpdate": false,
