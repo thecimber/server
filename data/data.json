@@ -26019,28 +26019,39 @@
       "_id": "696dcbbcc2b3eda099cf1e95",
       "id": "u2XK2ZC4",
       "name": "Colin Mcrae DiRT 5",
-      "image": "1768803259932-5276bea1.webp",
+      "image": "1798411330504-0ed3b387.webp",
       "format": 3,
       "language": "Multi-Idioma",
       "genre": [
         13,
         19
       ],
-      "size": "32.5 Gb",
+      "size": "32,5GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1cnkKdDXKsxrg0gRU9xhavQ",
-          "_id": "696dcbbcc2b3eda099cf1e96"
+          "_id": "6b3194447170794850f9c7fa"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/RzZ8jyIgCUg",
+          "_id": "6b3194447170794850f9c7fb"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/RzZ8jyIgCUg",
+          "_id": "6b3194447170794850f9c7fc"
         }
       ],
       "emulatorId": 2,
-      "isUpdate": false,
+      "isUpdate": true,
       "captures": [],
       "createdAt": "2026-01-19T06:14:20.664Z",
-      "updatedAt": "2026-06-12T04:32:54.346Z",
+      "updatedAt": "2026-12-27T22:42:12.114Z",
       "__v": 0,
-      "oldImage": "1768803259932-5276bea1.webp"
+      "oldImage": "1768803259932-5276bea1.webp",
+      "gameplayLink": ""
     },
     {
       "_id": "696e7c58c2b3eda099cf2e3d",
