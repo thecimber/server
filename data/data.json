@@ -20177,7 +20177,7 @@
     {
       "_id": "68e08df79e798a708ef8c95f",
       "id": "LOOQLUaC",
-      "name": "Ashworld APK v1.8.2",
+      "name": "Ashworld APK",
       "image": "uJm_S492Kp.webp",
       "format": 6,
       "language": "Multi-Idioma",
@@ -20191,15 +20191,21 @@
           "type": "terabox",
           "link": "https://1024terabox.com/s/1YUTDbYI-dNhnwt6HUs49mA",
           "_id": "68e08df79e798a708ef8c960"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/yckR0Da7LuKE",
+          "_id": "6b308da67170794850f421ae"
         }
       ],
       "emulatorId": 10,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:11.679Z",
-      "updatedAt": "2026-06-12T04:32:54.345Z",
+      "updatedAt": "2026-12-27T04:01:42.315Z",
       "oldImage": "uJm_S492Kp.webp",
-      "isUpdate": true
+      "isUpdate": true,
+      "gameplayLink": ""
     },
     {
       "_id": "68e08df79e798a708ef8c967",
