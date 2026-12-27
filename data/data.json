@@ -14221,8 +14221,8 @@
       "isUpdate": false,
       "_id": "68e08df59e798a708ef8c790",
       "id": "wzTqK0gR",
-      "name": "Batman Arkham Knight ",
-      "image": "Batman Arkham Knight .webp",
+      "name": "Batman Arkham Knight",
+      "image": "1798403664026-75b15df2.webp",
       "format": 3,
       "language": "Multi-Idioma",
       "genre": [
@@ -14232,20 +14232,26 @@
         12,
         45
       ],
-      "size": "52.8 Gb",
+      "size": "52,8 GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1n4AehpO9dJbvB-0RJ_t6xA",
-          "_id": "68e08df59e798a708ef8c791"
+          "_id": "6b3176517170794850f73a0a"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/3DIC5oWsLFHi",
+          "_id": "6b3176517170794850f73a0b"
         }
       ],
       "emulatorId": 2,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:09.892Z",
-      "updatedAt": "2026-06-12T04:32:54.345Z",
-      "oldImage": "Batman Arkham Knight .webp"
+      "updatedAt": "2026-12-27T20:34:25.804Z",
+      "oldImage": "Batman Arkham Knight .webp",
+      "gameplayLink": ""
     },
     {
       "isUpdate": false,
