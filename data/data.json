@@ -20596,7 +20596,7 @@
     {
       "_id": "68e08df79e798a708ef8c95b",
       "id": "qPktfvXg",
-      "name": "Dirt Trackin 3 APK v1.5",
+      "name": "Dirt Trackin 3 APK ",
       "image": "r64rtr44.webp",
       "format": 6,
       "language": "Multi-Idioma",
@@ -20610,15 +20610,21 @@
           "type": "terabox",
           "link": "https://1024terabox.com/s/1WWNbDHEtOJKmDDYs8XjNnQ",
           "_id": "68e08df79e798a708ef8c95c"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/1jEuOk0",
+          "_id": "6b308df17170794850f44026"
         }
       ],
       "emulatorId": 10,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:11.679Z",
-      "updatedAt": "2026-06-12T04:32:54.345Z",
+      "updatedAt": "2026-12-27T04:02:57.551Z",
       "oldImage": "r64rtr44.webp",
-      "isUpdate": true
+      "isUpdate": true,
+      "gameplayLink": ""
     },
     {
       "isUpdate": false,
