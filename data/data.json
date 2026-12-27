@@ -14737,28 +14737,35 @@
       "isUpdate": false,
       "_id": "68e08df69e798a708ef8c7af",
       "id": "ps0RGXbb",
-      "name": "Call Of Duty Modern Warfare ",
-      "image": "Call Of Duty Modern Warfare .webp",
+      "name": "Call Of Duty Modern Warfare",
+      "image": "1798409510952-bfb2d678.webp",
       "format": 3,
       "language": "Multi-Idioma",
       "genre": [
+        35,
         2,
-        11
+        66
       ],
-      "size": "5.9 Gb",
+      "size": "5,9 GB",
       "downloadMethods": [
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/bLxE5Se",
+          "_id": "6b318d287170794850f8cade"
+        },
         {
           "type": "Terabox",
           "link": "https://1024terabox.com/s/10pj7xxgfUfNxZEah9GSQkA",
-          "_id": "68e08df69e798a708ef8c7b0"
+          "_id": "6b318d287170794850f8cadf"
         }
       ],
       "emulatorId": 2,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:10.635Z",
-      "updatedAt": "2026-06-12T04:32:54.345Z",
-      "oldImage": "Call Of Duty Modern Warfare .webp"
+      "updatedAt": "2026-12-27T22:11:52.757Z",
+      "oldImage": "Call Of Duty Modern Warfare .webp",
+      "gameplayLink": ""
     },
     {
       "_id": "68e08df69e798a708ef8c7e1",
