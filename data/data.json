@@ -14858,29 +14858,36 @@
       "_id": "68e08df69e798a708ef8c797",
       "id": "LN0tR8Yd",
       "name": "Bioshock",
-      "image": "27tlCs70PZ.webp",
+      "image": "1798403869315-c1747c7f.webp",
       "format": 3,
       "language": "Multi-Idioma",
-      "genre": [
-        2,
-        14,
-        31
-      ],
-      "size": "4.2 Gb",
+      "genre": [],
+      "size": "4,2GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://terabox.com/s/1SYy09OpQcrPBFPTEi4Jy_A",
-          "_id": "68e08df69e798a708ef8c798"
+          "_id": "6b31771f7170794850f7848e"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/jdyVX",
+          "_id": "6b31771f7170794850f7848f"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/jdyVX",
+          "_id": "6b31771f7170794850f78490"
         }
       ],
       "emulatorId": 2,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:10.635Z",
-      "updatedAt": "2026-06-12T04:32:54.345Z",
+      "updatedAt": "2026-12-27T20:37:51.170Z",
       "isUpdate": true,
-      "oldImage": "27tlCs70PZ.webp"
+      "oldImage": "27tlCs70PZ.webp",
+      "gameplayLink": ""
     },
     {
       "isUpdate": false,
