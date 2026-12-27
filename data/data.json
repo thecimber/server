@@ -24559,7 +24559,6 @@
       "oldImage": "5L0F6gWFvx.webp"
     },
     {
-      "isUpdate": false,
       "_id": "68e08df89e798a708ef8ca7e",
       "id": "YYdMuJcq",
       "name": "Poppy PlayTime Chapter 2",
@@ -24587,9 +24586,10 @@
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:12.243Z",
-      "updatedAt": "2026-12-27T00:26:27.926Z",
+      "updatedAt": "2026-12-27T00:26:27.961Z",
       "oldImage": "apmgtzCkfW.webp",
-      "gameplayLink": ""
+      "gameplayLink": "",
+      "isUpdate": true
     },
     {
       "isUpdate": false,
