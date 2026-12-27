@@ -21015,29 +21015,40 @@
       "_id": "68e08df79e798a708ef8c999",
       "id": "hnRS-KRv",
       "name": "Dark Souls II: Scholar of The First Sin PC Full Español",
-      "image": "0C7fGrGzVR.webp",
+      "image": "1798411969533-8416f58d.webp",
       "format": 3,
       "language": "Multi-Idioma",
       "genre": [
-        10,
         16,
         37,
+        10,
         34
       ],
-      "size": "15.4 Gb",
+      "size": "15,4GB",
       "downloadMethods": [
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/nA9naU8bd2K",
+          "_id": "6b3196c37170794850fa145c"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/nA9naU8bd2K",
+          "_id": "6b3196c37170794850fa145d"
+        },
         {
           "type": "Terabox",
           "link": "https://1024terabox.com/s/1YRA_WAkUMJOSe2THHO-fAw",
-          "_id": "68e08df79e798a708ef8c99a"
+          "_id": "6b3196c37170794850fa145e"
         }
       ],
       "emulatorId": 2,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:11.680Z",
-      "updatedAt": "2026-06-12T04:32:54.345Z",
-      "oldImage": "0C7fGrGzVR.webp"
+      "updatedAt": "2026-12-27T22:52:51.318Z",
+      "oldImage": "0C7fGrGzVR.webp",
+      "gameplayLink": ""
     },
     {
       "_id": "68e08df79e798a708ef8c97b",
