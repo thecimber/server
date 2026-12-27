@@ -14039,7 +14039,6 @@
       "oldImage": "SwEQxUgCM7.webp"
     },
     {
-      "isUpdate": false,
       "_id": "68e08df59e798a708ef8c792",
       "id": "fXpCeuI0",
       "name": "Batman Arkham Origins ",
@@ -14070,9 +14069,10 @@
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:09.892Z",
-      "updatedAt": "2026-12-27T20:01:24.181Z",
+      "updatedAt": "2026-12-27T20:01:27.966Z",
       "oldImage": "Batman Arkham Origins .webp",
-      "gameplayLink": ""
+      "gameplayLink": "",
+      "isUpdate": true
     },
     {
       "isUpdate": false,
