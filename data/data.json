@@ -15292,14 +15292,20 @@
           "type": "terabox",
           "link": "https://1024terabox.com/s/1q4lmq6nf_OMSZ9hHleJ_AQ",
           "_id": "68e08df69e798a708ef8c79c"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/IJ6Sc",
+          "_id": "6b3189227170794850f7f606"
         }
       ],
       "emulatorId": 2,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:10.635Z",
-      "updatedAt": "2026-06-12T04:32:54.345Z",
-      "oldImage": "Bioweaver.webp"
+      "updatedAt": "2026-12-27T21:54:42.688Z",
+      "oldImage": "Bioweaver.webp",
+      "gameplayLink": ""
     },
     {
       "isUpdate": false,
