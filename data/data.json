@@ -7444,7 +7444,7 @@
     {
       "_id": "68e08df49e798a708ef8c5f8",
       "id": "gZcjkD1e",
-      "name": "Ages of Conflict World War Sim APK v4.0.7",
+      "name": "Ages of Conflict World War Sim APK",
       "image": "zMkeu1EUPH.webp",
       "format": 6,
       "language": "Multi-Idioma",
@@ -7458,15 +7458,21 @@
           "type": "terabox",
           "link": "https://1024terabox.com/s/1qWJnz9STbX9Le4NOuxQn5w",
           "_id": "68e08df49e798a708ef8c5f9"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/XKUMmT6o6YgM",
+          "_id": "6b308d657170794850f40336"
         }
       ],
       "emulatorId": 10,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:08.892Z",
-      "updatedAt": "2026-06-12T04:32:54.344Z",
+      "updatedAt": "2026-12-27T04:00:37.627Z",
       "oldImage": "zMkeu1EUPH.webp",
-      "isUpdate": true
+      "isUpdate": true,
+      "gameplayLink": ""
     },
     {
       "_id": "68e08df49e798a708ef8c5fc",
