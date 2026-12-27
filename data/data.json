@@ -20414,7 +20414,7 @@
     {
       "_id": "68e08df79e798a708ef8c963",
       "id": "1CbU2Npg",
-      "name": "Shambles: Sons of Apocalypse APK v1.2.4",
+      "name": "Shambles: Sons of Apocalypse APK",
       "image": "kNgl7K7Ray.webp",
       "format": 6,
       "language": "Multi-Idioma",
@@ -20428,15 +20428,21 @@
           "type": "terabox",
           "link": "https://1024terabox.com/s/1IKn2SnX4c-S4RQ7iVsqgBA",
           "_id": "68e08df79e798a708ef8c964"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/R1AAbhE",
+          "_id": "6b308c0d7170794850f35e8f"
         }
       ],
       "emulatorId": 10,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:11.679Z",
-      "updatedAt": "2026-06-12T04:32:54.345Z",
+      "updatedAt": "2026-12-27T03:54:53.263Z",
       "oldImage": "kNgl7K7Ray.webp",
-      "isUpdate": true
+      "isUpdate": true,
+      "gameplayLink": ""
     },
     {
       "_id": "68e08df79e798a708ef8c965",
