@@ -35962,14 +35962,15 @@
       "_id": "6b1ede84be339d7a15868941",
       "id": "IY6q3R5b",
       "name": "Hollow Knight Silksong Sea Of Sorrow",
-      "image": "1797185154565-40313d76.webp",
+      "image": "1798330553390-fa347e9e.webp",
       "gameplayLink": "",
       "format": 6,
       "language": "Multi-Idioma",
       "genre": [
         1,
         46,
-        7,
+        2,
+        3,
         9
       ],
       "size": "5,2GB",
@@ -35977,14 +35978,19 @@
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1K2V2pyJP_r6VG2P2nHNxXA",
-          "_id": "6b1ede84be339d7a15868942"
+          "_id": "6b3058bb7170794850f0e3fb"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/BXOB8bMd",
+          "_id": "6b3058bb7170794850f0e3fc"
         }
       ],
       "emulatorId": 10,
       "isUpdate": false,
       "captures": [],
       "createdAt": "2026-12-13T18:05:56.545Z",
-      "updatedAt": "2026-12-13T18:05:56.545Z",
+      "updatedAt": "2026-12-27T00:15:55.145Z",
       "__v": 0
     },
     {
