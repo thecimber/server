@@ -26328,29 +26328,35 @@
     {
       "_id": "69a633ffdc8e591e5cb4bfb9",
       "id": "f-jLOhNi",
-      "name": "Poppy Playtime Capitulo 5 ",
-      "image": "1772499966039-223b2aa2.webp",
+      "name": "Poppy Playtime Capitulo 5",
+      "image": "1798331464009-af8b6d79.webp",
       "format": 6,
       "language": "Multi-Idioma",
       "genre": [
         31,
         20
       ],
-      "size": "3 Gb",
+      "size": "3GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1LfbO4WSvTZwu5Q3vYLclBQ",
-          "_id": "69a633ffdc8e591e5cb4bfba"
+          "_id": "6b305c497170794850f19105"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/Vyfg3yPWz",
+          "_id": "6b305c497170794850f19106"
         }
       ],
       "emulatorId": 10,
       "isUpdate": false,
       "captures": [],
       "createdAt": "2026-03-03T01:06:07.648Z",
-      "updatedAt": "2026-06-12T04:32:54.346Z",
+      "updatedAt": "2026-12-27T00:31:05.595Z",
       "__v": 0,
-      "oldImage": "1772499966039-223b2aa2.webp"
+      "oldImage": "1772499966039-223b2aa2.webp",
+      "gameplayLink": ""
     },
     {
       "_id": "69a74329dc8e591e5cb4cec8",
