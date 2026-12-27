@@ -15615,7 +15615,6 @@
       "oldImage": "DAVE THE DIVER.webp"
     },
     {
-      "isUpdate": false,
       "_id": "68e08df69e798a708ef8c7a7",
       "id": "taCIdDrF",
       "name": "Call Of Cthulhu",
@@ -15645,9 +15644,10 @@
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:10.635Z",
-      "updatedAt": "2026-12-27T21:56:15.284Z",
+      "updatedAt": "2026-12-27T21:56:15.331Z",
       "oldImage": "Call Of Cthulhu .webp",
-      "gameplayLink": ""
+      "gameplayLink": "",
+      "isUpdate": true
     },
     {
       "isUpdate": false,
