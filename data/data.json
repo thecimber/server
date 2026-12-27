@@ -15211,28 +15211,33 @@
       "_id": "68e08df69e798a708ef8c7a5",
       "id": "qxQQEPov",
       "name": "Cafemart Simulator Early",
-      "image": "Cafemart Simulator Early.webp",
+      "image": "1798408515476-2715d97a.webp",
       "format": 3,
       "language": "Multi-Idioma",
       "genre": [
-        19,
-        40
+        19
       ],
-      "size": "3.2 Gb",
+      "size": "3,2GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://terabox.com/s/1A7Zb3JRwqk-mO28f9yQU3w",
-          "_id": "68e08df69e798a708ef8c7a6"
+          "_id": "6b3189457170794850f81b6d"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/tFJPO3s4gByA",
+          "_id": "6b3189457170794850f81b6e"
         }
       ],
       "emulatorId": 2,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:10.635Z",
-      "updatedAt": "2026-06-12T04:32:54.345Z",
+      "updatedAt": "2026-12-27T21:55:17.079Z",
       "isUpdate": true,
-      "oldImage": "Cafemart Simulator Early.webp"
+      "oldImage": "Cafemart Simulator Early.webp",
+      "gameplayLink": ""
     },
     {
       "_id": "68e08df69e798a708ef8c79d",
