@@ -15237,32 +15237,39 @@
       "oldImage": "Dragon ball xenoverse.webp"
     },
     {
-      "isUpdate": false,
       "_id": "68e08df69e798a708ef8c7c3",
       "id": "GlNKLVWP",
       "name": "Cuphead [Todos los DLC]",
-      "image": "Cuphead [Todos los DLC].webp",
+      "image": "1798411748656-092b6b0a.webp",
       "format": 3,
       "language": "Multi-Idioma",
       "genre": [
         1,
-        32,
-        36
+        2,
+        35,
+        194
       ],
-      "size": "4.8 Gb",
+      "size": "4,8 GB",
       "downloadMethods": [
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/5jh3y1tlj",
+          "_id": "6b3195e67170794850fa0144"
+        },
         {
           "type": "Terabox",
           "link": "https://1024terabox.com/s/1VSERnXUcaoG7c5AIahZdvQ",
-          "_id": "68e08df69e798a708ef8c7c4"
+          "_id": "6b3195e67170794850fa0145"
         }
       ],
       "emulatorId": 2,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:10.635Z",
-      "updatedAt": "2026-06-12T04:32:54.345Z",
-      "oldImage": "Cuphead [Todos los DLC].webp"
+      "updatedAt": "2026-12-27T22:49:10.304Z",
+      "oldImage": "Cuphead [Todos los DLC].webp",
+      "gameplayLink": "",
+      "isUpdate": true
     },
     {
       "_id": "68e08df69e798a708ef8c7a5",
@@ -39205,6 +39212,14 @@
       "name": "Carros",
       "createdAt": "2026-12-27T22:18:08.066Z",
       "updatedAt": "2026-12-27T22:18:08.066Z",
+      "__v": 0
+    },
+    {
+      "_id": "6b3195e37170794850f9fae8",
+      "id": 194,
+      "name": "Run and gun",
+      "createdAt": "2026-12-27T22:49:07.897Z",
+      "updatedAt": "2026-12-27T22:49:07.897Z",
       "__v": 0
     }
   ],
