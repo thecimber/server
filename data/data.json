@@ -25986,28 +25986,34 @@
       "_id": "696d5d25c2b3eda099cf0ebf",
       "id": "21Vn2zVw",
       "name": "Colin Mcrae DiRT 4",
-      "image": "1768774949279-bf33cec0.webp",
+      "image": "1798411298512-290a796d.webp",
       "format": 3,
       "language": "Multi-Idioma",
       "genre": [
         13,
         19
       ],
-      "size": "32.5 Gb",
+      "size": "32,5GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1GxMxVQE2d69Tq9cK_bKEUg",
-          "_id": "696d5d25c2b3eda099cf0ec0"
+          "_id": "6b3194247170794850f9b4f1"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/fCiUmJiA1",
+          "_id": "6b3194247170794850f9b4f2"
         }
       ],
       "emulatorId": 2,
-      "isUpdate": false,
+      "isUpdate": true,
       "captures": [],
       "createdAt": "2026-01-18T22:22:29.914Z",
-      "updatedAt": "2026-06-12T04:32:54.346Z",
+      "updatedAt": "2026-12-27T22:41:40.132Z",
       "__v": 0,
-      "oldImage": "1768774949279-bf33cec0.webp"
+      "oldImage": "1768774949279-bf33cec0.webp",
+      "gameplayLink": ""
     },
     {
       "_id": "696dcbbcc2b3eda099cf1e95",
@@ -39370,4 +39376,4 @@
       "__v": 0
     }
   ]
-}
+}}
