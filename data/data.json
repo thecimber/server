@@ -15618,30 +15618,36 @@
       "isUpdate": false,
       "_id": "68e08df69e798a708ef8c7a7",
       "id": "taCIdDrF",
-      "name": "Call Of Cthulhu ",
-      "image": "Call Of Cthulhu .webp",
+      "name": "Call Of Cthulhu",
+      "image": "1798408573703-14462d1e.webp",
       "format": 3,
       "language": "Multi-Idioma",
       "genre": [
-        3,
         31,
         57,
-        106
+        106,
+        3
       ],
-      "size": "12.6 Gb",
+      "size": "12,6 GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1wwu374BZO0rSxqGyqMH1hg",
-          "_id": "68e08df69e798a708ef8c7a8"
+          "_id": "6b31897f7170794850f84d60"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/S9Ud5zzuiS",
+          "_id": "6b31897f7170794850f84d61"
         }
       ],
       "emulatorId": 2,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:10.635Z",
-      "updatedAt": "2026-06-12T04:32:54.345Z",
-      "oldImage": "Call Of Cthulhu .webp"
+      "updatedAt": "2026-12-27T21:56:15.284Z",
+      "oldImage": "Call Of Cthulhu .webp",
+      "gameplayLink": ""
     },
     {
       "isUpdate": false,
