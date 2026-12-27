@@ -13375,7 +13375,6 @@
       "oldImage": "Assassins-Creed-Chronicles-Russia .webp"
     },
     {
-      "isUpdate": false,
       "_id": "68e08df59e798a708ef8c76e",
       "id": "Opa5vIQq",
       "name": "Alan Wake",
@@ -13405,9 +13404,10 @@
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:09.891Z",
-      "updatedAt": "2026-12-27T20:04:02.934Z",
+      "updatedAt": "2026-12-27T20:04:02.970Z",
       "oldImage": "Alan Wake.webp",
-      "gameplayLink": ""
+      "gameplayLink": "",
+      "isUpdate": true
     },
     {
       "_id": "68e08df59e798a708ef8c762",
