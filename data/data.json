@@ -8446,7 +8446,7 @@
     {
       "_id": "68e08df59e798a708ef8c62d",
       "id": "MNzDReLC",
-      "name": "Sonic Prime Dash v1.16.0",
+      "name": "Sonic Prime Dash",
       "image": "Sonic Prime Dash v1.12.0.webp",
       "format": 6,
       "language": "Multi-Idioma",
@@ -8460,15 +8460,21 @@
           "type": "terabox",
           "link": "https://1024terabox.com/s/1yjaATLrVwmD4ZL73rNBACw",
           "_id": "68e08df59e798a708ef8c62e"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/3RLCjCMnJ4",
+          "_id": "6b308f277170794850f4b9e8"
         }
       ],
       "emulatorId": 10,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:09.420Z",
-      "updatedAt": "2026-06-12T04:32:54.344Z",
+      "updatedAt": "2026-12-27T04:08:07.206Z",
       "oldImage": "Sonic Prime Dash v1.12.0.webp",
-      "isUpdate": true
+      "isUpdate": true,
+      "gameplayLink": ""
     },
     {
       "_id": "68e08df59e798a708ef8c623",
