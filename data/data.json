@@ -13477,8 +13477,8 @@
       "isUpdate": false,
       "_id": "68e08df59e798a708ef8c76c",
       "id": "tq2y2LLk",
-      "name": "Abiotic Factor ",
-      "image": "Abiotic Factor.webp",
+      "name": "Abiotic Factor",
+      "image": "1798401796013-0ad8fd3a.webp",
       "format": 3,
       "language": "Multi-Idioma",
       "genre": [
@@ -13487,20 +13487,26 @@
         113,
         50
       ],
-      "size": "1.6 Gb",
+      "size": "1,6GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1ZRprSx8yqj3R1NrWNY0fQw",
-          "_id": "68e08df59e798a708ef8c76d"
+          "_id": "6b316f057170794850f62a21"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/mssMmFtTML",
+          "_id": "6b316f057170794850f62a22"
         }
       ],
       "emulatorId": 2,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:09.891Z",
-      "updatedAt": "2026-06-12T04:32:54.344Z",
-      "oldImage": "Abiotic Factor.webp"
+      "updatedAt": "2026-12-27T20:03:17.786Z",
+      "oldImage": "Abiotic Factor.webp",
+      "gameplayLink": ""
     },
     {
       "_id": "68e08df59e798a708ef8c760",
