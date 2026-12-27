@@ -8637,7 +8637,7 @@
     {
       "_id": "68e08df59e798a708ef8c63d",
       "id": "xf1L52IQ",
-      "name": "SpongeBob Cosmic Shake v1.1.2",
+      "name": "SpongeBob Cosmic Shake",
       "image": "SpongeBob Cosmic Shake.webp",
       "format": 6,
       "language": "Multi-Idioma",
@@ -8651,15 +8651,21 @@
           "type": "terabox",
           "link": "https://1024terabox.com/s/1wTAK_4npDWQTXPvfsXDLqA",
           "_id": "68e08df59e798a708ef8c63e"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/LV8i1",
+          "_id": "6b30995d7170794850f582f3"
         }
       ],
       "emulatorId": 10,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:09.421Z",
-      "updatedAt": "2026-06-12T04:32:54.344Z",
+      "updatedAt": "2026-12-27T04:51:41.644Z",
       "oldImage": "SpongeBob Cosmic Shake.webp",
-      "isUpdate": true
+      "isUpdate": true,
+      "gameplayLink": ""
     },
     {
       "_id": "68e08df59e798a708ef8c671",
