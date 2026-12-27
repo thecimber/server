@@ -15038,29 +15038,35 @@
     {
       "_id": "68e08df69e798a708ef8c7bd",
       "id": "-0O3djkU",
-      "name": "Cities Skylines Deluxe Edition ",
-      "image": "Cities Skylines Deluxe Edition.webp",
+      "name": "Cities Skylines Deluxe Edition",
+      "image": "1798410112937-e82ceda0.webp",
       "format": 3,
       "language": "Multi-Idioma",
       "genre": [
-        19,
-        40
+        40,
+        19
       ],
-      "size": "9.4 Gb",
+      "size": "9,4GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://terabox.com/s/1K2OrF-Ew0CyaoNVE4dyLqQ",
-          "_id": "68e08df69e798a708ef8c7be"
+          "_id": "6b318f827170794850f96894"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/RMCFH69",
+          "_id": "6b318f827170794850f96895"
         }
       ],
       "emulatorId": 2,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:10.635Z",
-      "updatedAt": "2026-06-12T04:32:54.345Z",
+      "updatedAt": "2026-12-27T22:21:54.594Z",
       "isUpdate": true,
-      "oldImage": "Cities Skylines Deluxe Edition.webp"
+      "oldImage": "Cities Skylines Deluxe Edition.webp",
+      "gameplayLink": ""
     },
     {
       "_id": "68e08df69e798a708ef8c7cb",
