@@ -24679,30 +24679,36 @@
     {
       "_id": "68e08df89e798a708ef8ca92",
       "id": "X3pMNZUq",
-      "name": "Aliens vs Predator ",
-      "image": "56S1e9b4V3.webp",
+      "name": "Aliens vs Predator",
+      "image": "1798401925847-ca66a943.webp",
       "format": 3,
       "language": "Multi-Idioma",
       "genre": [
         2,
-        31,
+        20,
         11
       ],
-      "size": "18,4 Gb",
+      "size": "18,4GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://terabox.com/s/1Njrp60g_0FTyEkRJkVtHKg",
-          "_id": "68e08df89e798a708ef8ca93"
+          "_id": "6b316f877170794850f66170"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/gOb7",
+          "_id": "6b316f877170794850f66171"
         }
       ],
       "emulatorId": 2,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:12.243Z",
-      "updatedAt": "2026-06-12T04:32:54.345Z",
+      "updatedAt": "2026-12-27T20:05:27.750Z",
       "isUpdate": true,
-      "oldImage": "56S1e9b4V3.webp"
+      "oldImage": "56S1e9b4V3.webp",
+      "gameplayLink": ""
     },
     {
       "_id": "68e08df89e798a708ef8ca8e",
