@@ -26602,29 +26602,40 @@
     {
       "_id": "698e398dd3b75b3e2ac4dcc0",
       "id": "bH117A-2",
-      "name": "Euro Truck Simulator 2 ",
-      "image": "1770928524435-00ec0156.webp",
+      "name": "Euro Truck Simulator 2",
+      "image": "1798473203876-9cebe40a.webp",
       "format": 3,
       "language": "Multi-Idioma",
       "genre": [
-        13,
+        193,
         19
       ],
-      "size": "3.3 Gb",
+      "size": "3,3GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1ACLtyDk9daOWvPjUYimCVw",
-          "_id": "698e398dd3b75b3e2ac4dcc1"
+          "_id": "6b3285f57170794850fcf6aa"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/BjlXCFXhcy",
+          "_id": "6b3285f57170794850fcf6ab"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/BjlXCFXhcy",
+          "_id": "6b3285f57170794850fcf6ac"
         }
       ],
       "emulatorId": 2,
       "isUpdate": false,
       "captures": [],
       "createdAt": "2026-02-12T20:35:25.474Z",
-      "updatedAt": "2026-06-12T04:32:54.346Z",
+      "updatedAt": "2026-12-28T15:53:25.926Z",
       "__v": 0,
-      "oldImage": "1770928524435-00ec0156.webp"
+      "oldImage": "1770928524435-00ec0156.webp",
+      "gameplayLink": ""
     },
     {
       "_id": "698fd7fcd3b75b3e2ac4eff4",
