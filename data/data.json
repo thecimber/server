@@ -22001,30 +22001,36 @@
       "_id": "68e08df79e798a708ef8c9ad",
       "id": "iHUEyzu5",
       "name": "Far Cry Primal",
-      "image": "pe3jhFU4Co.webp",
+      "image": "1798474195836-10774fb4.webp",
       "format": 3,
       "language": "Multi-Idioma",
       "genre": [
         2,
         3,
-        21,
-        12
+        12,
+        21
       ],
-      "size": "17,8 GB",
+      "size": "17,8GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1uFbht_HcPR9TjSojrlhqkQ",
-          "_id": "68e08df79e798a708ef8c9ae"
+          "_id": "6b3289d57170794850fd7f82"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/8oo4",
+          "_id": "6b3289d57170794850fd7f83"
         }
       ],
       "emulatorId": 2,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:11.680Z",
-      "updatedAt": "2026-06-12T04:32:54.345Z",
+      "updatedAt": "2026-12-28T16:09:57.866Z",
       "isUpdate": true,
-      "oldImage": "pe3jhFU4Co.webp"
+      "oldImage": "pe3jhFU4Co.webp",
+      "gameplayLink": ""
     },
     {
       "_id": "68e08df79e798a708ef8c991",
