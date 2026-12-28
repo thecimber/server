@@ -15865,29 +15865,31 @@
       "_id": "68e08df69e798a708ef8c7f5",
       "id": "dR5ytbtp",
       "name": "Fabledom",
-      "image": "Fabledom.webp",
+      "image": "1798473247039-6ea83bae.webp",
       "format": 3,
       "language": "Multi-Idioma",
-      "genre": [
-        19,
-        28,
-        40
-      ],
-      "size": "1.6 Gb",
+      "genre": [],
+      "size": "1,6GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1lwtlEWp_WH3bBOHmlGKXKg",
-          "_id": "68e08df69e798a708ef8c7f6"
+          "_id": "6b3286207170794850fd0a2b"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/H7n73jzxW7Bj",
+          "_id": "6b3286207170794850fd0a2c"
         }
       ],
       "emulatorId": 2,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:10.636Z",
-      "updatedAt": "2026-06-12T04:32:54.345Z",
+      "updatedAt": "2026-12-28T15:54:08.948Z",
       "isUpdate": true,
-      "oldImage": "Fabledom.webp"
+      "oldImage": "Fabledom.webp",
+      "gameplayLink": ""
     },
     {
       "_id": "68e08df69e798a708ef8c7ff",
