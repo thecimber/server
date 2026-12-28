@@ -25106,30 +25106,37 @@
     {
       "_id": "68e08df89e798a708ef8ca94",
       "id": "Cf1wEeKn",
-      "name": "Darksiders Genesis ",
-      "image": "9QRxr8V6TP.webp",
+      "name": "Darksiders Genesis",
+      "image": "1798426247145-256560bc.webp",
       "format": 3,
       "language": "Multi-Idioma",
       "genre": [
         2,
         3,
-        27
+        27,
+        16
       ],
-      "size": "10,4 Gb",
+      "size": "10,4GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/19CXslc_bq0QDoHJn2qQ3JQ",
-          "_id": "68e08df89e798a708ef8ca95"
+          "_id": "6b31ce887170794850fad5de"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/TGXSocj",
+          "_id": "6b31ce887170794850fad5df"
         }
       ],
       "emulatorId": 2,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:12.243Z",
-      "updatedAt": "2026-06-12T04:32:54.345Z",
+      "updatedAt": "2026-12-28T02:50:48.762Z",
       "isUpdate": true,
-      "oldImage": "9QRxr8V6TP.webp"
+      "oldImage": "9QRxr8V6TP.webp",
+      "gameplayLink": ""
     },
     {
       "isUpdate": false,
