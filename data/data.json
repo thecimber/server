@@ -30915,8 +30915,8 @@
     {
       "_id": "69e010fb60af684b008b69fe",
       "id": "84sreV0r",
-      "name": "God Of War 2018 ",
-      "image": "1776292089962-76f0ce55.webp",
+      "name": "God Of War 2018",
+      "image": "1798475448831-ae9fd2e5.webp",
       "format": 3,
       "language": "Multi-Idioma",
       "genre": [
@@ -30925,21 +30925,27 @@
         27,
         91
       ],
-      "size": "36 Gb",
+      "size": "36gb",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1Yif6Sy9YSfvZWMn95CxdKQ",
-          "_id": "69e010fb60af684b008b69ff"
+          "_id": "6b328ebb7170794850fe6b5f"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/EcO1CT0NhNa",
+          "_id": "6b328ebb7170794850fe6b60"
         }
       ],
       "emulatorId": 2,
-      "isUpdate": false,
+      "isUpdate": true,
       "captures": [],
       "createdAt": "2026-04-15T22:28:11.015Z",
-      "updatedAt": "2026-06-12T04:32:54.346Z",
+      "updatedAt": "2026-12-28T16:30:51.846Z",
       "__v": 0,
-      "oldImage": "1776292089962-76f0ce55"
+      "oldImage": "1776292089962-76f0ce55",
+      "gameplayLink": ""
     },
     {
       "_id": "69e2ec8c60af684b008bbbe4",
@@ -39661,4 +39667,4 @@
       "__v": 0
     }
   ]
-}
+}}
