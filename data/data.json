@@ -21232,7 +21232,6 @@
       "isUpdate": true
     },
     {
-      "isUpdate": false,
       "_id": "68e08df79e798a708ef8c975",
       "id": "fFyfJlKf",
       "name": "FIFA 19",
@@ -21266,9 +21265,10 @@
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:11.680Z",
-      "updatedAt": "2026-12-28T16:11:20.519Z",
+      "updatedAt": "2026-12-28T16:11:20.554Z",
       "oldImage": "8Xg6wQqTtX.webp",
-      "gameplayLink": ""
+      "gameplayLink": "",
+      "isUpdate": true
     },
     {
       "_id": "68e08df79e798a708ef8c99f",
