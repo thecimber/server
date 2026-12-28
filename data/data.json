@@ -21462,33 +21462,40 @@
       "isUpdate": true
     },
     {
-      "isUpdate": false,
       "_id": "68e08df79e798a708ef8c997",
       "id": "gAIEsehj",
       "name": "Dark Souls: Remastered PC Full Español",
-      "image": "QqzTmHguya.webp",
+      "image": "1798425966186-8adca3d7.webp",
       "format": 3,
       "language": "Multi-Idioma",
       "genre": [
-        10,
         16,
+        10,
         34,
-        37
+        37,
+        120
       ],
-      "size": "7.2 Gb",
+      "size": "7,2GB",
       "downloadMethods": [
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/3uhOY",
+          "_id": "6b31cd707170794850fa5009"
+        },
         {
           "type": "Terabox",
           "link": "https://1024terabox.com/s/19mPzR7dCpn9viJ81Gjqgzg",
-          "_id": "68e08df79e798a708ef8c998"
+          "_id": "6b31cd707170794850fa500a"
         }
       ],
       "emulatorId": 2,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:11.680Z",
-      "updatedAt": "2026-06-12T04:32:54.345Z",
-      "oldImage": "QqzTmHguya.webp"
+      "updatedAt": "2026-12-28T02:46:08.531Z",
+      "oldImage": "QqzTmHguya.webp",
+      "gameplayLink": "",
+      "isUpdate": true
     },
     {
       "_id": "68e08df79e798a708ef8c98b",
@@ -39403,4 +39410,4 @@
       "__v": 0
     }
   ]
-}
+}}
