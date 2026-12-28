@@ -16228,29 +16228,34 @@
       "_id": "68e08df69e798a708ef8c80b",
       "id": "wCHzTamN",
       "name": "Foundation",
-      "image": "Foundation.webp",
+      "image": "1798474598578-6202cf30.webp",
       "format": 3,
       "language": "Multi-Idioma",
       "genre": [
-        19,
-        28,
-        40
+        40,
+        19
       ],
-      "size": "2.5 Gb",
+      "size": "2,5GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1utFHze5d-GvN8GkqyoCrFg",
-          "_id": "68e08df69e798a708ef8c80c"
+          "_id": "6b328b687170794850fe08ea"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/sueca1WUWqzC",
+          "_id": "6b328b687170794850fe08eb"
         }
       ],
       "emulatorId": 2,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:10.637Z",
-      "updatedAt": "2026-06-12T04:32:54.345Z",
+      "updatedAt": "2026-12-28T16:16:40.723Z",
       "isUpdate": true,
-      "oldImage": "Foundation.webp"
+      "oldImage": "Foundation.webp",
+      "gameplayLink": ""
     },
     {
       "isUpdate": false,
