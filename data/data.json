@@ -16042,32 +16042,36 @@
       "gameplayLink": ""
     },
     {
-      "isUpdate": false,
       "_id": "68e08df69e798a708ef8c805",
       "id": "h0_oMVjD",
       "name": "Five nights at freddy's Help Wanted 2",
-      "image": "Five nights at freddy's Help Wanted 2.webp",
+      "image": "1798474383107-0c1d60ac.webp",
       "format": 3,
       "language": "Multi-Idioma",
       "genre": [
-        14,
-        20,
-        31
+        20
       ],
-      "size": "10.5 Gb",
+      "size": "10,5 GB",
       "downloadMethods": [
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/ESVYHJi",
+          "_id": "6b328a917170794850fdcdef"
+        },
         {
           "type": "Terabox",
           "link": "https://1024terabox.com/s/1Nw2CItBHeyIMwOBeZQ2sDw",
-          "_id": "68e08df69e798a708ef8c806"
+          "_id": "6b328a917170794850fdcdf0"
         }
       ],
       "emulatorId": 2,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:10.637Z",
-      "updatedAt": "2026-06-12T04:32:54.345Z",
-      "oldImage": "Five nights at freddy's Help Wanted 2.webp"
+      "updatedAt": "2026-12-28T16:13:05.097Z",
+      "oldImage": "Five nights at freddy's Help Wanted 2.webp",
+      "gameplayLink": "",
+      "isUpdate": true
     },
     {
       "_id": "68e08df69e798a708ef8c80d",
