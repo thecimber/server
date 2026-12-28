@@ -24940,8 +24940,8 @@
     {
       "_id": "68e08df89e798a708ef8ca9a",
       "id": "3lsgWRaY",
-      "name": "Darksiders 3 ",
-      "image": "OQ-EyUm_nH.webp",
+      "name": "Darksiders 3",
+      "image": "1798426340553-2e86cb48.webp",
       "format": 3,
       "language": "Multi-Idioma",
       "genre": [
@@ -24949,21 +24949,27 @@
         9,
         16
       ],
-      "size": "23,8 Gb",
+      "size": "23,8GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1lVOpl8u2RvVquywLwhRmYg",
-          "_id": "68e08df89e798a708ef8ca9b"
+          "_id": "6b31cee67170794850fafc3f"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/SQR0QmE1y",
+          "_id": "6b31cee67170794850fafc40"
         }
       ],
       "emulatorId": 2,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:12.243Z",
-      "updatedAt": "2026-06-12T04:32:54.345Z",
+      "updatedAt": "2026-12-28T02:52:22.167Z",
       "isUpdate": true,
-      "oldImage": "OQ-EyUm_nH.webp"
+      "oldImage": "OQ-EyUm_nH.webp",
+      "gameplayLink": ""
     },
     {
       "isUpdate": false,
