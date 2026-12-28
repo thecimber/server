@@ -14271,7 +14271,6 @@
       "isUpdate": true
     },
     {
-      "isUpdate": false,
       "_id": "68e08df59e798a708ef8c784",
       "id": "_zJtiFhh",
       "name": "Assassin's Creed Rogue",
@@ -14301,9 +14300,10 @@
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:09.892Z",
-      "updatedAt": "2026-12-28T02:50:14.756Z",
+      "updatedAt": "2026-12-28T02:50:20.283Z",
       "oldImage": "Assassins-Creed-Rogue.webp",
-      "gameplayLink": ""
+      "gameplayLink": "",
+      "isUpdate": true
     },
     {
       "_id": "68e08df59e798a708ef8c792",
