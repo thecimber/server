@@ -15077,30 +15077,36 @@
     {
       "_id": "68e08df69e798a708ef8c7cb",
       "id": "eaTMSp_B",
-      "name": "Dead Space ",
-      "image": "Dead Space .webp",
+      "name": "Dead Space",
+      "image": "1798472087254-b8510f08.webp",
       "format": 3,
       "language": "Multi-Idioma",
       "genre": [
-        2,
-        14,
-        31
+        20,
+        21,
+        50
       ],
-      "size": "6.7 Gb",
+      "size": "6,7 GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1Q-rLQGZO_Hez0bBzAaLocg",
-          "_id": "68e08df69e798a708ef8c7cc"
+          "_id": "6b3281997170794850fb939b"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/Q9Oan",
+          "_id": "6b3281997170794850fb939c"
         }
       ],
       "emulatorId": 2,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:10.635Z",
-      "updatedAt": "2026-06-12T04:32:54.345Z",
+      "updatedAt": "2026-12-28T15:34:49.932Z",
       "isUpdate": true,
-      "oldImage": "Dead Space .webp"
+      "oldImage": "Dead Space .webp",
+      "gameplayLink": ""
     },
     {
       "_id": "68e08df69e798a708ef8c7e3",
