@@ -15171,28 +15171,31 @@
       "_id": "68e08df69e798a708ef8c7ef",
       "id": "avnkKslA",
       "name": "Echoes of Yi Samsara",
-      "image": "-2Qq5dNJIU.webp",
+      "image": "1798473020211-373ab617.webp",
       "format": 3,
       "language": "Multi-Idioma",
-      "genre": [
-        3,
-        7
-      ],
-      "size": "26.0 GB",
+      "genre": [],
+      "size": "26GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1S0ZqFTudV1pR3Utata-NTA",
-          "_id": "68e08df69e798a708ef8c7f0"
+          "_id": "6b32853d7170794850fcbc4b"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/F73ox3KyMP2k",
+          "_id": "6b32853d7170794850fcbc4c"
         }
       ],
       "emulatorId": 2,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:10.635Z",
-      "updatedAt": "2026-06-12T04:32:54.345Z",
+      "updatedAt": "2026-12-28T15:50:21.859Z",
       "isUpdate": true,
-      "oldImage": "-2Qq5dNJIU.webp"
+      "oldImage": "-2Qq5dNJIU.webp",
+      "gameplayLink": ""
     },
     {
       "_id": "68e08df69e798a708ef8c7c9",
