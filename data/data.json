@@ -15407,7 +15407,7 @@
     {
       "_id": "68e08df69e798a708ef8c7b3",
       "id": "SPq1xfFl",
-      "name": "Call Of Duty Modern Warfare 3 bunble",
+      "name": "Call Of Duty Modern Warfare 3",
       "image": "Call Of Duty Modern Warfare 3 bunble.webp",
       "format": 3,
       "language": "Multi-Idioma",
@@ -15421,15 +15421,21 @@
           "type": "terabox",
           "link": "https://1024terabox.com/s/1JGhDWOOWhEgdSoeqZv8erw",
           "_id": "68e08df69e798a708ef8c7b4"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/4Ab1PaXk",
+          "_id": "6b31cc927170794850fa3692"
         }
       ],
       "emulatorId": 2,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:10.635Z",
-      "updatedAt": "2026-06-12T04:32:54.345Z",
+      "updatedAt": "2026-12-28T02:42:26.454Z",
       "isUpdate": true,
-      "oldImage": "Call Of Duty Modern Warfare 3 bunble.webp"
+      "oldImage": "Call Of Duty Modern Warfare 3 bunble.webp",
+      "gameplayLink": ""
     },
     {
       "_id": "68e08df69e798a708ef8c7c1",
