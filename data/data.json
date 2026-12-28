@@ -21314,7 +21314,6 @@
       "isUpdate": true
     },
     {
-      "isUpdate": false,
       "_id": "68e08df79e798a708ef8c99b",
       "id": "DbQipVu-",
       "name": "Dark Souls III Deluxe Edition PC Full Español",
@@ -21344,9 +21343,10 @@
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:11.680Z",
-      "updatedAt": "2026-12-28T02:46:52.230Z",
+      "updatedAt": "2026-12-28T02:46:52.269Z",
       "oldImage": "_tYpe3HvzS.webp",
-      "gameplayLink": ""
+      "gameplayLink": "",
+      "isUpdate": true
     },
     {
       "_id": "68e08df79e798a708ef8c9ab",
