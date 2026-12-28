@@ -15545,29 +15545,35 @@
       "_id": "68e08df69e798a708ef8c7cd",
       "id": "Xs043bzC",
       "name": "Dead Space 2",
-      "image": "Dead Space 2.webp",
+      "image": "1798472128224-8bdd3a41.webp",
       "format": 3,
       "language": "Multi-Idioma",
       "genre": [
-        2,
-        14,
-        31
+        20,
+        21,
+        170
       ],
-      "size": "6.7 Gb",
+      "size": "6,7 GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1fPn_-rQKTIhGP9ev4E_Icw",
-          "_id": "68e08df69e798a708ef8c7ce"
+          "_id": "6b3281c27170794850fba6dd"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/YMPU0IGO3X63",
+          "_id": "6b3281c27170794850fba6de"
         }
       ],
       "emulatorId": 2,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:10.635Z",
-      "updatedAt": "2026-06-12T04:32:54.345Z",
+      "updatedAt": "2026-12-28T15:35:30.161Z",
       "isUpdate": true,
-      "oldImage": "Dead Space 2.webp"
+      "oldImage": "Dead Space 2.webp",
+      "gameplayLink": ""
     },
     {
       "_id": "68e08df69e798a708ef8c7d3",
