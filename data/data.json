@@ -14896,7 +14896,6 @@
       "oldImage": "Call Of Duty Modern Warfare Remastered.webp"
     },
     {
-      "isUpdate": false,
       "_id": "68e08df69e798a708ef8c7dd",
       "id": "nNRK-_PL",
       "name": "Devil May Cry HD Collection",
@@ -14926,9 +14925,10 @@
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:10.635Z",
-      "updatedAt": "2026-12-28T15:41:53.662Z",
+      "updatedAt": "2026-12-28T15:41:53.697Z",
       "oldImage": "Devil May Cry HD Collection .webp",
-      "gameplayLink": ""
+      "gameplayLink": "",
+      "isUpdate": true
     },
     {
       "_id": "68e08df69e798a708ef8c797",
