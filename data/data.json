@@ -21236,27 +21236,39 @@
       "_id": "68e08df79e798a708ef8c975",
       "id": "fFyfJlKf",
       "name": "FIFA 19",
-      "image": "8Xg6wQqTtX.webp",
+      "image": "1798474278626-5bf2f89e.webp",
       "format": 3,
       "language": "Multi-Idioma",
       "genre": [
         4,
+        19,
         6
       ],
-      "size": "35.7 Gb",
+      "size": "35,7GB",
       "downloadMethods": [
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/l83oH1Q",
+          "_id": "6b328a287170794850fda6ab"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/l83oH1Q",
+          "_id": "6b328a287170794850fda6ac"
+        },
         {
           "type": "Terabox",
           "link": "https://terabox.com/s/1oe0hN4IjygDvt4jZwKv0YQ",
-          "_id": "68e08df79e798a708ef8c976"
+          "_id": "6b328a287170794850fda6ad"
         }
       ],
       "emulatorId": 2,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:11.680Z",
-      "updatedAt": "2026-06-12T04:32:54.345Z",
-      "oldImage": "8Xg6wQqTtX.webp"
+      "updatedAt": "2026-12-28T16:11:20.519Z",
+      "oldImage": "8Xg6wQqTtX.webp",
+      "gameplayLink": ""
     },
     {
       "_id": "68e08df79e798a708ef8c99f",
