@@ -16293,30 +16293,36 @@
       "isUpdate": false,
       "_id": "68e08df69e798a708ef8c80f",
       "id": "czRaFfIW",
-      "name": "Geometry Dash ",
-      "image": "Geometry Dash .webp",
+      "name": "Geometry Dash",
+      "image": "1798474825898-06ee7a6d.webp",
       "format": 3,
       "language": "Multi-Idioma",
       "genre": [
         1,
-        86,
         100,
+        86,
         53
       ],
-      "size": "273.2 Mb",
+      "size": "273,2 MB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1nL7gSHLgBg-hbty_ndt6Zw",
-          "_id": "68e08df69e798a708ef8c810"
+          "_id": "6b328c4c7170794850fe304d"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/cwRi8uaRso",
+          "_id": "6b328c4c7170794850fe304e"
         }
       ],
       "emulatorId": 2,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:10.637Z",
-      "updatedAt": "2026-06-12T04:32:54.345Z",
-      "oldImage": "Geometry Dash .webp"
+      "updatedAt": "2026-12-28T16:20:28.017Z",
+      "oldImage": "Geometry Dash .webp",
+      "gameplayLink": ""
     },
     {
       "isUpdate": false,
