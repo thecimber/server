@@ -15437,29 +15437,36 @@
       "isUpdate": false,
       "_id": "68e08df69e798a708ef8c7f3",
       "id": "14Q0OTJT",
-      "name": "Escape the backrooms ",
-      "image": "Escape the backrooms .webp",
+      "name": "Escape the backrooms",
+      "image": "1798473152150-aeb4b6a1.webp",
       "format": 3,
       "language": "Multi-Idioma",
       "genre": [
-        14,
-        20,
-        31
+        31,
+        21,
+        17,
+        9
       ],
-      "size": "9.5 Gb",
+      "size": "9,50 GB",
       "downloadMethods": [
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/QTwlOcSlkXi",
+          "_id": "6b3285c17170794850fce332"
+        },
         {
           "type": "Terabox",
           "link": "https://1024terabox.com/s/1pYoxbt5Bi01NtKMSACBiAA",
-          "_id": "68e08df69e798a708ef8c7f4"
+          "_id": "6b3285c17170794850fce333"
         }
       ],
       "emulatorId": 2,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:10.635Z",
-      "updatedAt": "2026-06-12T04:32:54.345Z",
-      "oldImage": "Escape the backrooms .webp"
+      "updatedAt": "2026-12-28T15:52:33.921Z",
+      "oldImage": "Escape the backrooms .webp",
+      "gameplayLink": ""
     },
     {
       "_id": "68e08df69e798a708ef8c7b3",
