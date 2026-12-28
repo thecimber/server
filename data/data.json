@@ -22688,29 +22688,35 @@
       "_id": "68e08df79e798a708ef8c9e1",
       "id": "NYf5Q7Ld",
       "name": "DOOM 2016",
-      "image": "OOvlCqvgKg.webp",
+      "image": "1798472682693-bb2f10e3.webp",
       "format": 3,
       "language": "Multi-Idioma",
       "genre": [
         11,
-        31,
+        20,
         2
       ],
-      "size": "65.8 Gb",
+      "size": "65,8GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1_aS4bu9LXc4SeqK36PBcGA",
-          "_id": "68e08df79e798a708ef8c9e2"
+          "_id": "6b3283ec7170794850fc4e54"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/YDoQGR9",
+          "_id": "6b3283ec7170794850fc4e55"
         }
       ],
       "emulatorId": 2,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:11.689Z",
-      "updatedAt": "2026-06-12T04:32:54.345Z",
+      "updatedAt": "2026-12-28T15:44:44.773Z",
       "isUpdate": true,
-      "oldImage": "OOvlCqvgKg.webp"
+      "oldImage": "OOvlCqvgKg.webp",
+      "gameplayLink": ""
     },
     {
       "_id": "68e08df79e798a708ef8c9eb",
