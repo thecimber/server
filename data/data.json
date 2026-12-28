@@ -25488,28 +25488,34 @@
       "_id": "691c9d9b6336ec46e651c5df",
       "id": "ovoBUNbw",
       "name": "Fallout 2",
-      "image": "1763483034838-9bf33a28.webp",
+      "image": "1798473564427-3172ef38.webp",
       "format": 3,
       "language": "Multi-Idioma",
       "genre": [
-        16,
+        57,
         3
       ],
-      "size": "650 Mb",
+      "size": "650MB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1NXMc7_pIFO0ZxGVEzqdpsA",
-          "_id": "691c9d9b6336ec46e651c5e0"
+          "_id": "6b32875e7170794850fd1db9"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/X3AoewWbMtN",
+          "_id": "6b32875e7170794850fd1dba"
         }
       ],
       "emulatorId": 2,
       "captures": [],
       "createdAt": "2025-11-18T16:23:55.578Z",
-      "updatedAt": "2026-06-12T04:32:54.345Z",
+      "updatedAt": "2026-12-28T15:59:26.820Z",
       "__v": 0,
       "isUpdate": true,
-      "oldImage": "1763483034838-9bf33a28.webp"
+      "oldImage": "1763483034838-9bf33a28.webp",
+      "gameplayLink": ""
     },
     {
       "_id": "691c9e1b6336ec46e651db22",
