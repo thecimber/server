@@ -21318,29 +21318,35 @@
       "_id": "68e08df79e798a708ef8c99b",
       "id": "DbQipVu-",
       "name": "Dark Souls III Deluxe Edition PC Full Español",
-      "image": "_tYpe3HvzS.webp",
+      "image": "1798426010250-6d06e60f.webp",
       "format": 3,
       "language": "Multi-Idioma",
       "genre": [
-        10,
         16,
         37,
+        10,
         34
       ],
-      "size": "26.3 Gb",
+      "size": "26,3GB",
       "downloadMethods": [
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/7EE7UD",
+          "_id": "6b31cd9c7170794850fa632c"
+        },
         {
           "type": "Terabox",
           "link": "https://1024terabox.com/s/1bmLK5D_PzPJXhSITnsxGSg",
-          "_id": "68e08df79e798a708ef8c99c"
+          "_id": "6b31cd9c7170794850fa632d"
         }
       ],
       "emulatorId": 2,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:11.680Z",
-      "updatedAt": "2026-06-12T04:32:54.345Z",
-      "oldImage": "_tYpe3HvzS.webp"
+      "updatedAt": "2026-12-28T02:46:52.230Z",
+      "oldImage": "_tYpe3HvzS.webp",
+      "gameplayLink": ""
     },
     {
       "_id": "68e08df79e798a708ef8c9ab",
@@ -39410,4 +39416,4 @@
       "__v": 0
     }
   ]
-}}
+}
