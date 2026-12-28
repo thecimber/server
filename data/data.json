@@ -14380,29 +14380,35 @@
       "_id": "68e08df69e798a708ef8c7d7",
       "id": "a3hNal6i",
       "name": "Devil May Cry 3",
-      "image": "Devil May Cry 3.webp",
+      "image": "1798472398566-ff20e3d2.webp",
       "format": 3,
       "language": "Multi-Idioma",
       "genre": [
         2,
         27,
-        117,
-        3
+        3,
+        117
       ],
-      "size": "3.4 Gb",
+      "size": "3,4 GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/18nPvNCqKILizvIxi1UJP7A",
-          "_id": "68e08df69e798a708ef8c7d8"
+          "_id": "6b3282d07170794850fbed98"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/RtXV2rElhXvv",
+          "_id": "6b3282d07170794850fbed99"
         }
       ],
       "emulatorId": 2,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:10.635Z",
-      "updatedAt": "2026-06-12T04:32:54.345Z",
-      "oldImage": "Devil May Cry 3.webp"
+      "updatedAt": "2026-12-28T15:40:00.827Z",
+      "oldImage": "Devil May Cry 3.webp",
+      "gameplayLink": ""
     },
     {
       "isUpdate": false,
