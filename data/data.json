@@ -15213,33 +15213,39 @@
       "isUpdate": true
     },
     {
-      "isUpdate": false,
       "_id": "68e08df69e798a708ef8c7db",
       "id": "0pEIkPrt",
-      "name": "Devil May Cry 5 ",
-      "image": "Devil May Cry 5.webp",
+      "name": "Devil May Cry 5",
+      "image": "1798472478302-262e4397.webp",
       "format": 3,
       "language": "Multi-Idioma",
       "genre": [
         2,
-        3,
         27,
+        3,
         117
       ],
-      "size": "42.9 Gb",
+      "size": "42,9 GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1jXNfyZUadqaL0wmK_le3yQ",
-          "_id": "68e08df69e798a708ef8c7dc"
+          "_id": "6b3283207170794850fc1440"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/EH6embE",
+          "_id": "6b3283207170794850fc1441"
         }
       ],
       "emulatorId": 2,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:10.635Z",
-      "updatedAt": "2026-06-12T04:32:54.345Z",
-      "oldImage": "Devil May Cry 5.webp"
+      "updatedAt": "2026-12-28T15:41:20.428Z",
+      "oldImage": "Devil May Cry 5.webp",
+      "gameplayLink": "",
+      "isUpdate": true
     },
     {
       "isUpdate": false,
