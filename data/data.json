@@ -14290,14 +14290,20 @@
           "type": "terabox",
           "link": "https://1024terabox.com/s/115TQ9zbCCyoayvGf-buaJw",
           "_id": "68e08df59e798a708ef8c785"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/HliVMKV",
+          "_id": "6b31ce667170794850faafa7"
         }
       ],
       "emulatorId": 2,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:09.892Z",
-      "updatedAt": "2026-06-12T04:32:54.345Z",
-      "oldImage": "Assassins-Creed-Rogue.webp"
+      "updatedAt": "2026-12-28T02:50:14.756Z",
+      "oldImage": "Assassins-Creed-Rogue.webp",
+      "gameplayLink": ""
     },
     {
       "_id": "68e08df59e798a708ef8c792",
