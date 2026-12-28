@@ -21837,29 +21837,35 @@
       "_id": "68e08df79e798a708ef8c995",
       "id": "ooOzkmv8",
       "name": "Dark Souls: Prepare To Die Edition PC",
-      "image": "a_MnlN5lWC.webp",
+      "image": "1798426192226-0aae2e46.webp",
       "format": 3,
       "language": "Multi-Idioma",
       "genre": [
-        10,
         16,
         37,
+        10,
         34
       ],
-      "size": "3.8 Gb",
+      "size": "3,8GB",
       "downloadMethods": [
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/ug7KCi0s6iDx",
+          "_id": "6b31ce517170794850fa9627"
+        },
         {
           "type": "Terabox",
           "link": "https://1024terabox.com/s/18AyxWknf4jlqlF4PGOgAmA",
-          "_id": "68e08df79e798a708ef8c996"
+          "_id": "6b31ce517170794850fa9628"
         }
       ],
       "emulatorId": 2,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:11.680Z",
-      "updatedAt": "2026-06-12T04:32:54.345Z",
-      "oldImage": "a_MnlN5lWC.webp"
+      "updatedAt": "2026-12-28T02:49:53.764Z",
+      "oldImage": "a_MnlN5lWC.webp",
+      "gameplayLink": ""
     },
     {
       "_id": "68e08df79e798a708ef8c9b5",
