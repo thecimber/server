@@ -24674,31 +24674,38 @@
     {
       "_id": "68e08df89e798a708ef8ca98",
       "id": "Kz-eji9q",
-      "name": "Darksiders 2 Deathinitive edition ",
-      "image": "W2yybzypX6.webp",
+      "name": "Darksiders 2 Deathinitive edition",
+      "image": "1798426296350-a7ca8039.webp",
       "format": 3,
       "language": "Multi-Idioma",
       "genre": [
-        1,
-        7,
+        2,
+        3,
         9,
+        1,
         27
       ],
-      "size": "14,8 Gb",
+      "size": "14,8GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://terabox.com/s/12up7_-rKjBl18e2umjNDdQ",
-          "_id": "68e08df89e798a708ef8ca99"
+          "_id": "6b31ceba7170794850fae90e"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/YSZZcDKj",
+          "_id": "6b31ceba7170794850fae90f"
         }
       ],
       "emulatorId": 2,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:12.243Z",
-      "updatedAt": "2026-06-12T04:32:54.345Z",
+      "updatedAt": "2026-12-28T02:51:38.243Z",
       "isUpdate": true,
-      "oldImage": "W2yybzypX6.webp"
+      "oldImage": "W2yybzypX6.webp",
+      "gameplayLink": ""
     },
     {
       "_id": "68e08df89e798a708ef8ca7a",
