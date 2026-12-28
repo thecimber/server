@@ -14527,33 +14527,39 @@
       "oldImage": "Dragon Ball Z Kakarot [Ultima Actualización].webp"
     },
     {
-      "isUpdate": false,
       "_id": "68e08df69e798a708ef8c7d9",
       "id": "I4K1g9IG",
       "name": "Devil May Cry 4 Special Edition",
-      "image": "Devil May Cry 4 Special Edition.webp",
+      "image": "1798472438280-eb14aee0.webp",
       "format": 3,
       "language": "Multi-Idioma",
       "genre": [
         2,
-        3,
         27,
+        3,
         117
       ],
-      "size": "26.2 Mb",
+      "size": "26,2 GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1bE3XHoa9jwISIvdG92oVuQ",
-          "_id": "68e08df69e798a708ef8c7da"
+          "_id": "6b3282f87170794850fc00e9"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/OwspFPtcWq",
+          "_id": "6b3282f87170794850fc00ea"
         }
       ],
       "emulatorId": 2,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:10.635Z",
-      "updatedAt": "2026-06-12T04:32:54.345Z",
-      "oldImage": "Devil May Cry 4 Special Edition.webp"
+      "updatedAt": "2026-12-28T15:40:40.065Z",
+      "oldImage": "Devil May Cry 4 Special Edition.webp",
+      "gameplayLink": "",
+      "isUpdate": true
     },
     {
       "_id": "68e08df69e798a708ef8c7a1",
@@ -39494,4 +39500,4 @@
       "__v": 0
     }
   ]
-}
+}}
