@@ -16340,33 +16340,39 @@
       "oldImage": "Fnaf sister location.webp"
     },
     {
-      "isUpdate": false,
       "_id": "68e08df69e798a708ef8c807",
       "id": "aoh00268",
       "name": "Five Nights At Freddy's Into the Pit",
-      "image": "Five Nights At Freddy's Into the Pit.webp",
+      "image": "1798474424717-5c81c6af.webp",
       "format": 3,
       "language": "Multi-Idioma",
       "genre": [
-        3,
         31,
         21,
+        3,
         50
       ],
-      "size": "970.0 Mb",
+      "size": "970,MB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/14gM3T5rAJRO9dkXyZTwfeQ",
-          "_id": "68e08df69e798a708ef8c808"
+          "_id": "6b328aba7170794850fde194"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/47rkV",
+          "_id": "6b328aba7170794850fde195"
         }
       ],
       "emulatorId": 2,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:10.637Z",
-      "updatedAt": "2026-06-12T04:32:54.345Z",
-      "oldImage": "Five Nights At Freddy's Into the Pit.webp"
+      "updatedAt": "2026-12-28T16:13:46.696Z",
+      "oldImage": "Five Nights At Freddy's Into the Pit.webp",
+      "gameplayLink": "",
+      "isUpdate": true
     },
     {
       "_id": "68e08df69e798a708ef8c815",
