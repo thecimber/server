@@ -15668,28 +15668,31 @@
       "_id": "68e08df69e798a708ef8c7d5",
       "id": "FgNI4fN6",
       "name": "Definitely Not Fried Chicken",
-      "image": "Definitely Not Fried Chicken.webp",
+      "image": "1798472331212-c41a8453.webp",
       "format": 3,
       "language": "Multi-Idioma",
-      "genre": [
-        19,
-        40
-      ],
-      "size": "462 Mb",
+      "genre": [],
+      "size": "462MB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/18GR9KzE_QPSltc00WIisLg",
-          "_id": "68e08df69e798a708ef8c7d6"
+          "_id": "6b32828d7170794850fbda48"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/IcnBKrdR",
+          "_id": "6b32828d7170794850fbda49"
         }
       ],
       "emulatorId": 2,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:10.635Z",
-      "updatedAt": "2026-06-12T04:32:54.345Z",
+      "updatedAt": "2026-12-28T15:38:53.222Z",
       "isUpdate": true,
-      "oldImage": "Definitely Not Fried Chicken.webp"
+      "oldImage": "Definitely Not Fried Chicken.webp",
+      "gameplayLink": ""
     },
     {
       "_id": "68e08df69e798a708ef8c7c5",
