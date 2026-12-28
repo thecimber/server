@@ -26395,28 +26395,36 @@
       "_id": "69852b79d3b75b3e2ac3d1fd",
       "id": "nqbKSBPV",
       "name": "Dragon Ball Fighter Z (español latino)",
-      "image": "1770335096018-bd830025.webp",
+      "image": "1798472761918-e918bdcd.webp",
       "format": 3,
       "language": "Multi-Idioma",
       "genre": [
-        2,
-        47
+        22,
+        172,
+        10,
+        187
       ],
-      "size": "5 Gb",
+      "size": "5GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1KjCeJ9XpyjFVJDPF3RW7bA",
-          "_id": "69852b79d3b75b3e2ac3d1fe"
+          "_id": "6b32843b7170794850fc61b7"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/6GhvFH",
+          "_id": "6b32843b7170794850fc61b8"
         }
       ],
       "emulatorId": 2,
       "isUpdate": false,
       "captures": [],
       "createdAt": "2026-02-05T23:44:57.181Z",
-      "updatedAt": "2026-06-12T04:32:54.346Z",
+      "updatedAt": "2026-12-28T15:46:03.694Z",
       "__v": 0,
-      "oldImage": "1770335096018-bd830025.webp"
+      "oldImage": "1770335096018-bd830025.webp",
+      "gameplayLink": ""
     },
     {
       "_id": "69861d2fd3b75b3e2ac41272",
