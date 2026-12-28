@@ -14694,33 +14694,39 @@
       "oldImage": "Dungreed.webp"
     },
     {
-      "isUpdate": false,
       "_id": "68e08df69e798a708ef8c7d1",
       "id": "A2I3i89X",
       "name": "Deadpool",
-      "image": "Deadpool.webp",
+      "image": "1798472219823-0cdcc9b6.webp",
       "format": 3,
       "language": "Multi-Idioma",
       "genre": [
         2,
-        3,
         27,
+        3,
         54
       ],
-      "size": "6.0 Gb",
+      "size": "6 GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1l8RawxKYWMVsV2ZT3V9_rQ",
-          "_id": "68e08df69e798a708ef8c7d2"
+          "_id": "6b32821d7170794850fbba28"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/EdFBaTzq",
+          "_id": "6b32821d7170794850fbba29"
         }
       ],
       "emulatorId": 2,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:10.635Z",
-      "updatedAt": "2026-06-12T04:32:54.345Z",
-      "oldImage": "Deadpool.webp"
+      "updatedAt": "2026-12-28T15:37:01.828Z",
+      "oldImage": "Deadpool.webp",
+      "gameplayLink": "",
+      "isUpdate": true
     },
     {
       "_id": "68e08df69e798a708ef8c7ed",
@@ -39455,4 +39461,4 @@
       "__v": 0
     }
   ]
-}
+}}
