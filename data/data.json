@@ -21475,31 +21475,36 @@
     {
       "_id": "68e08df79e798a708ef8c9b1",
       "id": "Y_bGuiUo",
-      "name": "Far cry 2",
-      "image": "BWJG-WMpbH.webp",
+      "name": "Far Cry 2",
+      "image": "1798473863406-25595155.webp",
       "format": 3,
       "language": "Multi-Idioma",
       "genre": [
         2,
         11,
-        12,
-        3
+        12
       ],
-      "size": "2.5 Gb",
+      "size": "2,5GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1oU7EtnUNqM8HZd0dnp3U6w",
-          "_id": "68e08df79e798a708ef8c9b2"
+          "_id": "6b3288897170794850fd585e"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/exZ3Y6TO",
+          "_id": "6b3288897170794850fd585f"
         }
       ],
       "emulatorId": 2,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:11.680Z",
-      "updatedAt": "2026-06-12T04:32:54.345Z",
+      "updatedAt": "2026-12-28T16:04:25.470Z",
       "isUpdate": true,
-      "oldImage": "BWJG-WMpbH.webp"
+      "oldImage": "BWJG-WMpbH.webp",
+      "gameplayLink": ""
     },
     {
       "_id": "68e08df79e798a708ef8c98d",
