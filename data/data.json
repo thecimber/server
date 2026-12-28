@@ -14899,30 +14899,36 @@
       "isUpdate": false,
       "_id": "68e08df69e798a708ef8c7dd",
       "id": "nNRK-_PL",
-      "name": "Devil May Cry HD Collection ",
-      "image": "Devil May Cry HD Collection .webp",
+      "name": "Devil May Cry HD Collection",
+      "image": "1798472511849-20e94b2c.webp",
       "format": 3,
       "language": "Multi-Idioma",
       "genre": [
         2,
-        3,
         27,
+        3,
         117
       ],
-      "size": "11.8 Gb",
+      "size": "11,8 GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1fstU0IzX9PnqTyQJjAmASw",
-          "_id": "68e08df69e798a708ef8c7de"
+          "_id": "6b3283417170794850fc2797"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/QuTnKo1gO892",
+          "_id": "6b3283417170794850fc2798"
         }
       ],
       "emulatorId": 2,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:10.635Z",
-      "updatedAt": "2026-06-12T04:32:54.345Z",
-      "oldImage": "Devil May Cry HD Collection .webp"
+      "updatedAt": "2026-12-28T15:41:53.662Z",
+      "oldImage": "Devil May Cry HD Collection .webp",
+      "gameplayLink": ""
     },
     {
       "_id": "68e08df69e798a708ef8c797",
@@ -39506,4 +39512,4 @@
       "__v": 0
     }
   ]
-}}
+}
