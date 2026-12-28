@@ -21965,28 +21965,34 @@
       "_id": "68e08df79e798a708ef8c9b5",
       "id": "qJ9_FHO7",
       "name": "Far Cry 4",
-      "image": "1781394857569-973fda21.webp",
+      "image": "1798473911936-17c86f30.webp",
       "format": 3,
       "language": "Multi-Idioma",
       "genre": [
         2,
         3,
-        11,
-        12
+        35,
+        12,
+        11
       ],
       "size": "25GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/17SOUFTlTSXYY5Pi4IxWLww",
-          "_id": "6a2dedab14dabecb3ecff8d9"
+          "_id": "6b3288b97170794850fd6bf0"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/L4CvWuM7ee",
+          "_id": "6b3288b97170794850fd6bf1"
         }
       ],
       "emulatorId": 2,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:11.680Z",
-      "updatedAt": "2026-06-13T23:54:19.123Z",
+      "updatedAt": "2026-12-28T16:05:13.598Z",
       "isUpdate": true,
       "oldImage": "GZ_ofbyeMq.webp",
       "gameplayLink": ""
