@@ -16009,29 +16009,31 @@
       "_id": "68e08df69e798a708ef8c7fb",
       "id": "Tmz_dDWs",
       "name": "Fallout 3",
-      "image": "Fallout 3.webp",
+      "image": "1798473600446-602476a6.webp",
       "format": 3,
       "language": "Multi-Idioma",
-      "genre": [
-        12,
-        16,
-        41
-      ],
-      "size": "7.0 Gb",
+      "genre": [],
+      "size": "7,0 GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1vJ5kSnylMeA0iI-O2WE2tg",
-          "_id": "68e08df69e798a708ef8c7fc"
+          "_id": "6b3287827170794850fd313d"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/mQJzSKgKjc9",
+          "_id": "6b3287827170794850fd313e"
         }
       ],
       "emulatorId": 2,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:10.637Z",
-      "updatedAt": "2026-06-12T04:32:54.345Z",
+      "updatedAt": "2026-12-28T16:00:02.447Z",
       "isUpdate": true,
-      "oldImage": "Fallout 3.webp"
+      "oldImage": "Fallout 3.webp",
+      "gameplayLink": ""
     },
     {
       "isUpdate": false,
