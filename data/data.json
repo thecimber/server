@@ -35345,7 +35345,7 @@
       "_id": "6a51bf1714dabecb3ed2ee65",
       "id": "wwGvlCg_",
       "name": "Dead Rising 2",
-      "image": "1783742229926-bea52b66.webp",
+      "image": "1798426603826-4d65dc5c.webp",
       "gameplayLink": "",
       "format": 3,
       "language": "Multi-Idioma",
@@ -35359,14 +35359,19 @@
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1b-OdwfVHyggPoEfeEJLwYQ",
-          "_id": "6a51bf1714dabecb3ed2ee66"
+          "_id": "6b31cfed7170794850fb55e6"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/AlWW",
+          "_id": "6b31cfed7170794850fb55e7"
         }
       ],
       "emulatorId": 2,
       "isUpdate": false,
       "captures": [],
       "createdAt": "2026-07-11T03:57:11.478Z",
-      "updatedAt": "2026-07-11T03:57:11.478Z",
+      "updatedAt": "2026-12-28T02:56:45.575Z",
       "__v": 0
     },
     {
@@ -39461,4 +39466,4 @@
       "__v": 0
     }
   ]
-}}
+}
