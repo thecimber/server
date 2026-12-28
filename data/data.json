@@ -16077,28 +16077,31 @@
       "_id": "68e08df69e798a708ef8c80d",
       "id": "58M9JL8I",
       "name": "From Glory To Goo",
-      "image": "From Glory To Goo.webp",
+      "image": "1798474640767-0ed5210e.webp",
       "format": 3,
       "language": "Multi-Idioma",
-      "genre": [
-        28,
-        39
-      ],
-      "size": "197 Mb",
+      "genre": [],
+      "size": "197MB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1MDZjgaEKIY0KWVbw43KEuA",
-          "_id": "68e08df69e798a708ef8c80e"
+          "_id": "6b328b927170794850fe1c98"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/eX206t",
+          "_id": "6b328b927170794850fe1c99"
         }
       ],
       "emulatorId": 2,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:10.637Z",
-      "updatedAt": "2026-06-12T04:32:54.345Z",
+      "updatedAt": "2026-12-28T16:17:22.551Z",
       "isUpdate": true,
-      "oldImage": "From Glory To Goo.webp"
+      "oldImage": "From Glory To Goo.webp",
+      "gameplayLink": ""
     },
     {
       "isUpdate": false,
