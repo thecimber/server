@@ -14682,28 +14682,31 @@
       "_id": "68e08df69e798a708ef8c7eb",
       "id": "yPlZmPi1",
       "name": "Dungreed",
-      "image": "Dungreed.webp",
+      "image": "1798472864382-61fcbb30.webp",
       "format": 3,
       "language": "Multi-Idioma",
-      "genre": [
-        16,
-        36
-      ],
-      "size": "236 Mb",
+      "genre": [],
+      "size": "236MB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/11_7DeS4RcsoSMCHlSFaovA",
-          "_id": "68e08df69e798a708ef8c7ec"
+          "_id": "6b3284a27170794850fc8204"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/AUMJ1EZL",
+          "_id": "6b3284a27170794850fc8205"
         }
       ],
       "emulatorId": 2,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:10.635Z",
-      "updatedAt": "2026-06-12T04:32:54.345Z",
+      "updatedAt": "2026-12-28T15:47:46.360Z",
       "isUpdate": true,
-      "oldImage": "Dungreed.webp"
+      "oldImage": "Dungreed.webp",
+      "gameplayLink": ""
     },
     {
       "_id": "68e08df69e798a708ef8c7d1",
