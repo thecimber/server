@@ -16290,7 +16290,6 @@
       "gameplayLink": ""
     },
     {
-      "isUpdate": false,
       "_id": "68e08df69e798a708ef8c80f",
       "id": "czRaFfIW",
       "name": "Geometry Dash",
@@ -16320,9 +16319,10 @@
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:10.637Z",
-      "updatedAt": "2026-12-28T16:20:28.017Z",
+      "updatedAt": "2026-12-28T16:20:28.078Z",
       "oldImage": "Geometry Dash .webp",
-      "gameplayLink": ""
+      "gameplayLink": "",
+      "isUpdate": true
     },
     {
       "isUpdate": false,
