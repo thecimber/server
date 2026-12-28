@@ -35270,7 +35270,7 @@
       "_id": "6a4fcf2314dabecb3ed29feb",
       "id": "ZL0hDI54",
       "name": "Dying Light Good Night",
-      "image": "1783615265672-018aa924.webp",
+      "image": "1798472955015-227dc182.webp",
       "gameplayLink": "",
       "format": 3,
       "language": "Multi-Idioma",
@@ -35279,21 +35279,28 @@
         15,
         21,
         10,
-        5
+        5,
+        17,
+        48
       ],
       "size": "26,3 GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1s-yYPqW4_xJfgtoqpqxBzA",
-          "_id": "6a4fcf2314dabecb3ed29fec"
+          "_id": "6b3284fc7170794850fca8d9"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/Vy93",
+          "_id": "6b3284fc7170794850fca8da"
         }
       ],
       "emulatorId": 2,
       "isUpdate": false,
       "captures": [],
       "createdAt": "2026-07-09T16:41:07.494Z",
-      "updatedAt": "2026-07-09T16:41:07.494Z",
+      "updatedAt": "2026-12-28T15:49:16.859Z",
       "__v": 0
     },
     {
