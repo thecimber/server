@@ -15434,7 +15434,6 @@
       "isUpdate": true
     },
     {
-      "isUpdate": false,
       "_id": "68e08df69e798a708ef8c7f3",
       "id": "14Q0OTJT",
       "name": "Escape the backrooms",
@@ -15464,9 +15463,10 @@
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:10.635Z",
-      "updatedAt": "2026-12-28T15:52:33.921Z",
+      "updatedAt": "2026-12-28T15:52:33.956Z",
       "oldImage": "Escape the backrooms .webp",
-      "gameplayLink": ""
+      "gameplayLink": "",
+      "isUpdate": true
     },
     {
       "_id": "68e08df69e798a708ef8c7b3",
