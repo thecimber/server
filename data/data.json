@@ -21833,7 +21833,6 @@
       "gameplayLink": ""
     },
     {
-      "isUpdate": false,
       "_id": "68e08df79e798a708ef8c995",
       "id": "ooOzkmv8",
       "name": "Dark Souls: Prepare To Die Edition PC",
@@ -21863,9 +21862,10 @@
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:11.680Z",
-      "updatedAt": "2026-12-28T02:49:53.764Z",
+      "updatedAt": "2026-12-28T02:49:53.799Z",
       "oldImage": "a_MnlN5lWC.webp",
-      "gameplayLink": ""
+      "gameplayLink": "",
+      "isUpdate": true
     },
     {
       "_id": "68e08df79e798a708ef8c9b5",
