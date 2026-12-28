@@ -15157,32 +15157,36 @@
       "oldImage": "-2Qq5dNJIU.webp"
     },
     {
-      "isUpdate": false,
       "_id": "68e08df69e798a708ef8c7c9",
       "id": "qu2y1ejx",
-      "name": "Dead Rising ",
-      "image": "Dead Rising.webp",
+      "name": "Dead Rising",
+      "image": "1798426565108-91d0a973.webp",
       "format": 3,
       "language": "Multi-Idioma",
       "genre": [
-        2,
-        14,
-        21
+        48
       ],
-      "size": "8.0 Gb",
+      "size": "8GB",
       "downloadMethods": [
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/EIi3loRkO3",
+          "_id": "6b31cfc67170794850fb42aa"
+        },
         {
           "type": "Terabox",
           "link": "https://1024terabox.com/s/1bCXYi6xYqGb9t7GJPkEUTg",
-          "_id": "68e08df69e798a708ef8c7ca"
+          "_id": "6b31cfc67170794850fb42ab"
         }
       ],
       "emulatorId": 2,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:10.635Z",
-      "updatedAt": "2026-06-12T04:32:54.345Z",
-      "oldImage": "Dead Rising.webp"
+      "updatedAt": "2026-12-28T02:56:06.762Z",
+      "oldImage": "Dead Rising.webp",
+      "gameplayLink": "",
+      "isUpdate": true
     },
     {
       "isUpdate": false,
@@ -39457,4 +39461,4 @@
       "__v": 0
     }
   ]
-}
+}}
