@@ -24912,30 +24912,37 @@
     {
       "_id": "68e08df89e798a708ef8ca96",
       "id": "VsvfU9db",
-      "name": "Darksiders Warmastered Edition ",
-      "image": "TxBlBdVIVm.webp",
+      "name": "Darksiders Warmastered Edition",
+      "image": "1798426381345-14b8a487.webp",
       "format": 3,
       "language": "Multi-Idioma",
       "genre": [
-        7,
+        2,
+        3,
         27,
         9
       ],
-      "size": "23,5 Gb",
+      "size": "23,5GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1nyY3N1UR2zOZBW6ltrRgpg",
-          "_id": "68e08df89e798a708ef8ca97"
+          "_id": "6b31cf0f7170794850fb0f73"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/O2Bbr0N",
+          "_id": "6b31cf0f7170794850fb0f74"
         }
       ],
       "emulatorId": 2,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:12.243Z",
-      "updatedAt": "2026-06-12T04:32:54.345Z",
+      "updatedAt": "2026-12-28T02:53:03.146Z",
       "isUpdate": true,
-      "oldImage": "TxBlBdVIVm.webp"
+      "oldImage": "TxBlBdVIVm.webp",
+      "gameplayLink": ""
     },
     {
       "_id": "68e08df89e798a708ef8ca9a",
