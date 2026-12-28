@@ -31374,29 +31374,35 @@
     {
       "_id": "6a107c78ac4186cff414f70d",
       "id": "fzdE7qSj",
-      "name": "Forza Horizon 6 ",
-      "image": "1779465333717-823f7105.webp",
+      "name": "Forza Horizon 6",
+      "image": "1798474537630-ac1ffa4a.webp",
       "format": 3,
       "language": "Multi-Idioma",
       "genre": [
-        42,
+        13,
         12
       ],
-      "size": "136 Gb",
+      "size": "136GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1cDhLWZmZYKLEK8-okVO3QA",
-          "_id": "6a107c78ac4186cff414f70e"
+          "_id": "6b328b2b7170794850fdf53f"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/o1Nt",
+          "_id": "6b328b2b7170794850fdf540"
         }
       ],
       "emulatorId": 2,
       "isUpdate": false,
       "captures": [],
       "createdAt": "2026-05-22T15:55:36.125Z",
-      "updatedAt": "2026-06-12T04:32:54.346Z",
+      "updatedAt": "2026-12-28T16:15:39.705Z",
       "__v": 0,
-      "oldImage": "1779465333717-823f7105"
+      "oldImage": "1779465333717-823f7105",
+      "gameplayLink": ""
     },
     {
       "_id": "6a108b79ac4186cff41508af",
@@ -39665,4 +39671,4 @@
       "__v": 0
     }
   ]
-}}
+}
