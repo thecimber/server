@@ -18866,28 +18866,35 @@
       "_id": "68e08df79e798a708ef8c8ba",
       "id": "5fJxMl-g",
       "name": "Resident Evil 6",
-      "image": "Resident Evil 6.webp",
+      "image": "1798587884425-1979f60c.webp",
       "format": 3,
       "language": "Multi-Idioma",
       "genre": [
         2,
-        14,
-        17
+        21,
+        170,
+        48
       ],
-      "size": "17.2 Gb",
+      "size": "17,2 GB",
       "downloadMethods": [
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/XCd2",
+          "_id": "6b3445ee71707948500d6538"
+        },
         {
           "type": "Terabox",
           "link": "https://1024terabox.com/s/1Mrz7sDSP63aF-xtlj1xV3g",
-          "_id": "68e08df79e798a708ef8c8bb"
+          "_id": "6b3445ee71707948500d6539"
         }
       ],
       "emulatorId": 2,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:11.293Z",
-      "updatedAt": "2026-06-12T04:32:54.345Z",
-      "oldImage": "Resident Evil 6.webp"
+      "updatedAt": "2026-12-29T23:44:46.118Z",
+      "oldImage": "Resident Evil 6.webp",
+      "gameplayLink": ""
     },
     {
       "_id": "68e08df79e798a708ef8c896",
