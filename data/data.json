@@ -17848,30 +17848,36 @@
       "_id": "68e08df79e798a708ef8c8a2",
       "id": "SIVOhqb2",
       "name": "Promise Mascot Agency",
-      "image": "Promise Mascot Agency.webp",
+      "image": "1798587111094-47c5e2e0.webp",
       "format": 3,
       "language": "Multi-Idioma",
       "genre": [
-        22,
-        40,
+        3,
         19,
+        51,
         12
       ],
-      "size": "5.5 Gb",
+      "size": "5,5GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1wVMBI0dA6JIXfVMr_OTEzA",
-          "_id": "68e08df79e798a708ef8c8a3"
+          "_id": "6b3442e871707948500bfac7"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/xlvi1GkjmmE",
+          "_id": "6b3442e871707948500bfac8"
         }
       ],
       "emulatorId": 2,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:11.293Z",
-      "updatedAt": "2026-06-12T04:32:54.345Z",
+      "updatedAt": "2026-12-29T23:31:52.759Z",
       "oldImage": "Promise Mascot Agency.webp",
-      "isUpdate": true
+      "isUpdate": true,
+      "gameplayLink": ""
     },
     {
       "_id": "68e08df79e798a708ef8c8aa",
