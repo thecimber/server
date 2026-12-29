@@ -37627,6 +37627,33 @@
       "__v": 0
     },
     {
+      "_id": "6b32fe157170794850febb7f",
+      "id": "mdck2Qpk",
+      "name": "Grand Theft Auto San Andreas The Definitive Edition (Gta)",
+      "image": "1798503955531-dab2fabe.webp",
+      "gameplayLink": "",
+      "format": 3,
+      "language": "Multi-Idioma",
+      "genre": [
+        7,
+        12
+      ],
+      "size": "3GB",
+      "downloadMethods": [
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/ovscpqJaQza",
+          "_id": "6b32fe157170794850febb80"
+        }
+      ],
+      "emulatorId": 2,
+      "isUpdate": false,
+      "captures": [],
+      "createdAt": "2026-12-29T00:25:57.133Z",
+      "updatedAt": "2026-12-29T00:25:57.133Z",
+      "__v": 0
+    },
+    {
       "_id": "6b2eb5ef2a191d23577b9608",
       "id": "i5PlnMIA",
       "name": "Drunken Goddess reflux (APK PORT)",
