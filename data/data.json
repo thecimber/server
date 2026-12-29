@@ -17754,29 +17754,35 @@
       "_id": "68e08df79e798a708ef8c89e",
       "id": "CrW9J-QP",
       "name": "Project Hospital",
-      "image": "jFimIa2UgD.webp",
+      "image": "1798587017596-d5ab9f57.webp",
       "format": 3,
       "language": "Multi-Idioma",
       "genre": [
-        40,
         19,
+        51,
         28
       ],
-      "size": "213 Mb",
+      "size": "213MB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/14pi-Bo0lluGHQjy-9sjbZQ",
-          "_id": "68e08df79e798a708ef8c89f"
+          "_id": "6b34428b71707948500bd6c5"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/a9Dn69lO",
+          "_id": "6b34428b71707948500bd6c6"
         }
       ],
       "emulatorId": 2,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:11.293Z",
-      "updatedAt": "2026-06-12T04:32:54.345Z",
+      "updatedAt": "2026-12-29T23:30:19.275Z",
       "oldImage": "jFimIa2UgD.webp",
-      "isUpdate": true
+      "isUpdate": true,
+      "gameplayLink": ""
     },
     {
       "isUpdate": false,
