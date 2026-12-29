@@ -18038,8 +18038,8 @@
       "isUpdate": false,
       "_id": "68e08df79e798a708ef8c882",
       "id": "YcpJhg-Z",
-      "name": "Need For Speed Shift ",
-      "image": "Need For Speed Shift .webp",
+      "name": "Need For Speed Shift",
+      "image": "1798515636044-1e258bff.webp",
       "format": 3,
       "language": "Multi-Idioma",
       "genre": [
@@ -18048,20 +18048,26 @@
         86,
         12
       ],
-      "size": "5.3 Gb",
+      "size": "5,3 GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1jFipCsNTZcgMnDtAqCPaZQ",
-          "_id": "68e08df79e798a708ef8c883"
+          "_id": "6b332bb571707948500559d8"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/xQUEzFQWOi",
+          "_id": "6b332bb571707948500559d9"
         }
       ],
       "emulatorId": 2,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:11.293Z",
-      "updatedAt": "2026-06-12T04:32:54.345Z",
-      "oldImage": "Need For Speed Shift .webp"
+      "updatedAt": "2026-12-29T03:40:37.701Z",
+      "oldImage": "Need For Speed Shift .webp",
+      "gameplayLink": ""
     },
     {
       "isUpdate": false,
