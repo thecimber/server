@@ -25423,28 +25423,35 @@
       "_id": "68e08df89e798a708ef8caa2",
       "id": "HfgSrewpd",
       "name": "Hollow Knight SILKSONG",
-      "image": "hol34221423.webp",
+      "image": "1798505227594-ab853db8.webp",
       "format": 3,
       "language": "Multi-Idioma",
       "genre": [
         1,
         2,
+        3,
         9
       ],
-      "size": "1.9 Gb",
+      "size": "1,9GB",
       "downloadMethods": [
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/0DmcQtBc",
+          "_id": "6b33030d7170794850001466"
+        },
         {
           "type": "Terabox",
           "link": "https://terabox.com/s/1EZOSJFrJC7jM0cq_9Mm-9Q",
-          "_id": "68e08df89e798a708ef8caa3"
+          "_id": "6b33030d7170794850001467"
         }
       ],
       "emulatorId": 2,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-08T03:01:12.243Z",
-      "updatedAt": "2026-06-12T04:32:54.345Z",
-      "oldImage": "hol34221423.webp"
+      "updatedAt": "2026-12-29T00:47:09.577Z",
+      "oldImage": "hol34221423.webp",
+      "gameplayLink": ""
     },
     {
       "isUpdate": false,
