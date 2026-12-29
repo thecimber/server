@@ -19339,24 +19339,23 @@
       "isUpdate": true
     },
     {
-      "isUpdate": false,
-      "_id": "68e08df79e798a708ef8c8e2",
-      "id": "KLeQOzJI",
-      "name": "Silent Hill 2",
-      "image": "Silent Hill 2.webp",
+      "_id": "68e08df79e798a708ef8c8dc",
+      "id": "0Fw1oanr",
+      "name": "Sengoku Dynasty ",
+      "image": "Sengoku Dynasty.webp",
       "format": 3,
       "language": "Multi-Idioma",
       "genre": [
-        14,
-        20,
-        31
+        12,
+        19,
+        21
       ],
-      "size": "6.2 Gb",
+      "size": "11.5 Gb",
       "downloadMethods": [
         {
-          "type": "Terabox",
-          "link": "https://1024terabox.com/s/1p_T_XikQX8-T3S1IPbEsHQ",
-          "_id": "68e08df79e798a708ef8c8e3"
+          "type": "terabox",
+          "link": "https://1024terabox.com/s/1gM7YIvV_q_svMUoFwOBo-A",
+          "_id": "68e08df79e798a708ef8c8dd"
         }
       ],
       "emulatorId": 2,
@@ -19364,7 +19363,8 @@
       "__v": 0,
       "createdAt": "2025-10-04T03:01:11.296Z",
       "updatedAt": "2026-06-12T04:32:54.345Z",
-      "oldImage": "Silent Hill 2.webp"
+      "oldImage": "Sengoku Dynasty.webp",
+      "isUpdate": true
     },
     {
       "_id": "68e08df79e798a708ef8c926",
@@ -20091,23 +20091,24 @@
       "oldImage": "That's not my neighbor .webp"
     },
     {
-      "_id": "68e08df79e798a708ef8c8dc",
-      "id": "0Fw1oanr",
-      "name": "Sengoku Dynasty ",
-      "image": "Sengoku Dynasty.webp",
+      "isUpdate": false,
+      "_id": "68e08df79e798a708ef8c8e2",
+      "id": "KLeQOzJI",
+      "name": "Silent Hill 2",
+      "image": "Silent Hill 2.webp",
       "format": 3,
       "language": "Multi-Idioma",
       "genre": [
-        12,
-        19,
-        21
+        14,
+        20,
+        31
       ],
-      "size": "11.5 Gb",
+      "size": "6.2 Gb",
       "downloadMethods": [
         {
-          "type": "terabox",
-          "link": "https://1024terabox.com/s/1gM7YIvV_q_svMUoFwOBo-A",
-          "_id": "68e08df79e798a708ef8c8dd"
+          "type": "Terabox",
+          "link": "https://1024terabox.com/s/1p_T_XikQX8-T3S1IPbEsHQ",
+          "_id": "68e08df79e798a708ef8c8e3"
         }
       ],
       "emulatorId": 2,
@@ -20115,8 +20116,7 @@
       "__v": 0,
       "createdAt": "2025-10-04T03:01:11.296Z",
       "updatedAt": "2026-06-12T04:32:54.345Z",
-      "oldImage": "Sengoku Dynasty.webp",
-      "isUpdate": true
+      "oldImage": "Silent Hill 2.webp"
     },
     {
       "_id": "68e08df79e798a708ef8c918",
@@ -26525,34 +26525,6 @@
       "isUpdate": true,
       "oldImage": "1767922805214-11610287.webp",
       "gameplayLink": ""
-    },
-    {
-      "_id": "696523f0bfae0fe5e82aba8d",
-      "id": "CZ7X_w1y",
-      "name": "God Of War 2018 LITE",
-      "image": "1768236015501-5de33d48.webp",
-      "format": 3,
-      "language": "Multi-Idioma",
-      "genre": [
-        2,
-        12,
-        3
-      ],
-      "size": "13 GB",
-      "downloadMethods": [
-        {
-          "type": "terabox",
-          "link": "https://1024terabox.com/s/1Yif6Sy9YSfvZWMn95CxdKQ",
-          "_id": "696523f0bfae0fe5e82aba8e"
-        }
-      ],
-      "emulatorId": 2,
-      "captures": [],
-      "createdAt": "2026-01-12T16:40:16.383Z",
-      "updatedAt": "2026-06-12T04:32:54.346Z",
-      "__v": 0,
-      "isUpdate": true,
-      "oldImage": "1768236015501-5de33d48.webp"
     },
     {
       "_id": "6966c47ebfae0fe5e82b5a75",
