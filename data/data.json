@@ -17963,29 +17963,35 @@
       "_id": "68e08df79e798a708ef8c89c",
       "id": "oYBjrkpI",
       "name": "Post Trauma",
-      "image": "KiywKuVlif.webp",
+      "image": "1798586973228-ff4ad7c7.webp",
       "format": 3,
-      "language": "ULTI-IDIOMA",
+      "language": "Multi-Idioma",
       "genre": [
         14,
-        20,
-        31
+        170,
+        75
       ],
-      "size": "10.0 Gb",
+      "size": "10GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1RGj7VjEGYJTbz575FZ9gzw",
-          "_id": "68e08df79e798a708ef8c89d"
+          "_id": "6b34425e71707948500bc131"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/IDCNZI41qI",
+          "_id": "6b34425e71707948500bc132"
         }
       ],
       "emulatorId": 2,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:11.293Z",
-      "updatedAt": "2026-06-12T04:32:54.345Z",
+      "updatedAt": "2026-12-29T23:29:34.874Z",
       "oldImage": "KiywKuVlif.webp",
-      "isUpdate": true
+      "isUpdate": true,
+      "gameplayLink": ""
     },
     {
       "_id": "68e08df79e798a708ef8c8ac",
