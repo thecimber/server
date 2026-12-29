@@ -18862,7 +18862,6 @@
       "isUpdate": true
     },
     {
-      "isUpdate": false,
       "_id": "68e08df79e798a708ef8c8ba",
       "id": "5fJxMl-g",
       "name": "Resident Evil 6",
@@ -18892,9 +18891,10 @@
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:11.293Z",
-      "updatedAt": "2026-12-29T23:44:46.118Z",
+      "updatedAt": "2026-12-29T23:44:46.159Z",
       "oldImage": "Resident Evil 6.webp",
-      "gameplayLink": ""
+      "gameplayLink": "",
+      "isUpdate": true
     },
     {
       "_id": "68e08df79e798a708ef8c896",
