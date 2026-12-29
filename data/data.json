@@ -22224,30 +22224,36 @@
       "_id": "68e08df79e798a708ef8c9d3",
       "id": "CsIJZJVZ",
       "name": "LEGO Indiana Jones 2: The Adventure Continues",
-      "image": "ToOEmsMeLm.webp",
+      "image": "1798506784469-c044dae2.webp",
       "format": 3,
       "language": "Multi-Idioma",
       "genre": [
-        1,
         2,
         3,
+        1,
         44
       ],
-      "size": "4.4 Gb",
+      "size": "4,4GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1SdEwRuQRFcTJdnd4MXMaKQ",
-          "_id": "68e08df79e798a708ef8c9d4"
+          "_id": "6b330922717079485001c2e9"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/JpnYzhaCXR",
+          "_id": "6b330922717079485001c2ea"
         }
       ],
       "emulatorId": 2,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:11.688Z",
-      "updatedAt": "2026-06-12T04:32:54.345Z",
+      "updatedAt": "2026-12-29T01:13:06.080Z",
       "isUpdate": true,
-      "oldImage": "ToOEmsMeLm.webp"
+      "oldImage": "ToOEmsMeLm.webp",
+      "gameplayLink": ""
     },
     {
       "_id": "68e08df79e798a708ef8c9cb",
