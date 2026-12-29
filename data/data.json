@@ -38449,6 +38449,40 @@
       "__v": 0
     },
     {
+      "_id": "6b3442c371707948500bec5d",
+      "id": "eDTA-0TN",
+      "name": "Project Zomboid v42.4.1",
+      "image": "1798587073365-f6db5562.webp",
+      "gameplayLink": "",
+      "format": 3,
+      "language": "Multi-Idioma",
+      "genre": [
+        21,
+        19,
+        12,
+        48
+      ],
+      "size": "5,8 GB",
+      "downloadMethods": [
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/2iSnmjYbw",
+          "_id": "6b3442c371707948500bec5e"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/2iSnmjYbw",
+          "_id": "6b3442c371707948500bec5f"
+        }
+      ],
+      "emulatorId": 2,
+      "isUpdate": false,
+      "captures": [],
+      "createdAt": "2026-12-29T23:31:15.064Z",
+      "updatedAt": "2026-12-29T23:31:15.064Z",
+      "__v": 0
+    },
+    {
       "_id": "6b2eb5ef2a191d23577b9608",
       "id": "i5PlnMIA",
       "name": "Drunken Goddess reflux (APK PORT)",
