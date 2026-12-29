@@ -31830,12 +31830,13 @@
       "_id": "69e2ec8c60af684b008bbbe4",
       "id": "ZKnOP6dV",
       "name": "Resident Evil 4 Remake",
-      "image": "1798587784825-0d83ddcc.webp",
+      "image": "1798588207302-7378a0c8.webp",
       "format": 3,
       "language": "Multi-Idioma",
       "genre": [
-        2,
+        31,
         21,
+        2,
         75,
         48
       ],
@@ -31844,19 +31845,19 @@
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1HYW69x0aHkQxTAT8orqRcg",
-          "_id": "6b34458a71707948500d397d"
+          "_id": "6b34473171707948500da6fc"
         },
         {
           "type": "cutty",
-          "link": "https://cuty.io/qyqEHyyYW",
-          "_id": "6b34458a71707948500d397e"
+          "link": "https://cuty.io/6z9dqwh8i",
+          "_id": "6b34473171707948500da6fd"
         }
       ],
       "emulatorId": 2,
       "isUpdate": true,
       "captures": [],
       "createdAt": "2026-04-18T02:29:32.728Z",
-      "updatedAt": "2026-12-29T23:43:06.792Z",
+      "updatedAt": "2026-12-29T23:50:09.041Z",
       "__v": 0,
       "oldImage": "1776479751177-e2f124bc.jpg",
       "gameplayLink": ""
