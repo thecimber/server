@@ -28852,29 +28852,41 @@
     {
       "_id": "69b1c74fdc8e591e5cb96032",
       "id": "uti56ENk",
-      "name": "Pes 2013 Pro Evolution Soccer ",
-      "image": "1773258573970-5a6aa465.webp",
+      "name": "Pes 2013 Pro Evolution Soccer",
+      "image": "1798586419319-f704b293.webp",
       "format": 3,
       "language": "Multi-Idioma",
       "genre": [
         4,
-        6
+        6,
+        19
       ],
-      "size": "5 Gb",
+      "size": "5GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/178jyMDlWvHGrzhe0YFdZ1g",
-          "_id": "69b1c74fdc8e591e5cb96033"
+          "_id": "6b34403671707948500b1c0b"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/YMB8oPx",
+          "_id": "6b34403671707948500b1c0c"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/YMB8oPx",
+          "_id": "6b34403671707948500b1c0d"
         }
       ],
       "emulatorId": 2,
       "isUpdate": true,
       "captures": [],
       "createdAt": "2026-03-11T19:49:35.159Z",
-      "updatedAt": "2026-06-12T04:32:54.346Z",
+      "updatedAt": "2026-12-29T23:20:22.214Z",
       "__v": 0,
-      "oldImage": "1773258573970-5a6aa465"
+      "oldImage": "1773258573970-5a6aa465",
+      "gameplayLink": ""
     },
     {
       "_id": "69b23eeddc8e591e5cba1334",
