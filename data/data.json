@@ -18811,30 +18811,36 @@
       "isUpdate": false,
       "_id": "68e08df79e798a708ef8c896",
       "id": "1zgoqTrI",
-      "name": "Planet Crafter ",
-      "image": "Planet Crafter.webp",
+      "name": "Planet Crafter",
+      "image": "1798586660031-1aae9a66.webp",
       "format": 3,
       "language": "Multi-Idioma",
       "genre": [
-        9,
         21,
         64,
+        9,
         50
       ],
-      "size": "2.4 Gb",
+      "size": "2,4GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1Hh1HCR-bNokuEsGs_QSqSQ",
-          "_id": "68e08df79e798a708ef8c897"
+          "_id": "6b34412571707948500b4714"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/CXqhC3Y",
+          "_id": "6b34412571707948500b4715"
         }
       ],
       "emulatorId": 2,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:11.293Z",
-      "updatedAt": "2026-06-12T04:32:54.345Z",
-      "oldImage": "Planet Crafter.webp"
+      "updatedAt": "2026-12-29T23:24:21.773Z",
+      "oldImage": "Planet Crafter.webp",
+      "gameplayLink": ""
     },
     {
       "isUpdate": false,
