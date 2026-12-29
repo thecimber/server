@@ -18579,11 +18579,10 @@
       "isUpdate": true
     },
     {
-      "isUpdate": false,
       "_id": "68e08df79e798a708ef8c87c",
       "id": "qe-tf5RK",
-      "name": "Need For Speed Most Wanted ",
-      "image": "Need For Speed Most Wanted .webp",
+      "name": "Need For Speed Most Wanted",
+      "image": "1798515458799-1a0fc7cf.webp",
       "format": 3,
       "language": "Multi-Idioma",
       "genre": [
@@ -18592,20 +18591,27 @@
         86,
         12
       ],
-      "size": "2.1 Gb",
+      "size": "2,1GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1Z9Zit8Xsdy6h9Q1TWnKM1Q",
-          "_id": "68e08df79e798a708ef8c87d"
+          "_id": "6b332b047170794850052fc8"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/KV5ln1ORJQ7D",
+          "_id": "6b332b047170794850052fc9"
         }
       ],
       "emulatorId": 2,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:11.293Z",
-      "updatedAt": "2026-06-12T04:32:54.345Z",
-      "oldImage": "Need For Speed Most Wanted .webp"
+      "updatedAt": "2026-12-29T03:37:40.618Z",
+      "oldImage": "Need For Speed Most Wanted .webp",
+      "gameplayLink": "",
+      "isUpdate": true
     },
     {
       "isUpdate": false,
