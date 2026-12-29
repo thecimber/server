@@ -17547,29 +17547,35 @@
       "_id": "68e08df79e798a708ef8c864",
       "id": "n-3-E_j0",
       "name": "Marvel vs Capcom Fighting Collection Arcade Classics",
-      "image": "nCgJaZCc3y.webp",
+      "image": "1798513982894-b1978982.webp",
       "format": 3,
       "language": "Multi-Idioma",
       "genre": [
-        10,
         24,
-        45
+        129,
+        72
       ],
-      "size": "3.6 Gb",
+      "size": "3,6GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/13PR92qEbOwF6IjEcc4EAuw",
-          "_id": "68e08df79e798a708ef8c865"
+          "_id": "6b332540717079485003f617"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/GRBjGLU",
+          "_id": "6b332540717079485003f618"
         }
       ],
       "emulatorId": 2,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:11.292Z",
-      "updatedAt": "2026-06-12T04:32:54.345Z",
+      "updatedAt": "2026-12-29T03:13:04.736Z",
       "isUpdate": true,
-      "oldImage": "nCgJaZCc3y.webp"
+      "oldImage": "nCgJaZCc3y.webp",
+      "gameplayLink": ""
     },
     {
       "_id": "68e08df79e798a708ef8c8a8",
