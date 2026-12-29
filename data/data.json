@@ -25886,29 +25886,36 @@
     {
       "_id": "6923f3b86336ec46e65369a3",
       "id": "r8cbueDO",
-      "name": "LEGO Party",
-      "image": "1763963831976-68fd3655.webp",
+      "name": "Lego Party",
+      "image": "1798512214916-29f7bcd2.webp",
       "format": 3,
       "language": "Multi-Idioma",
       "genre": [
-        44,
-        2
+        2,
+        70,
+        44
       ],
-      "size": "6.8 Gb",
+      "size": "6,8GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1E06BAzJ_j7vOV2CIzEZXrw",
-          "_id": "6923f3b86336ec46e65369a4"
+          "_id": "6b331e597170794850020783"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/VEMx",
+          "_id": "6b331e597170794850020784"
         }
       ],
       "emulatorId": 2,
       "captures": [],
       "createdAt": "2025-11-24T05:57:12.651Z",
-      "updatedAt": "2026-06-12T04:32:54.345Z",
+      "updatedAt": "2026-12-29T02:43:37.234Z",
       "__v": 0,
       "isUpdate": true,
-      "oldImage": "1763963831976-68fd3655.webp"
+      "oldImage": "1763963831976-68fd3655.webp",
+      "gameplayLink": ""
     },
     {
       "_id": "6923f55e6336ec46e6537f04",
