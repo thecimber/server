@@ -17070,7 +17070,6 @@
       "gameplayLink": ""
     },
     {
-      "isUpdate": false,
       "_id": "68e08df69e798a708ef8c845",
       "id": "KS4P8bfP",
       "name": "Jump King Quest v0.2.0.336",
@@ -17098,9 +17097,10 @@
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:10.638Z",
-      "updatedAt": "2026-12-29T00:52:49.540Z",
+      "updatedAt": "2026-12-29T00:52:49.589Z",
       "oldImage": "G9MWdnh0TC.webp",
-      "gameplayLink": ""
+      "gameplayLink": "",
+      "isUpdate": true
     },
     {
       "_id": "68e08df69e798a708ef8c841",
