@@ -38322,34 +38322,6 @@
       "__v": 0
     },
     {
-      "_id": "6b32fee27170794850fee2fd",
-      "id": "mZ5gxabt",
-      "name": "Grand Theft Auto Vice City",
-      "image": "1798504160969-d6c673cb.webp",
-      "gameplayLink": "",
-      "format": 3,
-      "language": "Multi-Idioma",
-      "genre": [
-        7,
-        12,
-        165
-      ],
-      "size": "9,4GB",
-      "downloadMethods": [
-        {
-          "type": "cutty",
-          "link": "https://cuty.io/DNqsD",
-          "_id": "6b32fee27170794850fee2fe"
-        }
-      ],
-      "emulatorId": 2,
-      "isUpdate": false,
-      "captures": [],
-      "createdAt": "2026-12-29T00:29:22.794Z",
-      "updatedAt": "2026-12-29T00:29:22.794Z",
-      "__v": 0
-    },
-    {
       "_id": "6b33005a7170794850ff5369",
       "id": "pDEAXPBy",
       "name": "Haste Broken Worlds",
