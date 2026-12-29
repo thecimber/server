@@ -25668,7 +25668,7 @@
       "_id": "6923f1846336ec46e652bb13",
       "id": "JMfpAZ_0",
       "name": "Hades 2",
-      "image": "1763963268001-8b1b814f.webp",
+      "image": "1798504332120-04ea9dbf.webp",
       "format": 3,
       "language": "Multi-Idioma",
       "genre": [
@@ -25676,21 +25676,27 @@
         3,
         41
       ],
-      "size": "9.3 Gb",
+      "size": "9,3GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/16usqYHsIGQkpsnRp5eBWLA",
-          "_id": "6923f1846336ec46e652bb14"
+          "_id": "6b32ff8d7170794850ff17cf"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/frfk2FcqegR",
+          "_id": "6b32ff8d7170794850ff17d0"
         }
       ],
       "emulatorId": 2,
       "captures": [],
       "createdAt": "2025-11-24T05:47:48.728Z",
-      "updatedAt": "2026-06-12T04:32:54.345Z",
+      "updatedAt": "2026-12-29T00:32:13.783Z",
       "__v": 0,
       "isUpdate": true,
-      "oldImage": "1763963268001-8b1b814f.webp"
+      "oldImage": "1763963268001-8b1b814f.webp",
+      "gameplayLink": ""
     },
     {
       "_id": "6923f3b86336ec46e65369a3",
