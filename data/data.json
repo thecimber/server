@@ -24780,29 +24780,35 @@
       "_id": "68e08df89e798a708ef8ca84",
       "id": "zZp_A7gq",
       "name": "Hitman Contracts",
-      "image": "1WPPkqVdpB.webp",
+      "image": "1798505146955-54147006.webp",
       "format": 3,
       "language": "Multi-Idioma",
       "genre": [
         7,
         8,
-        30
+        167
       ],
-      "size": "900 Mb",
+      "size": "900MB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1mNNkaqVDNg2ZhSypwkDweg",
-          "_id": "68e08df89e798a708ef8ca85"
+          "_id": "6b3302bc7170794850000060"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/OLSSjUkBg",
+          "_id": "6b3302bc7170794850000061"
         }
       ],
       "emulatorId": 2,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:12.243Z",
-      "updatedAt": "2026-06-12T04:32:54.345Z",
+      "updatedAt": "2026-12-29T00:45:48.839Z",
       "oldImage": "1WPPkqVdpB.webp",
-      "isUpdate": true
+      "isUpdate": true,
+      "gameplayLink": ""
     },
     {
       "_id": "68e08df89e798a708ef8ca80",
