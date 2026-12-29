@@ -18804,11 +18804,10 @@
       "gameplayLink": ""
     },
     {
-      "isUpdate": false,
       "_id": "68e08df79e798a708ef8c878",
       "id": "7w0NwZpb",
-      "name": "Need For Speed Hot Pursuit ",
-      "image": "1772678281251-848df312.webp",
+      "name": "Need For Speed Hot Pursuit",
+      "image": "1798515272179-bbe2a6f2.webp",
       "format": 3,
       "language": "Multi-Idioma",
       "genre": [
@@ -18817,20 +18816,27 @@
         86,
         12
       ],
-      "size": "7.6 Gb",
+      "size": "7,6 GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1Xb3LOg6CjLoPf8Wqt3io5A",
-          "_id": "68e08df79e798a708ef8c879"
+          "_id": "6b332a4a71707948500505c7"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/yOjUSKCLBM",
+          "_id": "6b332a4a71707948500505c8"
         }
       ],
       "emulatorId": 2,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:11.293Z",
-      "updatedAt": "2026-06-12T04:32:54.345Z",
-      "oldImage": "1772678281251-848df312.webp"
+      "updatedAt": "2026-12-29T03:34:34.184Z",
+      "oldImage": "1772678281251-848df312.webp",
+      "gameplayLink": "",
+      "isUpdate": true
     },
     {
       "_id": "68e08df79e798a708ef8c874",
