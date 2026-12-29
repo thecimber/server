@@ -22727,8 +22727,8 @@
       "isUpdate": false,
       "_id": "68e08df79e798a708ef8c9bd",
       "id": "gtVZse3P",
-      "name": "RED DEAD REDEMPTION ",
-      "image": "BrCpqqiVum.webp",
+      "name": "RED DEAD REDEMPTION",
+      "image": "1798587508119-71516686.webp",
       "format": 3,
       "language": "Multi-Idioma",
       "genre": [
@@ -22737,20 +22737,26 @@
         12,
         39
       ],
-      "size": "9 Gb",
+      "size": "9GB",
       "downloadMethods": [
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/pydQXm6",
+          "_id": "6b34447571707948500ca835"
+        },
         {
           "type": "Terabox",
           "link": "https://1024terabox.com/s/1Cgvzv12o2yDPc48hArVZBg",
-          "_id": "68e08df79e798a708ef8c9be"
+          "_id": "6b34447571707948500ca836"
         }
       ],
       "emulatorId": 2,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:11.688Z",
-      "updatedAt": "2026-06-12T04:32:54.345Z",
-      "oldImage": "BrCpqqiVum.webp"
+      "updatedAt": "2026-12-29T23:38:29.863Z",
+      "oldImage": "BrCpqqiVum.webp",
+      "gameplayLink": ""
     },
     {
       "_id": "68e08df79e798a708ef8c9cd",
