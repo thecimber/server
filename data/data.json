@@ -18435,29 +18435,31 @@
       "_id": "68e08df79e798a708ef8c892",
       "id": "IgnMN9sD",
       "name": "Pepper Grinder",
-      "image": "Pepper Grinder.webp",
+      "image": "1798516127499-3060d3f1.webp",
       "format": 3,
       "language": "Multi-Idioma",
-      "genre": [
-        1,
-        32,
-        33
-      ],
-      "size": "1.4 Gb",
+      "genre": [],
+      "size": "1,4GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/19VRWgnA7O8Gsp09fH-Rkag",
-          "_id": "68e08df79e798a708ef8c893"
+          "_id": "6b332da17170794850062ce9"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/DvuYIl",
+          "_id": "6b332da17170794850062cea"
         }
       ],
       "emulatorId": 2,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:11.293Z",
-      "updatedAt": "2026-06-12T04:32:54.345Z",
+      "updatedAt": "2026-12-29T03:48:49.377Z",
       "isUpdate": true,
-      "oldImage": "Pepper Grinder.webp"
+      "oldImage": "Pepper Grinder.webp",
+      "gameplayLink": ""
     },
     {
       "_id": "68e08df79e798a708ef8c888",
