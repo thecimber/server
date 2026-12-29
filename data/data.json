@@ -17883,30 +17883,35 @@
       "_id": "68e08df79e798a708ef8c8aa",
       "id": "5x0p3IpP",
       "name": "Rain World Remix Now Available",
-      "image": "Rain World Remix Now Available.webp",
+      "image": "1798587255515-3afcda5f.webp",
       "format": 3,
       "language": "Multi-Idioma",
       "genre": [
-        32,
-        3,
+        21,
         1,
-        21
+        3
       ],
-      "size": "5.3 Gb",
+      "size": "5,3GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1Fe9JvNct_IAQJdbIZ2PSlA",
-          "_id": "68e08df79e798a708ef8c8ab"
+          "_id": "6b34437971707948500c3bb7"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/MgRxdKZ4sb",
+          "_id": "6b34437971707948500c3bb8"
         }
       ],
       "emulatorId": 2,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:11.293Z",
-      "updatedAt": "2026-06-12T04:32:54.345Z",
+      "updatedAt": "2026-12-29T23:34:17.128Z",
       "oldImage": "Rain World Remix Now Available.webp",
-      "isUpdate": true
+      "isUpdate": true,
+      "gameplayLink": ""
     },
     {
       "isUpdate": false,
