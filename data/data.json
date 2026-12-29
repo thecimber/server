@@ -22818,7 +22818,7 @@
       "_id": "68e08df79e798a708ef8c9e9",
       "id": "-g4hlIIL",
       "name": "LEGO MARVEL AVENGERS",
-      "image": "8CB8u30uyO.webp",
+      "image": "1798506838213-4a75ead2.webp",
       "format": 3,
       "language": "Multi-Idioma",
       "genre": [
@@ -22828,21 +22828,32 @@
         44,
         45
       ],
-      "size": "15.4 Gb",
+      "size": "15,4GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1PBP3LVRbr4mm-AhTvcpusQ",
-          "_id": "68e08df79e798a708ef8c9ea"
+          "_id": "6b330957717079485001d745"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/HoivAei",
+          "_id": "6b330957717079485001d746"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/HoivAei",
+          "_id": "6b330957717079485001d747"
         }
       ],
       "emulatorId": 2,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:11.689Z",
-      "updatedAt": "2026-06-12T04:32:54.345Z",
+      "updatedAt": "2026-12-29T01:13:59.963Z",
       "isUpdate": true,
-      "oldImage": "8CB8u30uyO.webp"
+      "oldImage": "8CB8u30uyO.webp",
+      "gameplayLink": ""
     },
     {
       "_id": "68e08df79e798a708ef8c9df",
