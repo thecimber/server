@@ -31730,31 +31730,36 @@
       "_id": "69da8ab160af684b008b1c28",
       "id": "gFR0b6oO",
       "name": "Resident Evil Requiem",
-      "image": "1775930030823-395efa1d.webp",
-      "format": 3,
+      "image": "1798588426493-8cef88b9.webp",
+      "format": 10,
       "language": "Multi-Idioma",
       "genre": [
         31,
         21,
-        48,
-        63,
+        2,
         75
       ],
-      "size": "74 Gb",
+      "size": "74,GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/146gfss9eHIjmsE04H16D_w",
-          "_id": "69da8ab160af684b008b1c29"
+          "_id": "6b34480c71707948500dd2e0"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/qQNj2amT",
+          "_id": "6b34480c71707948500dd2e1"
         }
       ],
       "emulatorId": 2,
       "isUpdate": false,
       "captures": [],
       "createdAt": "2026-04-11T17:53:53.020Z",
-      "updatedAt": "2026-06-12T04:32:54.346Z",
+      "updatedAt": "2026-12-29T23:53:48.234Z",
       "__v": 0,
-      "oldImage": "1775930030823-395efa1d.jpg"
+      "oldImage": "1775930030823-395efa1d.jpg",
+      "gameplayLink": ""
     },
     {
       "_id": "69dff70360af684b008b4755",
