@@ -26385,28 +26385,39 @@
     {
       "_id": "697545fad3b75b3e2ac160a0",
       "id": "Hbc4v7gQ",
-      "name": "Halo Combat Evolved Annyversary ",
-      "image": "1769293305315-070d39b1.webp",
+      "name": "Halo Combat Evolved Annyversary",
+      "image": "1798504491082-4ab4d649.webp",
       "format": 5,
       "language": "Multi-Idioma",
       "genre": [
         11
       ],
-      "size": "17 Gb",
+      "size": "17,GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/14qwnu2664KRJ0ukFciDB6Q",
-          "_id": "697545fad3b75b3e2ac160a1"
+          "_id": "6b33002d7170794850ff3f88"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/ENL6",
+          "_id": "6b33002d7170794850ff3f89"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/ENL6",
+          "_id": "6b33002d7170794850ff3f8a"
         }
       ],
       "emulatorId": 2,
-      "isUpdate": false,
+      "isUpdate": true,
       "captures": [],
       "createdAt": "2026-01-24T22:21:46.693Z",
-      "updatedAt": "2026-06-12T04:32:54.346Z",
+      "updatedAt": "2026-12-29T00:34:53.350Z",
       "__v": 0,
-      "oldImage": "1769293305315-070d39b1.webp"
+      "oldImage": "1769293305315-070d39b1.webp",
+      "gameplayLink": ""
     },
     {
       "_id": "6982c778d3b75b3e2ac348f7",
