@@ -22868,7 +22868,7 @@
       "_id": "68e08df79e798a708ef8c9db",
       "id": "T18ZVjv4",
       "name": "LEGO Batman The Videogame",
-      "image": "XWuJ5jNuRu.webp",
+      "image": "1798506420388-8857efbb.webp",
       "format": 3,
       "language": "Multi-Idioma",
       "genre": [
@@ -22877,21 +22877,27 @@
         45,
         44
       ],
-      "size": "4.1 Gb",
+      "size": "4,1GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/14OGNebR1OTVKvTPxkdwLng",
-          "_id": "68e08df79e798a708ef8c9dc"
+          "_id": "6b3307b67170794850014909"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/WtETbzZrH",
+          "_id": "6b3307b6717079485001490a"
         }
       ],
       "emulatorId": 2,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:11.689Z",
-      "updatedAt": "2026-06-12T04:32:54.345Z",
+      "updatedAt": "2026-12-29T01:07:02.113Z",
       "isUpdate": true,
-      "oldImage": "XWuJ5jNuRu.webp"
+      "oldImage": "XWuJ5jNuRu.webp",
+      "gameplayLink": ""
     },
     {
       "_id": "68e08df79e798a708ef8c9e1",
