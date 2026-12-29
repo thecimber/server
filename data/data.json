@@ -22728,28 +22728,41 @@
       "_id": "68e08df79e798a708ef8c9d9",
       "id": "dHFFCqeZ",
       "name": "LEGO Builders Journey",
-      "image": "ty-QUE2AP9.webp",
+      "image": "1798506521521-9cfe6b90.webp",
       "format": 3,
       "language": "Multi-Idioma",
       "genre": [
         3,
+        49,
+        70,
         44
       ],
-      "size": "1.5 Gb",
+      "size": "1,5GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/15W_ZjTZU2gDZ5BFUIw37jw",
-          "_id": "68e08df79e798a708ef8c9da"
+          "_id": "6b33081b7170794850017191"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/Ms68UXaV",
+          "_id": "6b33081b7170794850017192"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/Ms68UXaV",
+          "_id": "6b33081b7170794850017193"
         }
       ],
       "emulatorId": 2,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:11.689Z",
-      "updatedAt": "2026-06-12T04:32:54.345Z",
+      "updatedAt": "2026-12-29T01:08:43.324Z",
       "isUpdate": true,
-      "oldImage": "ty-QUE2AP9.webp"
+      "oldImage": "ty-QUE2AP9.webp",
+      "gameplayLink": ""
     },
     {
       "isUpdate": false,
