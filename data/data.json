@@ -18180,30 +18180,36 @@
       "_id": "68e08df79e798a708ef8c8b2",
       "id": "4YWIFmR8",
       "name": "Resident Evil 2 DirectX11",
-      "image": "Resident Evil 2 DirectX11.webp",
+      "image": "1798587665642-e6dd7c54.webp",
       "format": 3,
       "language": "Multi-Idioma",
       "genre": [
-        2,
         31,
         21,
+        2,
         48,
         114
       ],
-      "size": "27.2 Gb",
+      "size": "27,2 GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1q_5lTJrZ0FKN5nYlZzOxMQ",
-          "_id": "68e08df79e798a708ef8c8b3"
+          "_id": "6b34451371707948500cf804"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/WTKId2yMJvyr",
+          "_id": "6b34451371707948500cf805"
         }
       ],
       "emulatorId": 2,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:11.293Z",
-      "updatedAt": "2026-06-12T04:32:54.345Z",
-      "oldImage": "Resident Evil 2 DirectX11.webp"
+      "updatedAt": "2026-12-29T23:41:07.415Z",
+      "oldImage": "Resident Evil 2 DirectX11.webp",
+      "gameplayLink": ""
     },
     {
       "_id": "68e08df79e798a708ef8c86e",
