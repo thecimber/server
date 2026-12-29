@@ -16901,20 +16901,26 @@
         117,
         120
       ],
-      "size": "undefined",
+      "size": "33,6 Gb",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/19BxdLpiykqNcqygXjDCKeg",
           "_id": "68e08df69e798a708ef8c85a"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/iEPGywO",
+          "_id": "6b33363b717079485006f983"
         }
       ],
       "emulatorId": 2,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:10.638Z",
-      "updatedAt": "2026-06-12T04:32:54.345Z",
-      "oldImage": "Lords of the Fallen.webp"
+      "updatedAt": "2026-12-29T04:25:31.308Z",
+      "oldImage": "Lords of the Fallen.webp",
+      "gameplayLink": ""
     },
     {
       "_id": "68e08df69e798a708ef8c85b",
