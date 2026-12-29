@@ -27078,28 +27078,39 @@
       "_id": "69879e6bd3b75b3e2ac46ebd",
       "id": "5n6WV2cj",
       "name": "My Hero Academia All's Justice ",
-      "image": "1770495594816-90cb2ebe.webp",
+      "image": "1798515029364-cb93bad2.webp",
       "format": 3,
       "language": "Multi-Idioma",
       "genre": [
-        2,
-        47
+        24,
+        22
       ],
-      "size": "13 Gb",
+      "size": "13GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1oZQpqScumNXotVOz31kF0w",
-          "_id": "69879e6bd3b75b3e2ac46ebe"
+          "_id": "6b332957717079485004c6eb"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/CNWk0xT8OAn",
+          "_id": "6b332957717079485004c6ec"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/CNWk0xT8OAn",
+          "_id": "6b332957717079485004c6ed"
         }
       ],
       "emulatorId": 2,
-      "isUpdate": false,
+      "isUpdate": true,
       "captures": [],
       "createdAt": "2026-02-07T20:19:55.682Z",
-      "updatedAt": "2026-06-12T04:32:54.346Z",
+      "updatedAt": "2026-12-29T03:30:31.079Z",
       "__v": 0,
-      "oldImage": "1770495594816-90cb2ebe.webp"
+      "oldImage": "1770495594816-90cb2ebe.webp",
+      "gameplayLink": ""
     },
     {
       "_id": "698e398dd3b75b3e2ac4dcc0",
