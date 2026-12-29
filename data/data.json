@@ -25022,8 +25022,8 @@
     {
       "_id": "68e08df89e798a708ef8ca90",
       "id": "L3BHagb6",
-      "name": "Hitman 2 ",
-      "image": "FzMV69PJNo.webp",
+      "name": "Hitman 2",
+      "image": "1798504890673-a4d8a326.webp",
       "format": 3,
       "language": "Multi-Idioma",
       "genre": [
@@ -25031,21 +25031,27 @@
         8,
         30
       ],
-      "size": "74,1 Gb",
+      "size": "74,1GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1Qr-Hwu5rc6mhGuzJtBDijA",
-          "_id": "68e08df89e798a708ef8ca91"
+          "_id": "6b3301bc7170794850ffc45f"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/TaCe9OrW0S",
+          "_id": "6b3301bc7170794850ffc460"
         }
       ],
       "emulatorId": 2,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:12.243Z",
-      "updatedAt": "2026-06-12T04:32:54.345Z",
+      "updatedAt": "2026-12-29T00:41:32.452Z",
       "isUpdate": true,
-      "oldImage": "FzMV69PJNo.webp"
+      "oldImage": "FzMV69PJNo.webp",
+      "gameplayLink": ""
     },
     {
       "_id": "68e08df89e798a708ef8ca96",
