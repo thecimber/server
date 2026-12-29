@@ -22711,7 +22711,6 @@
       "gameplayLink": ""
     },
     {
-      "isUpdate": false,
       "_id": "68e08df79e798a708ef8c9c1",
       "id": "Nd4xZBhf",
       "name": "Five Nights At Freddy's Secret Of The Mimic ",
@@ -22741,9 +22740,10 @@
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:11.688Z",
-      "updatedAt": "2026-12-29T04:37:48.444Z",
+      "updatedAt": "2026-12-29T04:39:25.563Z",
       "oldImage": "iQpf3uUyG9.webp",
-      "gameplayLink": ""
+      "gameplayLink": "",
+      "isUpdate": true
     },
     {
       "_id": "68e08df79e798a708ef8c9d7",
