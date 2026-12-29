@@ -18650,7 +18650,6 @@
       "isUpdate": true
     },
     {
-      "isUpdate": false,
       "_id": "68e08df79e798a708ef8c8b4",
       "id": "hyeG7Rag",
       "name": "Resident Evil 3 DirectX11",
@@ -18681,9 +18680,10 @@
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:11.293Z",
-      "updatedAt": "2026-12-29T23:42:23.753Z",
+      "updatedAt": "2026-12-29T23:42:23.789Z",
       "oldImage": "Resident Evil 3 DirectX11.webp",
-      "gameplayLink": ""
+      "gameplayLink": "",
+      "isUpdate": true
     },
     {
       "isUpdate": false,
