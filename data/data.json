@@ -18825,7 +18825,6 @@
       "oldImage": "1772678281251-848df312.webp"
     },
     {
-      "isUpdate": false,
       "_id": "68e08df79e798a708ef8c874",
       "id": "L4_tju8E",
       "name": "Naruto Ultimate Ninja Storm 4",
@@ -18857,9 +18856,10 @@
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:11.293Z",
-      "updatedAt": "2026-12-29T03:32:41.256Z",
+      "updatedAt": "2026-12-29T03:32:41.308Z",
       "oldImage": "Naruto Ultimate Ninja Storm 4.webp",
-      "gameplayLink": ""
+      "gameplayLink": "",
+      "isUpdate": true
     },
     {
       "_id": "68e08df79e798a708ef8c8a4",
