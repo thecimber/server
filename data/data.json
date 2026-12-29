@@ -31674,7 +31674,7 @@
       "_id": "6a010b7460af684b0092418b",
       "id": "M7KofOHo",
       "name": "Life Is Strange Double Exposure",
-      "image": "1778453363819-951dfbe4.webp",
+      "image": "1798512871754-5fa6befa.webp",
       "format": 3,
       "language": "Multi-Idioma",
       "genre": [
@@ -31683,21 +31683,27 @@
         104,
         105
       ],
-      "size": "23.6 Gb",
+      "size": "23,6GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1eFuTp1-jTlOU4abXNaNTNQ",
-          "_id": "6a010b7460af684b0092418c"
+          "_id": "6b3320ea717079485002d48f"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/HNABY4VvplYR",
+          "_id": "6b3320ea717079485002d490"
         }
       ],
       "emulatorId": 2,
       "isUpdate": false,
       "captures": [],
       "createdAt": "2026-05-10T22:49:24.928Z",
-      "updatedAt": "2026-06-12T04:32:54.346Z",
+      "updatedAt": "2026-12-29T02:54:34.739Z",
       "__v": 0,
-      "oldImage": "1778453363819-951dfbe4.jpg"
+      "oldImage": "1778453363819-951dfbe4.jpg",
+      "gameplayLink": ""
     },
     {
       "_id": "6a0e426bac4186cff41268aa",
