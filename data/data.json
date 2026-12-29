@@ -28693,28 +28693,35 @@
       "_id": "69af1214dc8e591e5cb6c473",
       "id": "X7Fc-6vJ",
       "name": "Portal",
-      "image": "1773081107264-b8cd6ded.webp",
+      "image": "1798586783223-85e002fc.webp",
       "format": 3,
       "language": "Multi-Idioma",
       "genre": [
+        49,
         1,
-        49
+        50
       ],
-      "size": "2.3 Gb",
+      "size": "2,3GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1TGUDy1H0YXx_yJo-p66t4A",
-          "_id": "69af1214dc8e591e5cb6c474"
+          "_id": "6b3441a071707948500b6aea"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/14tDZXEIinOQ",
+          "_id": "6b3441a071707948500b6aeb"
         }
       ],
       "emulatorId": 2,
-      "isUpdate": false,
+      "isUpdate": true,
       "captures": [],
       "createdAt": "2026-03-09T18:31:48.053Z",
-      "updatedAt": "2026-06-12T04:32:54.346Z",
+      "updatedAt": "2026-12-29T23:26:24.932Z",
       "__v": 0,
-      "oldImage": "1773081107264-b8cd6ded.jpg"
+      "oldImage": "1773081107264-b8cd6ded.jpg",
+      "gameplayLink": ""
     },
     {
       "_id": "69af1281dc8e591e5cb6dbb2",
