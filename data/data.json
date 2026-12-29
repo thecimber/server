@@ -18654,28 +18654,36 @@
       "_id": "68e08df79e798a708ef8c8b4",
       "id": "hyeG7Rag",
       "name": "Resident Evil 3 DirectX11",
-      "image": "Resident Evil 3 DirectX11.webp",
+      "image": "1798587742059-4f31f8be.webp",
       "format": 3,
       "language": "Multi-Idioma",
       "genre": [
+        31,
+        21,
         2,
-        14,
-        31
+        75,
+        48
       ],
-      "size": "21.6 Gb",
+      "size": "21,6 GB",
       "downloadMethods": [
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/aGmrANS",
+          "_id": "6b34455f71707948500d23a7"
+        },
         {
           "type": "Terabox",
           "link": "https://1024terabox.com/s/1G36EwB-apfdgKuyPxSfR1Q",
-          "_id": "68e08df79e798a708ef8c8b5"
+          "_id": "6b34455f71707948500d23a8"
         }
       ],
       "emulatorId": 2,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:11.293Z",
-      "updatedAt": "2026-06-12T04:32:54.345Z",
-      "oldImage": "Resident Evil 3 DirectX11.webp"
+      "updatedAt": "2026-12-29T23:42:23.753Z",
+      "oldImage": "Resident Evil 3 DirectX11.webp",
+      "gameplayLink": ""
     },
     {
       "isUpdate": false,
