@@ -26171,7 +26171,7 @@
       "_id": "6966c47ebfae0fe5e82b5a75",
       "id": "PNBbMdyf",
       "name": "LEGO BRAWLS",
-      "image": "1768342653873-90633c88.webp",
+      "image": "1798506471942-0df6332d.webp",
       "format": 3,
       "language": "Multi-Idioma",
       "genre": [
@@ -26180,21 +26180,32 @@
         44,
         1
       ],
-      "size": "2.3 Gb",
+      "size": "2,3GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1IGVe3tsU4M7ZxiL5oaK78g",
-          "_id": "6966c47ebfae0fe5e82b5a76"
+          "_id": "6b3307e97170794850015d4a"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/x5STS4NAO1N",
+          "_id": "6b3307e97170794850015d4b"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/x5STS4NAO1N",
+          "_id": "6b3307e97170794850015d4c"
         }
       ],
       "emulatorId": 2,
       "captures": [],
       "createdAt": "2026-01-13T22:17:34.516Z",
-      "updatedAt": "2026-06-12T04:32:54.346Z",
+      "updatedAt": "2026-12-29T01:07:53.582Z",
       "__v": 0,
       "isUpdate": true,
-      "oldImage": "1768342653873-90633c88.webp"
+      "oldImage": "1768342653873-90633c88.webp",
+      "gameplayLink": ""
     },
     {
       "_id": "6969d78fc2b3eda099cb09f5",
