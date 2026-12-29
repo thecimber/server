@@ -16563,7 +16563,6 @@
       "isUpdate": true
     },
     {
-      "isUpdate": false,
       "_id": "68e08df69e798a708ef8c853",
       "id": "FaiJCX-7",
       "name": "Little Kitty Big City",
@@ -16593,9 +16592,10 @@
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:10.638Z",
-      "updatedAt": "2026-12-29T02:57:21.819Z",
+      "updatedAt": "2026-12-29T02:57:21.855Z",
       "oldImage": "Little Kitty Big City.webp",
-      "gameplayLink": ""
+      "gameplayLink": "",
+      "isUpdate": true
     },
     {
       "_id": "68e08df69e798a708ef8c85d",
