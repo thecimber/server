@@ -27135,29 +27135,40 @@
     {
       "_id": "6994e50bd3b75b3e2ac60bce",
       "id": "RN2mn3jl",
-      "name": "Just Cause 2 ",
-      "image": "1771365642336-5284c252.webp",
+      "name": "Just Cause 2",
+      "image": "1798505967934-88e9929e.webp",
       "format": 3,
-      "language": "Español",
+      "language": "Multi-Idioma",
       "genre": [
         7,
         30
       ],
-      "size": "3.8 Gb",
+      "size": "3,8GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1aQAQ1FvFnTAIRbh8Aj0_xw",
-          "_id": "6994e50bd3b75b3e2ac60bcf"
+          "_id": "6b3305f1717079485000ae46"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/hgN9LNIQBVO0",
+          "_id": "6b3305f1717079485000ae47"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/hgN9LNIQBVO0",
+          "_id": "6b3305f1717079485000ae48"
         }
       ],
       "emulatorId": 2,
-      "isUpdate": false,
+      "isUpdate": true,
       "captures": [],
       "createdAt": "2026-02-17T22:00:43.137Z",
-      "updatedAt": "2026-06-12T04:32:54.346Z",
+      "updatedAt": "2026-12-29T00:59:29.734Z",
       "__v": 0,
-      "oldImage": "1771365642336-5284c252.webp"
+      "oldImage": "1771365642336-5284c252.webp",
+      "gameplayLink": ""
     },
     {
       "_id": "69968afad3b75b3e2ac6658f",
