@@ -14468,32 +14468,37 @@
       "_id": "68e08df69e798a708ef8c7b1",
       "id": "IWWaYcT3",
       "name": "Call Of Duty Modern Warfare 2",
-      "image": "1798409564527-8226cbff.webp",
+      "image": "1798562148271-e450c712.webp",
       "format": 3,
       "language": "Multi-Idioma",
       "genre": [
         35,
-        11,
-        66
+        66,
+        185
       ],
       "size": "6,1GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/12-sPKKRSV6gOxOvuz3MvJQ",
-          "_id": "6b318d5e7170794850f8ddbd"
+          "_id": "6b33e16771707948500a573e"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/G9SctSr",
+          "_id": "6b33e16771707948500a573f"
         },
         {
           "type": "gofile",
           "link": "https://gofile.io/d/ES9aMN",
-          "_id": "6b318d5e7170794850f8ddbe"
+          "_id": "6b33e16771707948500a5740"
         }
       ],
       "emulatorId": 2,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:10.635Z",
-      "updatedAt": "2026-12-27T22:12:46.190Z",
+      "updatedAt": "2026-12-29T16:35:51.451Z",
       "isUpdate": true,
       "oldImage": "Call Of Duty Modern Warfare 2.webp",
       "gameplayLink": ""
