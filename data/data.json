@@ -22774,7 +22774,7 @@
     {
       "_id": "68e08df79e798a708ef8c9c3",
       "id": "0dACPbqx",
-      "name": "LEGO Piratas del Caribe ",
+      "name": "LEGO Piratas del Caribe PC FULL ESPAÑOL",
       "image": "CBq6WbK22f.webp",
       "format": 3,
       "language": "Multi-Idioma",
@@ -22790,15 +22790,21 @@
           "type": "terabox",
           "link": "https://1024terabox.com/s/1U_vnBzBnv3NpjaoZvj8JAA",
           "_id": "68e08df79e798a708ef8c9c4"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/to2s8ZUw",
+          "_id": "6b33368c7170794850070eb5"
         }
       ],
       "emulatorId": 2,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:11.688Z",
-      "updatedAt": "2026-06-12T04:32:54.345Z",
+      "updatedAt": "2026-12-29T04:26:52.336Z",
       "isUpdate": true,
-      "oldImage": "CBq6WbK22f.webp"
+      "oldImage": "CBq6WbK22f.webp",
+      "gameplayLink": ""
     },
     {
       "_id": "68e08df79e798a708ef8c9bb",
