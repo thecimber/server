@@ -23527,90 +23527,173 @@
       "gameplayLink": ""
     },
     {
-      "_id": "68e08df89e798a708ef8ca04",
-      "id": "MGVHga6i",
-      "name": "Bomberman Land",
-      "image": "1782052372048-cc91c2a0.webp",
+      "_id": "68e08df89e798a708ef8c9f6",
+      "id": "H4fK5b6S",
+      "name": "Ben 10 Protector Of Earth",
+      "image": "1795482084970-f98c4027.webp",
       "format": 4,
       "language": "Español-Ingles",
       "genre": [
-        69,
-        68,
+        2,
         3,
-        71
+        1,
+        45
+      ],
+      "size": "647MB",
+      "downloadMethods": [
+        {
+          "type": "terabox",
+          "link": "https://1024terabox.com/s/1QZqA8CqW5llhdtYfQHDADw",
+          "_id": "6b04e1e69cedb5d982c3a014"
+        }
+      ],
+      "emulatorId": 3,
+      "captures": [],
+      "__v": 0,
+      "createdAt": "2025-10-04T03:01:12.241Z",
+      "updatedAt": "2026-11-24T01:01:26.875Z",
+      "oldImage": "glvSu40pXZ.webp",
+      "gameplayLink": "",
+      "isUpdate": true
+    },
+    {
+      "_id": "68e08df89e798a708ef8ca0e",
+      "id": "MKcPh2xV",
+      "name": "Killzone Liberation",
+      "image": "1795482577017-12e6f174.webp",
+      "format": 4,
+      "language": "Español-Ingles",
+      "genre": [
+        30
       ],
       "size": "510MB",
       "downloadMethods": [
         {
           "type": "terabox",
-          "link": "https://1024terabox.com/s/19PnmM0YeY4xv_KiW4jx6pQ",
-          "_id": "6a37f61514dabecb3ed14654"
+          "link": "https://1024terabox.com/s/1OA0devx4TpWEbvoj5CSBhw",
+          "_id": "6b04e3d29cedb5d982c3f592"
         }
       ],
       "emulatorId": 3,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:12.241Z",
-      "updatedAt": "2026-06-21T14:32:53.512Z",
-      "oldImage": "TfxUzF-wXH.webp",
+      "updatedAt": "2026-11-24T01:09:38.812Z",
+      "oldImage": "CSoJgz1_n2.webp",
       "gameplayLink": "",
       "isUpdate": true
     },
     {
-      "_id": "68e08df89e798a708ef8c9fa",
-      "id": "SSOs9BEz",
-      "name": "Ben 10 Alien Force",
-      "image": "1785884958745-355a095a.webp",
+      "_id": "68e08df89e798a708ef8ca06",
+      "id": "QUfMNhpM",
+      "name": "Burnout Dominator",
+      "image": "1795483646931-5c2791c6.webp",
       "format": 4,
       "language": "Español-Ingles",
       "genre": [
+        42
+      ],
+      "size": "777MB",
+      "downloadMethods": [
+        {
+          "type": "terabox",
+          "link": "https://1024terabox.com/s/1OFm5YyD4-_grMNBt1ivTwQ",
+          "_id": "6b04e8009cedb5d982c4bfbd"
+        }
+      ],
+      "emulatorId": 3,
+      "captures": [],
+      "__v": 0,
+      "createdAt": "2025-10-04T03:01:12.241Z",
+      "updatedAt": "2026-11-24T01:27:28.621Z",
+      "oldImage": "eRf65rrylI.webp",
+      "gameplayLink": "",
+      "isUpdate": true
+    },
+    {
+      "_id": "68e08df89e798a708ef8ca00",
+      "id": "uG9aawfB",
+      "name": "BlazBlue Continuum shift",
+      "image": "1782052297509-a1f7d59d.webp",
+      "format": 4,
+      "language": "Español-Ingles",
+      "genre": [
+        22,
+        65,
+        118,
+        32
+      ],
+      "size": "1,3GB",
+      "downloadMethods": [
+        {
+          "type": "terabox",
+          "link": "https://1024terabox.com/s/1qNjK94p2XnyjB2Jw77OwCA",
+          "_id": "6a37f5ca14dabecb3ed1379d"
+        }
+      ],
+      "emulatorId": 3,
+      "captures": [],
+      "__v": 0,
+      "createdAt": "2025-10-04T03:01:12.241Z",
+      "updatedAt": "2026-06-21T14:31:38.889Z",
+      "oldImage": "Sma8jD7eI6.webp",
+      "isUpdate": true,
+      "gameplayLink": ""
+    },
+    {
+      "_id": "68e08df89e798a708ef8c9f2",
+      "id": "RO6o9VId",
+      "name": "Astro Boy The Video Game",
+      "image": "1785882622478-aae9fb49.webp",
+      "format": 4,
+      "language": "Español-Ingles",
+      "genre": [
+        32,
         1,
-        3,
         45
       ],
-      "size": "774MB",
+      "size": "1,2GB",
       "downloadMethods": [
         {
           "type": "terabox",
-          "link": "https://1024terabox.com/s/1r07owJOgPMqtxKuOanDs2w",
-          "_id": "6a7271207d9816a180de7777"
+          "link": "https://1024terabox.com/s/1gtjJldxbpCRADfYyKeVk6Q",
+          "_id": "6a7268007d9816a180dda7e5"
         }
       ],
       "emulatorId": 3,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:12.241Z",
-      "updatedAt": "2026-08-04T23:09:20.859Z",
-      "oldImage": "aP3hyfS2kk.webp",
+      "updatedAt": "2026-08-04T22:30:24.094Z",
+      "oldImage": "qHSAHFlhBz.webp",
       "gameplayLink": "",
       "isUpdate": true
     },
     {
-      "_id": "68e08df89e798a708ef8c9fc",
-      "id": "bOcEkrqv",
-      "name": "Blade Dancer Lineage Of Light",
-      "image": "1795482331674-e007b05e.webp",
+      "_id": "68e08df89e798a708ef8ca02",
+      "id": "sztm_0Ol",
+      "name": "Bomberman",
+      "image": "1785879321330-a6ccc5aa.webp",
       "format": 4,
       "language": "Español-Ingles",
       "genre": [
-        41,
         2,
-        3
+        28
       ],
-      "size": "1,4GB",
+      "size": "156MB",
       "downloadMethods": [
         {
           "type": "terabox",
-          "link": "https://1024terabox.com/s/1fROH4Zj6QTKQzXtKGZ2VyQ",
-          "_id": "6b04e2dd9cedb5d982c3be48"
+          "link": "https://1024terabox.com/s/1wJTuUNit0MV1_H2PGzdj4A",
+          "_id": "6a725b1a7d9816a180dd44ed"
         }
       ],
       "emulatorId": 3,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:12.241Z",
-      "updatedAt": "2026-11-24T01:05:33.421Z",
-      "oldImage": "xvEPE4-q_n.webp",
+      "updatedAt": "2026-08-04T21:35:22.841Z",
+      "oldImage": "AW3zI0Kuod.webp",
       "gameplayLink": "",
       "isUpdate": true
     },
@@ -23672,29 +23755,59 @@
       "isUpdate": true
     },
     {
-      "_id": "68e08df89e798a708ef8ca0e",
-      "id": "MKcPh2xV",
-      "name": "Killzone Liberation",
-      "image": "1795482577017-12e6f174.webp",
+      "_id": "68e08df89e798a708ef8c9fa",
+      "id": "SSOs9BEz",
+      "name": "Ben 10 Alien Force",
+      "image": "1785884958745-355a095a.webp",
       "format": 4,
       "language": "Español-Ingles",
       "genre": [
-        30
+        1,
+        3,
+        45
       ],
-      "size": "510MB",
+      "size": "774MB",
       "downloadMethods": [
         {
           "type": "terabox",
-          "link": "https://1024terabox.com/s/1OA0devx4TpWEbvoj5CSBhw",
-          "_id": "6b04e3d29cedb5d982c3f592"
+          "link": "https://1024terabox.com/s/1r07owJOgPMqtxKuOanDs2w",
+          "_id": "6a7271207d9816a180de7777"
         }
       ],
       "emulatorId": 3,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:12.241Z",
-      "updatedAt": "2026-11-24T01:09:38.812Z",
-      "oldImage": "CSoJgz1_n2.webp",
+      "updatedAt": "2026-08-04T23:09:20.859Z",
+      "oldImage": "aP3hyfS2kk.webp",
+      "gameplayLink": "",
+      "isUpdate": true
+    },
+    {
+      "_id": "68e08df89e798a708ef8c9fe",
+      "id": "19P2Z17Y",
+      "name": "BlazBlue Calamity trigger",
+      "image": "1781492439208-a4e3038b.webp",
+      "format": 4,
+      "language": "Español-Ingles",
+      "genre": [
+        32,
+        7
+      ],
+      "size": "936MB",
+      "downloadMethods": [
+        {
+          "type": "terabox",
+          "link": "https://1024terabox.com/s/1oFNeVPZaGKArveqWtthmew",
+          "_id": "6a2f6ad814dabecb3ed00cb9"
+        }
+      ],
+      "emulatorId": 3,
+      "captures": [],
+      "__v": 0,
+      "createdAt": "2025-10-04T03:01:12.241Z",
+      "updatedAt": "2026-06-15T03:00:40.899Z",
+      "oldImage": "HzoEOjHpqj.webp",
       "gameplayLink": "",
       "isUpdate": true
     },
@@ -23728,174 +23841,31 @@
       "isUpdate": true
     },
     {
-      "_id": "68e08df89e798a708ef8c9f2",
-      "id": "RO6o9VId",
-      "name": "Astro Boy The Video Game",
-      "image": "1785882622478-aae9fb49.webp",
+      "_id": "68e08df89e798a708ef8ca0c",
+      "id": "YmwSBoB9",
+      "name": "Little Big planet [Special Edition]",
+      "image": "1795483271558-7832a87b.webp",
       "format": 4,
       "language": "Español-Ingles",
       "genre": [
-        32,
+        3,
         1,
-        45
-      ],
-      "size": "1,2GB",
-      "downloadMethods": [
-        {
-          "type": "terabox",
-          "link": "https://1024terabox.com/s/1gtjJldxbpCRADfYyKeVk6Q",
-          "_id": "6a7268007d9816a180dda7e5"
-        }
-      ],
-      "emulatorId": 3,
-      "captures": [],
-      "__v": 0,
-      "createdAt": "2025-10-04T03:01:12.241Z",
-      "updatedAt": "2026-08-04T22:30:24.094Z",
-      "oldImage": "qHSAHFlhBz.webp",
-      "gameplayLink": "",
-      "isUpdate": true
-    },
-    {
-      "_id": "68e08df89e798a708ef8ca00",
-      "id": "uG9aawfB",
-      "name": "BlazBlue Continuum shift",
-      "image": "1782052297509-a1f7d59d.webp",
-      "format": 4,
-      "language": "Español-Ingles",
-      "genre": [
-        22,
-        65,
-        118,
-        32
+        113
       ],
       "size": "1,3GB",
       "downloadMethods": [
         {
           "type": "terabox",
-          "link": "https://1024terabox.com/s/1qNjK94p2XnyjB2Jw77OwCA",
-          "_id": "6a37f5ca14dabecb3ed1379d"
+          "link": "https://1024terabox.com/s/16pIAe80_0yYNy5lBuG0dSw",
+          "_id": "6b04e6899cedb5d982c44b56"
         }
       ],
       "emulatorId": 3,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:12.241Z",
-      "updatedAt": "2026-06-21T14:31:38.889Z",
-      "oldImage": "Sma8jD7eI6.webp",
-      "isUpdate": true,
-      "gameplayLink": ""
-    },
-    {
-      "_id": "68e08df89e798a708ef8c9f6",
-      "id": "H4fK5b6S",
-      "name": "Ben 10 Protector Of Earth",
-      "image": "1795482084970-f98c4027.webp",
-      "format": 4,
-      "language": "Español-Ingles",
-      "genre": [
-        2,
-        3,
-        1,
-        45
-      ],
-      "size": "647MB",
-      "downloadMethods": [
-        {
-          "type": "terabox",
-          "link": "https://1024terabox.com/s/1QZqA8CqW5llhdtYfQHDADw",
-          "_id": "6b04e1e69cedb5d982c3a014"
-        }
-      ],
-      "emulatorId": 3,
-      "captures": [],
-      "__v": 0,
-      "createdAt": "2025-10-04T03:01:12.241Z",
-      "updatedAt": "2026-11-24T01:01:26.875Z",
-      "oldImage": "glvSu40pXZ.webp",
-      "gameplayLink": "",
-      "isUpdate": true
-    },
-    {
-      "_id": "68e08df89e798a708ef8ca06",
-      "id": "QUfMNhpM",
-      "name": "Burnout Dominator",
-      "image": "1795483646931-5c2791c6.webp",
-      "format": 4,
-      "language": "Español-Ingles",
-      "genre": [
-        42
-      ],
-      "size": "777MB",
-      "downloadMethods": [
-        {
-          "type": "terabox",
-          "link": "https://1024terabox.com/s/1OFm5YyD4-_grMNBt1ivTwQ",
-          "_id": "6b04e8009cedb5d982c4bfbd"
-        }
-      ],
-      "emulatorId": 3,
-      "captures": [],
-      "__v": 0,
-      "createdAt": "2025-10-04T03:01:12.241Z",
-      "updatedAt": "2026-11-24T01:27:28.621Z",
-      "oldImage": "eRf65rrylI.webp",
-      "gameplayLink": "",
-      "isUpdate": true
-    },
-    {
-      "_id": "68e08df89e798a708ef8c9fe",
-      "id": "19P2Z17Y",
-      "name": "BlazBlue Calamity trigger",
-      "image": "1781492439208-a4e3038b.webp",
-      "format": 4,
-      "language": "Español-Ingles",
-      "genre": [
-        32,
-        7
-      ],
-      "size": "936MB",
-      "downloadMethods": [
-        {
-          "type": "terabox",
-          "link": "https://1024terabox.com/s/1oFNeVPZaGKArveqWtthmew",
-          "_id": "6a2f6ad814dabecb3ed00cb9"
-        }
-      ],
-      "emulatorId": 3,
-      "captures": [],
-      "__v": 0,
-      "createdAt": "2025-10-04T03:01:12.241Z",
-      "updatedAt": "2026-06-15T03:00:40.899Z",
-      "oldImage": "HzoEOjHpqj.webp",
-      "gameplayLink": "",
-      "isUpdate": true
-    },
-    {
-      "_id": "68e08df89e798a708ef8ca02",
-      "id": "sztm_0Ol",
-      "name": "Bomberman",
-      "image": "1785879321330-a6ccc5aa.webp",
-      "format": 4,
-      "language": "Español-Ingles",
-      "genre": [
-        2,
-        28
-      ],
-      "size": "156MB",
-      "downloadMethods": [
-        {
-          "type": "terabox",
-          "link": "https://1024terabox.com/s/1wJTuUNit0MV1_H2PGzdj4A",
-          "_id": "6a725b1a7d9816a180dd44ed"
-        }
-      ],
-      "emulatorId": 3,
-      "captures": [],
-      "__v": 0,
-      "createdAt": "2025-10-04T03:01:12.241Z",
-      "updatedAt": "2026-08-04T21:35:22.841Z",
-      "oldImage": "AW3zI0Kuod.webp",
+      "updatedAt": "2026-11-24T01:21:13.306Z",
+      "oldImage": "qWQQhqoKcw.webp",
       "gameplayLink": "",
       "isUpdate": true
     },
@@ -23927,93 +23897,63 @@
       "isUpdate": true
     },
     {
-      "_id": "68e08df89e798a708ef8ca0c",
-      "id": "YmwSBoB9",
-      "name": "Little Big planet [Special Edition]",
-      "image": "1795483271558-7832a87b.webp",
+      "_id": "68e08df89e798a708ef8c9fc",
+      "id": "bOcEkrqv",
+      "name": "Blade Dancer Lineage Of Light",
+      "image": "1795482331674-e007b05e.webp",
       "format": 4,
       "language": "Español-Ingles",
       "genre": [
-        3,
-        1,
-        113
+        41,
+        2,
+        3
       ],
-      "size": "1,3GB",
+      "size": "1,4GB",
       "downloadMethods": [
         {
           "type": "terabox",
-          "link": "https://1024terabox.com/s/16pIAe80_0yYNy5lBuG0dSw",
-          "_id": "6b04e6899cedb5d982c44b56"
+          "link": "https://1024terabox.com/s/1fROH4Zj6QTKQzXtKGZ2VyQ",
+          "_id": "6b04e2dd9cedb5d982c3be48"
         }
       ],
       "emulatorId": 3,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:12.241Z",
-      "updatedAt": "2026-11-24T01:21:13.306Z",
-      "oldImage": "qWQQhqoKcw.webp",
+      "updatedAt": "2026-11-24T01:05:33.421Z",
+      "oldImage": "xvEPE4-q_n.webp",
       "gameplayLink": "",
       "isUpdate": true
     },
     {
-      "_id": "68e08df89e798a708ef8ca28",
-      "id": "jP4CSCkd",
-      "name": "Madden NFL 13",
-      "image": "1795364052664-f1a18dbc.webp",
-      "format": 5,
-      "language": "Multi-Idioma",
+      "_id": "68e08df89e798a708ef8ca04",
+      "id": "MGVHga6i",
+      "name": "Bomberman Land",
+      "image": "1782052372048-cc91c2a0.webp",
+      "format": 4,
+      "language": "Español-Ingles",
       "genre": [
-        4
+        69,
+        68,
+        3,
+        71
       ],
-      "size": "4,3GB",
+      "size": "510MB",
       "downloadMethods": [
         {
           "type": "terabox",
-          "link": "https://1024terabox.com/s/16okBy_h__oqx6dbZdyTVGA",
-          "_id": "6b0314d69cedb5d982c3043f"
+          "link": "https://1024terabox.com/s/19PnmM0YeY4xv_KiW4jx6pQ",
+          "_id": "6a37f61514dabecb3ed14654"
         }
       ],
-      "emulatorId": 5,
+      "emulatorId": 3,
       "captures": [],
       "__v": 0,
-      "createdAt": "2025-10-04T03:01:12.242Z",
-      "updatedAt": "2026-11-22T16:14:14.790Z",
-      "oldImage": "ejLC9iC_Hz.webp",
+      "createdAt": "2025-10-04T03:01:12.241Z",
+      "updatedAt": "2026-06-21T14:32:53.512Z",
+      "oldImage": "TfxUzF-wXH.webp",
       "gameplayLink": "",
       "isUpdate": true
-    },
-    {
-      "_id": "68e08df89e798a708ef8ca70",
-      "id": "gZITCQMN",
-      "name": "Persona 5 Strikers ",
-      "image": "1798225049283-bec2574d.webp",
-      "format": 8,
-      "language": "Multi-Idioma",
-      "genre": [
-        16,
-        19
-      ],
-      "size": "15,1GB",
-      "downloadMethods": [
-        {
-          "type": "terabox",
-          "link": "https://1024terabox.com/s/1F0fePixvY_y2dgNqxViNcw",
-          "_id": "6b2ebc9b2a191d23577c38ae"
-        },
-        {
-          "type": "cutty",
-          "link": "https://cuty.io/gx0CXtUs4LT",
-          "_id": "6b2ebc9b2a191d23577c38af"
-        }
-      ],
-      "emulatorId": 8,
-      "captures": [],
-      "__v": 0,
-      "createdAt": "2025-10-04T03:01:12.242Z",
-      "updatedAt": "2026-12-25T18:57:31.201Z",
-      "oldImage": "1rrKc_aAWz.webp",
-      "isUpdate": true,
-      "gameplayLink": ""
     },
     {
       "isUpdate": false,
@@ -24040,34 +23980,6 @@
       "createdAt": "2025-10-04T03:01:12.242Z",
       "updatedAt": "2026-06-12T04:32:54.345Z",
       "oldImage": "iymK5rWHzT.webp"
-    },
-    {
-      "_id": "68e08df89e798a708ef8ca46",
-      "id": "dJBdL0yt",
-      "name": "Phineas and Ferb - Quest for Cool Stuff (USA)",
-      "image": "1795197435772-ecf8927c.webp",
-      "format": 5,
-      "language": "Multi-Idioma",
-      "genre": [
-        3,
-        1
-      ],
-      "size": "211MB",
-      "downloadMethods": [
-        {
-          "type": "terabox",
-          "link": "https://1024terabox.com/s/1RVEeBX2mqyIJrLhNwK_hsA",
-          "_id": "6b0089fd9cedb5d982c1e4e5"
-        }
-      ],
-      "emulatorId": 5,
-      "captures": [],
-      "__v": 0,
-      "createdAt": "2025-10-04T03:01:12.242Z",
-      "updatedAt": "2026-11-20T17:57:17.699Z",
-      "oldImage": "iRpptvI-07.webp",
-      "gameplayLink": "",
-      "isUpdate": true
     },
     {
       "_id": "68e08df89e798a708ef8ca72",
@@ -24102,34 +24014,6 @@
       "gameplayLink": ""
     },
     {
-      "_id": "68e08df89e798a708ef8ca4e",
-      "id": "nrjtR9YC",
-      "name": "PAPER MARIO Color Splash (USA)",
-      "image": "eyNJoMCYkD.webp",
-      "format": 5,
-      "language": "Multi-Idioma",
-      "genre": [
-        7,
-        16
-      ],
-      "size": "6,7 Gb",
-      "downloadMethods": [
-        {
-          "type": "terabox",
-          "link": "https://1024terabox.com/s/1FiIu-_wgrgF_y9qe8Bsdyg",
-          "_id": "68e08df89e798a708ef8ca4f"
-        }
-      ],
-      "emulatorId": 5,
-      "captures": [],
-      "__v": 0,
-      "createdAt": "2025-10-04T03:01:12.242Z",
-      "updatedAt": "2026-11-24T04:29:23.958Z",
-      "oldImage": "eyNJoMCYkD.webp",
-      "gameplayLink": "",
-      "isUpdate": true
-    },
-    {
       "_id": "68e08df89e798a708ef8ca60",
       "id": "3rEJdOo4",
       "name": "Runbow Deluxe (USA)",
@@ -24158,148 +24042,31 @@
       "isUpdate": true
     },
     {
-      "_id": "68e08df89e798a708ef8ca50",
-      "id": "_djkBr-v",
-      "name": "PAC-MAN and the Ghostly Adventures 2 (USA)",
-      "image": "1795197103550-48c46e87.webp",
+      "_id": "68e08df89e798a708ef8ca28",
+      "id": "jP4CSCkd",
+      "name": "Madden NFL 13",
+      "image": "1795364052664-f1a18dbc.webp",
       "format": 5,
       "language": "Multi-Idioma",
       "genre": [
-        1
+        4
       ],
-      "size": "3,2GB",
+      "size": "4,3GB",
       "downloadMethods": [
         {
           "type": "terabox",
-          "link": "https://1024terabox.com/s/1kt0EvKL9Hko868poOfmdWg",
-          "_id": "6b0088b19cedb5d982c1adc0"
+          "link": "https://1024terabox.com/s/16okBy_h__oqx6dbZdyTVGA",
+          "_id": "6b0314d69cedb5d982c3043f"
         }
       ],
       "emulatorId": 5,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:12.242Z",
-      "updatedAt": "2026-11-20T17:51:45.441Z",
-      "oldImage": "NbD2q5QAhn.webp",
+      "updatedAt": "2026-11-22T16:14:14.790Z",
+      "oldImage": "ejLC9iC_Hz.webp",
       "gameplayLink": "",
       "isUpdate": true
-    },
-    {
-      "_id": "68e08df89e798a708ef8ca4c",
-      "id": "gFGzVtuv",
-      "name": "PIKMIN 3 (USA) (DLC) (v96)",
-      "image": "flMbLt3sUz.webp",
-      "format": 5,
-      "language": "Multi-Idioma",
-      "genre": [
-        28,
-        3
-      ],
-      "size": "4,2 Gb",
-      "downloadMethods": [
-        {
-          "type": "terabox",
-          "link": "https://1024terabox.com/s/1sq46ZXJVYARoKGORe1950A",
-          "_id": "68e08df89e798a708ef8ca4d"
-        }
-      ],
-      "emulatorId": 5,
-      "captures": [],
-      "__v": 0,
-      "createdAt": "2025-10-04T03:01:12.242Z",
-      "updatedAt": "2026-11-24T04:31:03.491Z",
-      "oldImage": "flMbLt3sUz.webp",
-      "gameplayLink": "",
-      "isUpdate": true
-    },
-    {
-      "_id": "68e08df89e798a708ef8ca44",
-      "id": "H4uDlA5j",
-      "name": "RESIDENT EVIL REVELATIONS (USA) (DLC) (v16)",
-      "image": "1795197897606-f32a6743.webp",
-      "format": 5,
-      "language": "Multi-Idioma",
-      "genre": [
-        14,
-        2,
-        9
-      ],
-      "size": "12,7GB",
-      "downloadMethods": [
-        {
-          "type": "terabox",
-          "link": "https://1024terabox.com/s/1LeScEFFrGUjvmnWr4udTLg",
-          "_id": "6b008bcb9cedb5d982c202fe"
-        }
-      ],
-      "emulatorId": 5,
-      "captures": [],
-      "__v": 0,
-      "createdAt": "2025-10-04T03:01:12.242Z",
-      "updatedAt": "2026-11-20T18:04:59.541Z",
-      "oldImage": "GpCwDD-3Ri.webp",
-      "gameplayLink": "",
-      "isUpdate": true
-    },
-    {
-      "_id": "68e08df89e798a708ef8ca10",
-      "id": "sPcQyJ0K",
-      "name": "Kane And Lynch Dog Days 2",
-      "image": "6xbxraWhO_.webp",
-      "format": 3,
-      "language": "Multi-Idioma",
-      "genre": [
-        2,
-        35
-      ],
-      "size": "8.0 Gb",
-      "downloadMethods": [
-        {
-          "type": "terabox",
-          "link": "https://1024terabox.com/s/1QCxH85nwqWUTFWhcQScz5w",
-          "_id": "68e08df89e798a708ef8ca11"
-        }
-      ],
-      "emulatorId": 2,
-      "captures": [],
-      "__v": 0,
-      "createdAt": "2025-10-04T03:01:12.242Z",
-      "updatedAt": "2026-06-12T04:32:54.345Z",
-      "oldImage": "6xbxraWhO_.webp",
-      "isUpdate": true
-    },
-    {
-      "_id": "68e08df89e798a708ef8ca74",
-      "id": "eEbCZIbS",
-      "name": "Persona 4 Golden",
-      "image": "1798224947591-82444cc7.webp",
-      "format": 8,
-      "language": "Multi-Idioma",
-      "genre": [
-        19,
-        16
-      ],
-      "size": "9,8GB",
-      "downloadMethods": [
-        {
-          "type": "terabox",
-          "link": "https://1024terabox.com/s/1S4cvJ_b-ZJwdbOmZJvM8ww",
-          "_id": "6b2ebc352a191d23577c180f"
-        },
-        {
-          "type": "gofile",
-          "link": "https://gofile.io/d/VGq57p",
-          "_id": "6b2ebc352a191d23577c1810"
-        }
-      ],
-      "emulatorId": 8,
-      "captures": [],
-      "__v": 0,
-      "createdAt": "2025-10-04T03:01:12.242Z",
-      "updatedAt": "2026-12-25T18:55:49.274Z",
-      "oldImage": "y2Om6LAcyM.webp",
-      "isUpdate": true,
-      "gameplayLink": ""
     },
     {
       "_id": "68e08df89e798a708ef8ca3a",
@@ -24325,6 +24092,34 @@
       "createdAt": "2025-10-04T03:01:12.242Z",
       "updatedAt": "2026-11-20T17:12:23.616Z",
       "oldImage": "po-3B23NiQ.webp",
+      "gameplayLink": "",
+      "isUpdate": true
+    },
+    {
+      "_id": "68e08df89e798a708ef8ca46",
+      "id": "dJBdL0yt",
+      "name": "Phineas and Ferb - Quest for Cool Stuff (USA)",
+      "image": "1795197435772-ecf8927c.webp",
+      "format": 5,
+      "language": "Multi-Idioma",
+      "genre": [
+        3,
+        1
+      ],
+      "size": "211MB",
+      "downloadMethods": [
+        {
+          "type": "terabox",
+          "link": "https://1024terabox.com/s/1RVEeBX2mqyIJrLhNwK_hsA",
+          "_id": "6b0089fd9cedb5d982c1e4e5"
+        }
+      ],
+      "emulatorId": 5,
+      "captures": [],
+      "__v": 0,
+      "createdAt": "2025-10-04T03:01:12.242Z",
+      "updatedAt": "2026-11-20T17:57:17.699Z",
+      "oldImage": "iRpptvI-07.webp",
       "gameplayLink": "",
       "isUpdate": true
     },
@@ -24386,84 +24181,30 @@
       "isUpdate": true
     },
     {
-      "isUpdate": false,
-      "_id": "68e08df89e798a708ef8ca40",
-      "id": "WsboiRGW",
-      "name": "Mass Effect 3 Special Edition (USA) (v16)",
-      "image": "ZFskoOyk11.webp",
+      "_id": "68e08df89e798a708ef8ca54",
+      "id": "WuoXasF3",
+      "name": "New SUPER MARIO BROS. U + New SUPER LUIGI U (USA)",
+      "image": "Y-fMBzi-rC.webp",
       "format": 5,
       "language": "Multi-Idioma",
       "genre": [
-        2,
-        16
+        3,
+        1
       ],
-      "size": "16 Gb",
-      "downloadMethods": [
-        {
-          "type": "Terabox",
-          "link": "https://1024terabox.com/s/1TcstSg8GYEP09Lrn0E0Ghw",
-          "_id": "68e08df89e798a708ef8ca41"
-        }
-      ],
-      "emulatorId": 5,
-      "captures": [],
-      "__v": 0,
-      "createdAt": "2025-10-04T03:01:12.242Z",
-      "updatedAt": "2026-06-12T04:32:54.345Z",
-      "oldImage": "ZFskoOyk11.webp"
-    },
-    {
-      "_id": "68e08df89e798a708ef8ca22",
-      "id": "eYDCboGB",
-      "name": "Legend Of Kay Anniversary",
-      "image": "1795364104125-c1cdd84e.webp",
-      "format": 5,
-      "language": "Multi-Idioma",
-      "genre": [
-        7,
-        57
-      ],
-      "size": "3,3GB",
+      "size": "12,9 Gb",
       "downloadMethods": [
         {
           "type": "terabox",
-          "link": "https://1024terabox.com/s/1kM3P7djOdGmunfs7Bz9Tsw",
-          "_id": "6b03150a9cedb5d982c31350"
+          "link": "https://1024terabox.com/s/1vLuPCWDWaod6ZJ3dxFS9pg",
+          "_id": "68e08df89e798a708ef8ca55"
         }
       ],
       "emulatorId": 5,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:12.242Z",
-      "updatedAt": "2026-11-22T16:15:06.311Z",
-      "oldImage": "Yt9GZ4sXIa.webp",
-      "gameplayLink": "",
-      "isUpdate": true
-    },
-    {
-      "_id": "68e08df89e798a708ef8ca32",
-      "id": "-pisnbWK",
-      "name": "Need for Speed Most Wanted U (USA) (v32)",
-      "image": "1795196967653-fad7d13f.webp",
-      "format": 5,
-      "language": "Multi-Idioma",
-      "genre": [
-        13
-      ],
-      "size": "5,5GB",
-      "downloadMethods": [
-        {
-          "type": "terabox",
-          "link": "https://1024terabox.com/s/1A-sIyhRSwK5xRUeHeNIQZA",
-          "_id": "6b0088299cedb5d982c18abc"
-        }
-      ],
-      "emulatorId": 5,
-      "captures": [],
-      "__v": 0,
-      "createdAt": "2025-10-04T03:01:12.242Z",
-      "updatedAt": "2026-11-20T17:49:29.399Z",
-      "oldImage": "xNvRbgKY9D.webp",
+      "updatedAt": "2026-11-24T04:29:54.108Z",
+      "oldImage": "Y-fMBzi-rC.webp",
       "gameplayLink": "",
       "isUpdate": true
     },
@@ -24639,60 +24380,196 @@
       "gameplayLink": ""
     },
     {
-      "_id": "68e08df89e798a708ef8ca34",
-      "id": "DbYV5A_U",
-      "name": "NINJA GAIDEN 3 Razor's Edge (USA) (v80)",
-      "image": "1795196897322-59c29f19.webp",
-      "format": 5,
-      "language": "Multi-Idioma",
-      "genre": [
-        2,
-        3,
-        27
-      ],
-      "size": "5,8GB",
-      "downloadMethods": [
-        {
-          "type": "terabox",
-          "link": "https://1024terabox.com/s/1n6OiuPS4jX_JXyj6GsQkLg",
-          "_id": "6b0087e39cedb5d982c17bba"
-        }
-      ],
-      "emulatorId": 5,
-      "captures": [],
-      "__v": 0,
-      "createdAt": "2025-10-04T03:01:12.242Z",
-      "updatedAt": "2026-11-20T17:48:19.135Z",
-      "oldImage": "UhXPDpOZTT.webp",
-      "gameplayLink": "",
-      "isUpdate": true
-    },
-    {
-      "_id": "68e08df89e798a708ef8ca68",
-      "id": "hHOrzj9Q",
-      "name": "Shakedown Hawaii (USA)",
-      "image": "1795364715716-ee64efaf.webp",
+      "_id": "68e08df89e798a708ef8ca22",
+      "id": "eYDCboGB",
+      "name": "Legend Of Kay Anniversary",
+      "image": "1795364104125-c1cdd84e.webp",
       "format": 5,
       "language": "Multi-Idioma",
       "genre": [
         7,
-        12
+        57
       ],
-      "size": "55MB",
+      "size": "3,3GB",
       "downloadMethods": [
         {
           "type": "terabox",
-          "link": "https://1024terabox.com/s/10eJnvrXEKuspZT99zUEQcQ",
-          "_id": "6b03176d9cedb5d982c36db4"
+          "link": "https://1024terabox.com/s/1kM3P7djOdGmunfs7Bz9Tsw",
+          "_id": "6b03150a9cedb5d982c31350"
         }
       ],
       "emulatorId": 5,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:12.242Z",
-      "updatedAt": "2026-11-22T16:25:17.380Z",
-      "oldImage": "F3W_-xkHZr.webp",
+      "updatedAt": "2026-11-22T16:15:06.311Z",
+      "oldImage": "Yt9GZ4sXIa.webp",
       "gameplayLink": "",
+      "isUpdate": true
+    },
+    {
+      "isUpdate": false,
+      "_id": "68e08df89e798a708ef8ca40",
+      "id": "WsboiRGW",
+      "name": "Mass Effect 3 Special Edition (USA) (v16)",
+      "image": "ZFskoOyk11.webp",
+      "format": 5,
+      "language": "Multi-Idioma",
+      "genre": [
+        2,
+        16
+      ],
+      "size": "16 Gb",
+      "downloadMethods": [
+        {
+          "type": "Terabox",
+          "link": "https://1024terabox.com/s/1TcstSg8GYEP09Lrn0E0Ghw",
+          "_id": "68e08df89e798a708ef8ca41"
+        }
+      ],
+      "emulatorId": 5,
+      "captures": [],
+      "__v": 0,
+      "createdAt": "2025-10-04T03:01:12.242Z",
+      "updatedAt": "2026-06-12T04:32:54.345Z",
+      "oldImage": "ZFskoOyk11.webp"
+    },
+    {
+      "_id": "68e08df89e798a708ef8ca10",
+      "id": "sPcQyJ0K",
+      "name": "Kane And Lynch Dog Days 2",
+      "image": "6xbxraWhO_.webp",
+      "format": 3,
+      "language": "Multi-Idioma",
+      "genre": [
+        2,
+        35
+      ],
+      "size": "8.0 Gb",
+      "downloadMethods": [
+        {
+          "type": "terabox",
+          "link": "https://1024terabox.com/s/1QCxH85nwqWUTFWhcQScz5w",
+          "_id": "68e08df89e798a708ef8ca11"
+        }
+      ],
+      "emulatorId": 2,
+      "captures": [],
+      "__v": 0,
+      "createdAt": "2025-10-04T03:01:12.242Z",
+      "updatedAt": "2026-06-12T04:32:54.345Z",
+      "oldImage": "6xbxraWhO_.webp",
+      "isUpdate": true
+    },
+    {
+      "_id": "68e08df89e798a708ef8ca44",
+      "id": "H4uDlA5j",
+      "name": "RESIDENT EVIL REVELATIONS (USA) (DLC) (v16)",
+      "image": "1795197897606-f32a6743.webp",
+      "format": 5,
+      "language": "Multi-Idioma",
+      "genre": [
+        14,
+        2,
+        9
+      ],
+      "size": "12,7GB",
+      "downloadMethods": [
+        {
+          "type": "terabox",
+          "link": "https://1024terabox.com/s/1LeScEFFrGUjvmnWr4udTLg",
+          "_id": "6b008bcb9cedb5d982c202fe"
+        }
+      ],
+      "emulatorId": 5,
+      "captures": [],
+      "__v": 0,
+      "createdAt": "2025-10-04T03:01:12.242Z",
+      "updatedAt": "2026-11-20T18:04:59.541Z",
+      "oldImage": "GpCwDD-3Ri.webp",
+      "gameplayLink": "",
+      "isUpdate": true
+    },
+    {
+      "_id": "68e08df89e798a708ef8ca4c",
+      "id": "gFGzVtuv",
+      "name": "PIKMIN 3 (USA) (DLC) (v96)",
+      "image": "flMbLt3sUz.webp",
+      "format": 5,
+      "language": "Multi-Idioma",
+      "genre": [
+        28,
+        3
+      ],
+      "size": "4,2 Gb",
+      "downloadMethods": [
+        {
+          "type": "terabox",
+          "link": "https://1024terabox.com/s/1sq46ZXJVYARoKGORe1950A",
+          "_id": "68e08df89e798a708ef8ca4d"
+        }
+      ],
+      "emulatorId": 5,
+      "captures": [],
+      "__v": 0,
+      "createdAt": "2025-10-04T03:01:12.242Z",
+      "updatedAt": "2026-11-24T04:31:03.491Z",
+      "oldImage": "flMbLt3sUz.webp",
+      "gameplayLink": "",
+      "isUpdate": true
+    },
+    {
+      "_id": "68e08df89e798a708ef8ca50",
+      "id": "_djkBr-v",
+      "name": "PAC-MAN and the Ghostly Adventures 2 (USA)",
+      "image": "1795197103550-48c46e87.webp",
+      "format": 5,
+      "language": "Multi-Idioma",
+      "genre": [
+        1
+      ],
+      "size": "3,2GB",
+      "downloadMethods": [
+        {
+          "type": "terabox",
+          "link": "https://1024terabox.com/s/1kt0EvKL9Hko868poOfmdWg",
+          "_id": "6b0088b19cedb5d982c1adc0"
+        }
+      ],
+      "emulatorId": 5,
+      "captures": [],
+      "__v": 0,
+      "createdAt": "2025-10-04T03:01:12.242Z",
+      "updatedAt": "2026-11-20T17:51:45.441Z",
+      "oldImage": "NbD2q5QAhn.webp",
+      "gameplayLink": "",
+      "isUpdate": true
+    },
+    {
+      "_id": "68e08df89e798a708ef8ca16",
+      "id": "K64tb0-u",
+      "name": "Mortal Kombat 11 Ultimate Edition",
+      "image": "P8xLzcJgTT.webp",
+      "format": 3,
+      "language": "Multi-Idioma",
+      "genre": [
+        2,
+        24
+      ],
+      "size": "100 Gb",
+      "downloadMethods": [
+        {
+          "type": "terabox",
+          "link": "https://1024terabox.com/s/1el4opdTG951umKHQsQaEqg",
+          "_id": "68e08df89e798a708ef8ca17"
+        }
+      ],
+      "emulatorId": 2,
+      "captures": [],
+      "__v": 0,
+      "createdAt": "2025-10-04T03:01:12.242Z",
+      "updatedAt": "2026-06-12T04:32:54.345Z",
+      "oldImage": "P8xLzcJgTT.webp",
       "isUpdate": true
     },
     {
@@ -24723,113 +24600,178 @@
       "isUpdate": true
     },
     {
-      "_id": "68e08df89e798a708ef8ca5a",
-      "id": "E25Zx-Nq",
-      "name": "Rabbids Land (USA) (v16)",
-      "image": "EKf2_PHZfA.webp",
-      "format": 5,
+      "_id": "68e08df89e798a708ef8ca6e",
+      "id": "yCN_jNhw",
+      "name": "Persona 5 Royal",
+      "image": "1798225000415-4dd4a8d3.webp",
+      "format": 8,
       "language": "Multi-Idioma",
       "genre": [
-        3
+        16,
+        19
       ],
-      "size": "6,2 Gb",
+      "size": "15,2GB",
       "downloadMethods": [
         {
           "type": "terabox",
-          "link": "https://1024terabox.com/s/1ditOqgOhCMGG9_VPzqrAEw",
-          "_id": "68e08df89e798a708ef8ca5b"
+          "link": "https://1024terabox.com/s/1O_r3LfEmPCXeajy8j2Du6Q",
+          "_id": "6b2ebc6a2a191d23577c285d"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/umnmNS",
+          "_id": "6b2ebc6a2a191d23577c285e"
+        }
+      ],
+      "emulatorId": 8,
+      "captures": [],
+      "__v": 0,
+      "createdAt": "2025-10-04T03:01:12.242Z",
+      "updatedAt": "2026-12-25T18:56:42.229Z",
+      "oldImage": "C-16R8eLBu.webp",
+      "isUpdate": true,
+      "gameplayLink": ""
+    },
+    {
+      "_id": "68e08df89e798a708ef8ca5c",
+      "id": "zyPAJdzy",
+      "name": "Rapala Pro Bass Fishing (USA)",
+      "image": "1795194073825-36dbb8dc.webp",
+      "format": 5,
+      "language": "Multi-Idioma",
+      "genre": [
+        4
+      ],
+      "size": "4,4GB",
+      "downloadMethods": [
+        {
+          "type": "terabox",
+          "link": "https://1024terabox.com/s/1rL5y2tevGRfLpuzpofgmwg",
+          "_id": "6b007cdb9cedb5d982c09f98"
         }
       ],
       "emulatorId": 5,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:12.242Z",
-      "updatedAt": "2026-11-24T04:31:55.847Z",
-      "oldImage": "EKf2_PHZfA.webp",
+      "updatedAt": "2026-11-20T17:01:15.846Z",
+      "oldImage": "-e_5gwbpXT.webp",
       "gameplayLink": "",
       "isUpdate": true
     },
     {
-      "isUpdate": false,
-      "_id": "68e08df89e798a708ef8ca58",
-      "id": "6m6jXMap",
-      "name": "RISE OF THE GUARDIANS (USA)",
-      "image": "Prh84CISZj.webp",
+      "_id": "68e08df89e798a708ef8ca32",
+      "id": "-pisnbWK",
+      "name": "Need for Speed Most Wanted U (USA) (v32)",
+      "image": "1795196967653-fad7d13f.webp",
       "format": 5,
       "language": "Multi-Idioma",
       "genre": [
-        7
+        13
       ],
-      "size": "2,3 gb",
-      "downloadMethods": [
-        {
-          "type": "Terabox",
-          "link": "https://1024terabox.com/s/1AcBynOOtFpij1P47l1T3xA",
-          "_id": "68e08df89e798a708ef8ca59"
-        }
-      ],
-      "emulatorId": 5,
-      "captures": [],
-      "__v": 0,
-      "createdAt": "2025-10-04T03:01:12.242Z",
-      "updatedAt": "2026-06-12T04:32:54.345Z",
-      "oldImage": "Prh84CISZj.webp"
-    },
-    {
-      "_id": "68e08df89e798a708ef8ca56",
-      "id": "fUodemuZ",
-      "name": "New SUPER MARIO BROS. U (USA) (DLC) (v64)",
-      "image": "1kvqSwbTn7.webp",
-      "format": 5,
-      "language": "Multi-Idioma",
-      "genre": [
-        3,
-        1
-      ],
-      "size": "1,2 Gb",
+      "size": "5,5GB",
       "downloadMethods": [
         {
           "type": "terabox",
-          "link": "https://1024terabox.com/s/1dcuDJpbN1_YLSVsWoATi1Q",
-          "_id": "68e08df89e798a708ef8ca57"
+          "link": "https://1024terabox.com/s/1A-sIyhRSwK5xRUeHeNIQZA",
+          "_id": "6b0088299cedb5d982c18abc"
         }
       ],
       "emulatorId": 5,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:12.242Z",
-      "updatedAt": "2026-11-24T04:26:11.056Z",
-      "isUpdate": true,
-      "oldImage": "1kvqSwbTn7.webp",
-      "gameplayLink": ""
+      "updatedAt": "2026-11-20T17:49:29.399Z",
+      "oldImage": "xNvRbgKY9D.webp",
+      "gameplayLink": "",
+      "isUpdate": true
     },
     {
-      "_id": "68e08df89e798a708ef8ca1c",
-      "id": "O_4bvu8Y",
-      "name": "LEGO Marvel Avengers",
-      "image": "1795364221425-b58c250e.webp",
+      "_id": "68e08df89e798a708ef8ca4e",
+      "id": "nrjtR9YC",
+      "name": "PAPER MARIO Color Splash (USA)",
+      "image": "eyNJoMCYkD.webp",
       "format": 5,
       "language": "Multi-Idioma",
       "genre": [
         7,
-        44,
-        45,
-        12
+        16
       ],
-      "size": "8,1GB",
+      "size": "6,7 Gb",
       "downloadMethods": [
         {
           "type": "terabox",
-          "link": "https://1024terabox.com/s/1utMv4Ui9mar75cD9ChUJtg",
-          "_id": "6b03157f9cedb5d982c3316c"
+          "link": "https://1024terabox.com/s/1FiIu-_wgrgF_y9qe8Bsdyg",
+          "_id": "68e08df89e798a708ef8ca4f"
         }
       ],
       "emulatorId": 5,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:12.242Z",
-      "updatedAt": "2026-11-22T16:17:03.424Z",
-      "oldImage": "w0bB4jRuvx.webp",
+      "updatedAt": "2026-11-24T04:29:23.958Z",
+      "oldImage": "eyNJoMCYkD.webp",
+      "gameplayLink": "",
+      "isUpdate": true
+    },
+    {
+      "_id": "68e08df89e798a708ef8ca70",
+      "id": "gZITCQMN",
+      "name": "Persona 5 Strikers ",
+      "image": "1798225049283-bec2574d.webp",
+      "format": 8,
+      "language": "Multi-Idioma",
+      "genre": [
+        16,
+        19
+      ],
+      "size": "15,1GB",
+      "downloadMethods": [
+        {
+          "type": "terabox",
+          "link": "https://1024terabox.com/s/1F0fePixvY_y2dgNqxViNcw",
+          "_id": "6b2ebc9b2a191d23577c38ae"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/gx0CXtUs4LT",
+          "_id": "6b2ebc9b2a191d23577c38af"
+        }
+      ],
+      "emulatorId": 8,
+      "captures": [],
+      "__v": 0,
+      "createdAt": "2025-10-04T03:01:12.242Z",
+      "updatedAt": "2026-12-25T18:57:31.201Z",
+      "oldImage": "1rrKc_aAWz.webp",
+      "isUpdate": true,
+      "gameplayLink": ""
+    },
+    {
+      "_id": "68e08df89e798a708ef8ca1a",
+      "id": "pXazO5lz",
+      "name": "LEGO Jurassic World",
+      "image": "1795364263804-e4f3984b.webp",
+      "format": 5,
+      "language": "Multi-Idioma",
+      "genre": [
+        7,
+        44
+      ],
+      "size": "5,9GB",
+      "downloadMethods": [
+        {
+          "type": "terabox",
+          "link": "https://1024terabox.com/s/151kbY96mKkFa02lYhkAbUw",
+          "_id": "6b0315a99cedb5d982c3407c"
+        }
+      ],
+      "emulatorId": 5,
+      "captures": [],
+      "__v": 0,
+      "createdAt": "2025-10-04T03:01:12.242Z",
+      "updatedAt": "2026-11-22T16:17:45.771Z",
+      "oldImage": "78iZn_DxkM.webp",
       "gameplayLink": "",
       "isUpdate": true
     },
@@ -24862,58 +24804,175 @@
       "isUpdate": true
     },
     {
-      "_id": "68e08df89e798a708ef8ca54",
-      "id": "WuoXasF3",
-      "name": "New SUPER MARIO BROS. U + New SUPER LUIGI U (USA)",
-      "image": "Y-fMBzi-rC.webp",
+      "_id": "68e08df89e798a708ef8ca56",
+      "id": "fUodemuZ",
+      "name": "New SUPER MARIO BROS. U (USA) (DLC) (v64)",
+      "image": "1kvqSwbTn7.webp",
       "format": 5,
       "language": "Multi-Idioma",
       "genre": [
         3,
         1
       ],
-      "size": "12,9 Gb",
+      "size": "1,2 Gb",
       "downloadMethods": [
         {
           "type": "terabox",
-          "link": "https://1024terabox.com/s/1vLuPCWDWaod6ZJ3dxFS9pg",
-          "_id": "68e08df89e798a708ef8ca55"
+          "link": "https://1024terabox.com/s/1dcuDJpbN1_YLSVsWoATi1Q",
+          "_id": "68e08df89e798a708ef8ca57"
         }
       ],
       "emulatorId": 5,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:12.242Z",
-      "updatedAt": "2026-11-24T04:29:54.108Z",
-      "oldImage": "Y-fMBzi-rC.webp",
-      "gameplayLink": "",
-      "isUpdate": true
+      "updatedAt": "2026-11-24T04:26:11.056Z",
+      "isUpdate": true,
+      "oldImage": "1kvqSwbTn7.webp",
+      "gameplayLink": ""
     },
     {
-      "_id": "68e08df89e798a708ef8ca16",
-      "id": "K64tb0-u",
-      "name": "Mortal Kombat 11 Ultimate Edition",
-      "image": "P8xLzcJgTT.webp",
-      "format": 3,
+      "isUpdate": false,
+      "_id": "68e08df89e798a708ef8ca58",
+      "id": "6m6jXMap",
+      "name": "RISE OF THE GUARDIANS (USA)",
+      "image": "Prh84CISZj.webp",
+      "format": 5,
       "language": "Multi-Idioma",
       "genre": [
-        2,
-        24
+        7
       ],
-      "size": "100 Gb",
+      "size": "2,3 gb",
       "downloadMethods": [
         {
-          "type": "terabox",
-          "link": "https://1024terabox.com/s/1el4opdTG951umKHQsQaEqg",
-          "_id": "68e08df89e798a708ef8ca17"
+          "type": "Terabox",
+          "link": "https://1024terabox.com/s/1AcBynOOtFpij1P47l1T3xA",
+          "_id": "68e08df89e798a708ef8ca59"
         }
       ],
-      "emulatorId": 2,
+      "emulatorId": 5,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:12.242Z",
       "updatedAt": "2026-06-12T04:32:54.345Z",
-      "oldImage": "P8xLzcJgTT.webp",
+      "oldImage": "Prh84CISZj.webp"
+    },
+    {
+      "_id": "68e08df89e798a708ef8ca5a",
+      "id": "E25Zx-Nq",
+      "name": "Rabbids Land (USA) (v16)",
+      "image": "EKf2_PHZfA.webp",
+      "format": 5,
+      "language": "Multi-Idioma",
+      "genre": [
+        3
+      ],
+      "size": "6,2 Gb",
+      "downloadMethods": [
+        {
+          "type": "terabox",
+          "link": "https://1024terabox.com/s/1ditOqgOhCMGG9_VPzqrAEw",
+          "_id": "68e08df89e798a708ef8ca5b"
+        }
+      ],
+      "emulatorId": 5,
+      "captures": [],
+      "__v": 0,
+      "createdAt": "2025-10-04T03:01:12.242Z",
+      "updatedAt": "2026-11-24T04:31:55.847Z",
+      "oldImage": "EKf2_PHZfA.webp",
+      "gameplayLink": "",
+      "isUpdate": true
+    },
+    {
+      "_id": "68e08df89e798a708ef8ca68",
+      "id": "hHOrzj9Q",
+      "name": "Shakedown Hawaii (USA)",
+      "image": "1795364715716-ee64efaf.webp",
+      "format": 5,
+      "language": "Multi-Idioma",
+      "genre": [
+        7,
+        12
+      ],
+      "size": "55MB",
+      "downloadMethods": [
+        {
+          "type": "terabox",
+          "link": "https://1024terabox.com/s/10eJnvrXEKuspZT99zUEQcQ",
+          "_id": "6b03176d9cedb5d982c36db4"
+        }
+      ],
+      "emulatorId": 5,
+      "captures": [],
+      "__v": 0,
+      "createdAt": "2025-10-04T03:01:12.242Z",
+      "updatedAt": "2026-11-22T16:25:17.380Z",
+      "oldImage": "F3W_-xkHZr.webp",
+      "gameplayLink": "",
+      "isUpdate": true
+    },
+    {
+      "_id": "68e08df89e798a708ef8ca74",
+      "id": "eEbCZIbS",
+      "name": "Persona 4 Golden",
+      "image": "1798224947591-82444cc7.webp",
+      "format": 8,
+      "language": "Multi-Idioma",
+      "genre": [
+        19,
+        16
+      ],
+      "size": "9,8GB",
+      "downloadMethods": [
+        {
+          "type": "terabox",
+          "link": "https://1024terabox.com/s/1S4cvJ_b-ZJwdbOmZJvM8ww",
+          "_id": "6b2ebc352a191d23577c180f"
+        },
+        {
+          "type": "gofile",
+          "link": "https://gofile.io/d/VGq57p",
+          "_id": "6b2ebc352a191d23577c1810"
+        }
+      ],
+      "emulatorId": 8,
+      "captures": [],
+      "__v": 0,
+      "createdAt": "2025-10-04T03:01:12.242Z",
+      "updatedAt": "2026-12-25T18:55:49.274Z",
+      "oldImage": "y2Om6LAcyM.webp",
+      "isUpdate": true,
+      "gameplayLink": ""
+    },
+    {
+      "_id": "68e08df89e798a708ef8ca1c",
+      "id": "O_4bvu8Y",
+      "name": "LEGO Marvel Avengers",
+      "image": "1795364221425-b58c250e.webp",
+      "format": 5,
+      "language": "Multi-Idioma",
+      "genre": [
+        7,
+        44,
+        45,
+        12
+      ],
+      "size": "8,1GB",
+      "downloadMethods": [
+        {
+          "type": "terabox",
+          "link": "https://1024terabox.com/s/1utMv4Ui9mar75cD9ChUJtg",
+          "_id": "6b03157f9cedb5d982c3316c"
+        }
+      ],
+      "emulatorId": 5,
+      "captures": [],
+      "__v": 0,
+      "createdAt": "2025-10-04T03:01:12.242Z",
+      "updatedAt": "2026-11-22T16:17:03.424Z",
+      "oldImage": "w0bB4jRuvx.webp",
+      "gameplayLink": "",
       "isUpdate": true
     },
     {
@@ -25091,6 +25150,63 @@
       "gameplayLink": ""
     },
     {
+      "_id": "68e08df89e798a708ef8ca34",
+      "id": "DbYV5A_U",
+      "name": "NINJA GAIDEN 3 Razor's Edge (USA) (v80)",
+      "image": "1795196897322-59c29f19.webp",
+      "format": 5,
+      "language": "Multi-Idioma",
+      "genre": [
+        2,
+        3,
+        27
+      ],
+      "size": "5,8GB",
+      "downloadMethods": [
+        {
+          "type": "terabox",
+          "link": "https://1024terabox.com/s/1n6OiuPS4jX_JXyj6GsQkLg",
+          "_id": "6b0087e39cedb5d982c17bba"
+        }
+      ],
+      "emulatorId": 5,
+      "captures": [],
+      "__v": 0,
+      "createdAt": "2025-10-04T03:01:12.242Z",
+      "updatedAt": "2026-11-20T17:48:19.135Z",
+      "oldImage": "UhXPDpOZTT.webp",
+      "gameplayLink": "",
+      "isUpdate": true
+    },
+    {
+      "_id": "68e08df89e798a708ef8ca30",
+      "id": "i3YO7QLK",
+      "name": "New SUPER LUIGI U (USA)",
+      "image": "dRWuFo4vv_.webp",
+      "format": 5,
+      "language": "Multi-Idioma",
+      "genre": [
+        7,
+        1
+      ],
+      "size": "1.1 Gb",
+      "downloadMethods": [
+        {
+          "type": "terabox",
+          "link": "https://1024terabox.com/s/1rbDQyCdP0zuU7hB6b1cgeA",
+          "_id": "68e08df89e798a708ef8ca31"
+        }
+      ],
+      "emulatorId": 5,
+      "captures": [],
+      "__v": 0,
+      "createdAt": "2025-10-04T03:01:12.242Z",
+      "updatedAt": "2026-11-24T04:29:57.630Z",
+      "oldImage": "dRWuFo4vv_.webp",
+      "gameplayLink": "",
+      "isUpdate": true
+    },
+    {
       "_id": "68e08df89e798a708ef8ca78",
       "id": "RyNm0snU",
       "name": "Subnautica",
@@ -25125,67 +25241,6 @@
       "gameplayLink": ""
     },
     {
-      "_id": "68e08df89e798a708ef8ca1a",
-      "id": "pXazO5lz",
-      "name": "LEGO Jurassic World",
-      "image": "1795364263804-e4f3984b.webp",
-      "format": 5,
-      "language": "Multi-Idioma",
-      "genre": [
-        7,
-        44
-      ],
-      "size": "5,9GB",
-      "downloadMethods": [
-        {
-          "type": "terabox",
-          "link": "https://1024terabox.com/s/151kbY96mKkFa02lYhkAbUw",
-          "_id": "6b0315a99cedb5d982c3407c"
-        }
-      ],
-      "emulatorId": 5,
-      "captures": [],
-      "__v": 0,
-      "createdAt": "2025-10-04T03:01:12.242Z",
-      "updatedAt": "2026-11-22T16:17:45.771Z",
-      "oldImage": "78iZn_DxkM.webp",
-      "gameplayLink": "",
-      "isUpdate": true
-    },
-    {
-      "_id": "68e08df89e798a708ef8ca6e",
-      "id": "yCN_jNhw",
-      "name": "Persona 5 Royal",
-      "image": "1798225000415-4dd4a8d3.webp",
-      "format": 8,
-      "language": "Multi-Idioma",
-      "genre": [
-        16,
-        19
-      ],
-      "size": "15,2GB",
-      "downloadMethods": [
-        {
-          "type": "terabox",
-          "link": "https://1024terabox.com/s/1O_r3LfEmPCXeajy8j2Du6Q",
-          "_id": "6b2ebc6a2a191d23577c285d"
-        },
-        {
-          "type": "cutty",
-          "link": "https://cuty.io/umnmNS",
-          "_id": "6b2ebc6a2a191d23577c285e"
-        }
-      ],
-      "emulatorId": 8,
-      "captures": [],
-      "__v": 0,
-      "createdAt": "2025-10-04T03:01:12.242Z",
-      "updatedAt": "2026-12-25T18:56:42.229Z",
-      "oldImage": "C-16R8eLBu.webp",
-      "isUpdate": true,
-      "gameplayLink": ""
-    },
-    {
       "_id": "68e08df89e798a708ef8ca24",
       "id": "keQdzVGu",
       "name": "Luv Me Buddies Wonderland",
@@ -25213,58 +25268,98 @@
       "isUpdate": true
     },
     {
-      "_id": "68e08df89e798a708ef8ca30",
-      "id": "i3YO7QLK",
-      "name": "New SUPER LUIGI U (USA)",
-      "image": "dRWuFo4vv_.webp",
-      "format": 5,
+      "_id": "68e08df89e798a708ef8ca92",
+      "id": "X3pMNZUq",
+      "name": "Aliens vs Predator",
+      "image": "1798401925847-ca66a943.webp",
+      "format": 3,
       "language": "Multi-Idioma",
       "genre": [
-        7,
-        1
+        2,
+        20,
+        11
       ],
-      "size": "1.1 Gb",
+      "size": "18,4GB",
       "downloadMethods": [
         {
           "type": "terabox",
-          "link": "https://1024terabox.com/s/1rbDQyCdP0zuU7hB6b1cgeA",
-          "_id": "68e08df89e798a708ef8ca31"
+          "link": "https://terabox.com/s/1Njrp60g_0FTyEkRJkVtHKg",
+          "_id": "6b316f877170794850f66170"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/gOb7",
+          "_id": "6b316f877170794850f66171"
         }
       ],
-      "emulatorId": 5,
+      "emulatorId": 2,
       "captures": [],
       "__v": 0,
-      "createdAt": "2025-10-04T03:01:12.242Z",
-      "updatedAt": "2026-11-24T04:29:57.630Z",
-      "oldImage": "dRWuFo4vv_.webp",
+      "createdAt": "2025-10-04T03:01:12.243Z",
+      "updatedAt": "2026-12-27T20:05:27.750Z",
+      "isUpdate": true,
+      "oldImage": "56S1e9b4V3.webp",
+      "gameplayLink": ""
+    },
+    {
+      "_id": "68e08df89e798a708ef8ca80",
+      "id": "JN8QRODn",
+      "name": "Poppy PlayTime Chapter 3",
+      "image": "1798331393690-2d9397bd.webp",
+      "format": 6,
+      "language": "Multi-Idioma",
+      "genre": [
+        112,
+        20
+      ],
+      "size": "2,2GB",
+      "downloadMethods": [
+        {
+          "type": "terabox",
+          "link": "https://terabox.com/s/1kpUZsaLn6fvJEx2vSkQxPw",
+          "_id": "6b305c037170794850f16d27"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/0WZNj",
+          "_id": "6b305c037170794850f16d28"
+        }
+      ],
+      "emulatorId": 10,
+      "captures": [],
+      "__v": 0,
+      "createdAt": "2025-10-04T03:01:12.243Z",
+      "updatedAt": "2026-12-27T00:29:55.285Z",
+      "oldImage": "D3b1as4L9L.webp",
       "gameplayLink": "",
       "isUpdate": true
     },
     {
-      "_id": "68e08df89e798a708ef8ca5c",
-      "id": "zyPAJdzy",
-      "name": "Rapala Pro Bass Fishing (USA)",
-      "image": "1795194073825-36dbb8dc.webp",
-      "format": 5,
+      "_id": "68e08df89e798a708ef8ca8a",
+      "id": "yKaYhI6Z",
+      "name": "Hitman 2016 ",
+      "image": "hMLJrAJP7G.webp",
+      "format": 3,
       "language": "Multi-Idioma",
       "genre": [
-        4
+        7,
+        8,
+        30
       ],
-      "size": "4,4GB",
+      "size": "45,2 Gb",
       "downloadMethods": [
         {
           "type": "terabox",
-          "link": "https://1024terabox.com/s/1rL5y2tevGRfLpuzpofgmwg",
-          "_id": "6b007cdb9cedb5d982c09f98"
+          "link": "https://1024terabox.com/s/1x5C618b4tjCKvpCRX2qjCA",
+          "_id": "68e08df89e798a708ef8ca8b"
         }
       ],
-      "emulatorId": 5,
+      "emulatorId": 2,
       "captures": [],
       "__v": 0,
-      "createdAt": "2025-10-04T03:01:12.242Z",
-      "updatedAt": "2026-11-20T17:01:15.846Z",
-      "oldImage": "-e_5gwbpXT.webp",
-      "gameplayLink": "",
+      "createdAt": "2025-10-04T03:01:12.243Z",
+      "updatedAt": "2026-06-12T04:32:54.345Z",
+      "oldImage": "hMLJrAJP7G.webp",
       "isUpdate": true
     },
     {
@@ -25304,39 +25399,6 @@
       "gameplayLink": ""
     },
     {
-      "_id": "68e08df89e798a708ef8ca80",
-      "id": "JN8QRODn",
-      "name": "Poppy PlayTime Chapter 3",
-      "image": "1798331393690-2d9397bd.webp",
-      "format": 6,
-      "language": "Multi-Idioma",
-      "genre": [
-        112,
-        20
-      ],
-      "size": "2,2GB",
-      "downloadMethods": [
-        {
-          "type": "terabox",
-          "link": "https://terabox.com/s/1kpUZsaLn6fvJEx2vSkQxPw",
-          "_id": "6b305c037170794850f16d27"
-        },
-        {
-          "type": "cutty",
-          "link": "https://cuty.io/0WZNj",
-          "_id": "6b305c037170794850f16d28"
-        }
-      ],
-      "emulatorId": 10,
-      "captures": [],
-      "__v": 0,
-      "createdAt": "2025-10-04T03:01:12.243Z",
-      "updatedAt": "2026-12-27T00:29:55.285Z",
-      "oldImage": "D3b1as4L9L.webp",
-      "gameplayLink": "",
-      "isUpdate": true
-    },
-    {
       "_id": "68e08df89e798a708ef8ca7a",
       "id": "BHMQxwyy",
       "name": "Poppy PlayTime Chapter 4",
@@ -25370,73 +25432,6 @@
       "isUpdate": true
     },
     {
-      "_id": "68e08df89e798a708ef8ca7e",
-      "id": "YYdMuJcq",
-      "name": "Poppy PlayTime Chapter 2",
-      "image": "1798331186367-497b893f.webp",
-      "format": 6,
-      "language": "Multi-Idioma",
-      "genre": [
-        112,
-        20
-      ],
-      "size": "1,2GB",
-      "downloadMethods": [
-        {
-          "type": "terabox",
-          "link": "https://terabox.com/s/1o-a_yJJxVJmBn9mV7OKuYg",
-          "_id": "6b305b337170794850f15b35"
-        },
-        {
-          "type": "cutty",
-          "link": "https://cuty.io/4HLroZ",
-          "_id": "6b305b337170794850f15b36"
-        }
-      ],
-      "emulatorId": 10,
-      "captures": [],
-      "__v": 0,
-      "createdAt": "2025-10-04T03:01:12.243Z",
-      "updatedAt": "2026-12-27T00:26:27.961Z",
-      "oldImage": "apmgtzCkfW.webp",
-      "gameplayLink": "",
-      "isUpdate": true
-    },
-    {
-      "_id": "68e08df89e798a708ef8caa0",
-      "id": "yte79bff",
-      "name": "Gears Of war 3",
-      "image": "Aojfdsjo-32.webp",
-      "format": 0,
-      "language": "Multi-Idioma",
-      "genre": [
-        2,
-        35,
-        30
-      ],
-      "size": "1.6 Gb",
-      "downloadMethods": [
-        {
-          "type": "terabox",
-          "link": "https://terabox.com/s/15Xi2g1LCywKwhe4dZGzMrA",
-          "_id": "68e08df89e798a708ef8caa1"
-        },
-        {
-          "type": "cutty",
-          "link": "https://cuty.io/0gXk1vMf",
-          "_id": "6b333849717079485007dc16"
-        }
-      ],
-      "emulatorId": 2,
-      "captures": [],
-      "__v": 0,
-      "createdAt": "2025-10-04T03:01:12.243Z",
-      "updatedAt": "2026-12-29T04:34:20.242Z",
-      "oldImage": "Aojfdsjo-32.webp",
-      "gameplayLink": "",
-      "isUpdate": true
-    },
-    {
       "_id": "68e08df89e798a708ef8ca9c",
       "id": "HaS_CAky",
       "name": "Transformers Prime",
@@ -25464,6 +25459,66 @@
       "updatedAt": "2026-11-20T17:04:01.568Z",
       "oldImage": "O0TulmC5AJ.webp",
       "gameplayLink": "",
+      "isUpdate": true
+    },
+    {
+      "_id": "68e08df89e798a708ef8ca84",
+      "id": "zZp_A7gq",
+      "name": "Hitman Contracts",
+      "image": "1798505146955-54147006.webp",
+      "format": 3,
+      "language": "Multi-Idioma",
+      "genre": [
+        7,
+        8,
+        167
+      ],
+      "size": "900MB",
+      "downloadMethods": [
+        {
+          "type": "terabox",
+          "link": "https://1024terabox.com/s/1mNNkaqVDNg2ZhSypwkDweg",
+          "_id": "6b3302bc7170794850000060"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/OLSSjUkBg",
+          "_id": "6b3302bc7170794850000061"
+        }
+      ],
+      "emulatorId": 2,
+      "captures": [],
+      "__v": 0,
+      "createdAt": "2025-10-04T03:01:12.243Z",
+      "updatedAt": "2026-12-29T00:45:48.839Z",
+      "oldImage": "1WPPkqVdpB.webp",
+      "isUpdate": true,
+      "gameplayLink": ""
+    },
+    {
+      "_id": "68e08df89e798a708ef8ca7c",
+      "id": "PmhZyr0j",
+      "name": "Poppy PlayTime Chapter 1",
+      "image": "lnutX8xxdn.webp",
+      "format": 6,
+      "language": "Multi-Idioma",
+      "genre": [
+        31
+      ],
+      "size": "1,0 Gb",
+      "downloadMethods": [
+        {
+          "type": "terabox",
+          "link": "https://1024terabox.com/s/133KH_-poY6eYyqVC105VFA",
+          "_id": "68e08df89e798a708ef8ca7d"
+        }
+      ],
+      "emulatorId": 10,
+      "captures": [],
+      "__v": 0,
+      "createdAt": "2025-10-04T03:01:12.243Z",
+      "updatedAt": "2026-06-12T04:32:54.345Z",
+      "oldImage": "lnutX8xxdn.webp",
       "isUpdate": true
     },
     {
@@ -25500,6 +25555,35 @@
       "isUpdate": true,
       "oldImage": "PDYGg51sb9.webp",
       "gameplayLink": ""
+    },
+    {
+      "_id": "68e08df89e798a708ef8ca82",
+      "id": "1TZgK5O4",
+      "name": "Hitman Blood Money ",
+      "image": "-ZBnAHt_tj.webp",
+      "format": 3,
+      "language": "Multi-Idioma",
+      "genre": [
+        2,
+        3,
+        8,
+        30
+      ],
+      "size": "4,0 Gb",
+      "downloadMethods": [
+        {
+          "type": "terabox",
+          "link": "https://1024terabox.com/s/1Ce3toivprDQBUPKceNt0tg",
+          "_id": "68e08df89e798a708ef8ca83"
+        }
+      ],
+      "emulatorId": 2,
+      "captures": [],
+      "__v": 0,
+      "createdAt": "2025-10-04T03:01:12.243Z",
+      "updatedAt": "2026-06-12T04:32:54.345Z",
+      "isUpdate": true,
+      "oldImage": "-ZBnAHt_tj.webp"
     },
     {
       "_id": "68e08df89e798a708ef8ca90",
@@ -25605,6 +25689,73 @@
       "gameplayLink": ""
     },
     {
+      "_id": "68e08df89e798a708ef8caa0",
+      "id": "yte79bff",
+      "name": "Gears Of war 3",
+      "image": "Aojfdsjo-32.webp",
+      "format": 0,
+      "language": "Multi-Idioma",
+      "genre": [
+        2,
+        35,
+        30
+      ],
+      "size": "1.6 Gb",
+      "downloadMethods": [
+        {
+          "type": "terabox",
+          "link": "https://terabox.com/s/15Xi2g1LCywKwhe4dZGzMrA",
+          "_id": "68e08df89e798a708ef8caa1"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/0gXk1vMf",
+          "_id": "6b333849717079485007dc16"
+        }
+      ],
+      "emulatorId": 2,
+      "captures": [],
+      "__v": 0,
+      "createdAt": "2025-10-04T03:01:12.243Z",
+      "updatedAt": "2026-12-29T04:34:20.242Z",
+      "oldImage": "Aojfdsjo-32.webp",
+      "gameplayLink": "",
+      "isUpdate": true
+    },
+    {
+      "_id": "68e08df89e798a708ef8ca7e",
+      "id": "YYdMuJcq",
+      "name": "Poppy PlayTime Chapter 2",
+      "image": "1798331186367-497b893f.webp",
+      "format": 6,
+      "language": "Multi-Idioma",
+      "genre": [
+        112,
+        20
+      ],
+      "size": "1,2GB",
+      "downloadMethods": [
+        {
+          "type": "terabox",
+          "link": "https://terabox.com/s/1o-a_yJJxVJmBn9mV7OKuYg",
+          "_id": "6b305b337170794850f15b35"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/4HLroZ",
+          "_id": "6b305b337170794850f15b36"
+        }
+      ],
+      "emulatorId": 10,
+      "captures": [],
+      "__v": 0,
+      "createdAt": "2025-10-04T03:01:12.243Z",
+      "updatedAt": "2026-12-27T00:26:27.961Z",
+      "oldImage": "apmgtzCkfW.webp",
+      "gameplayLink": "",
+      "isUpdate": true
+    },
+    {
       "_id": "68e08df89e798a708ef8ca86",
       "id": "78bizS1b",
       "name": "Hitman 3 Deluxe Edition ",
@@ -25696,157 +25847,6 @@
       "isUpdate": true
     },
     {
-      "_id": "68e08df89e798a708ef8ca82",
-      "id": "1TZgK5O4",
-      "name": "Hitman Blood Money ",
-      "image": "-ZBnAHt_tj.webp",
-      "format": 3,
-      "language": "Multi-Idioma",
-      "genre": [
-        2,
-        3,
-        8,
-        30
-      ],
-      "size": "4,0 Gb",
-      "downloadMethods": [
-        {
-          "type": "terabox",
-          "link": "https://1024terabox.com/s/1Ce3toivprDQBUPKceNt0tg",
-          "_id": "68e08df89e798a708ef8ca83"
-        }
-      ],
-      "emulatorId": 2,
-      "captures": [],
-      "__v": 0,
-      "createdAt": "2025-10-04T03:01:12.243Z",
-      "updatedAt": "2026-06-12T04:32:54.345Z",
-      "isUpdate": true,
-      "oldImage": "-ZBnAHt_tj.webp"
-    },
-    {
-      "_id": "68e08df89e798a708ef8ca84",
-      "id": "zZp_A7gq",
-      "name": "Hitman Contracts",
-      "image": "1798505146955-54147006.webp",
-      "format": 3,
-      "language": "Multi-Idioma",
-      "genre": [
-        7,
-        8,
-        167
-      ],
-      "size": "900MB",
-      "downloadMethods": [
-        {
-          "type": "terabox",
-          "link": "https://1024terabox.com/s/1mNNkaqVDNg2ZhSypwkDweg",
-          "_id": "6b3302bc7170794850000060"
-        },
-        {
-          "type": "cutty",
-          "link": "https://cuty.io/OLSSjUkBg",
-          "_id": "6b3302bc7170794850000061"
-        }
-      ],
-      "emulatorId": 2,
-      "captures": [],
-      "__v": 0,
-      "createdAt": "2025-10-04T03:01:12.243Z",
-      "updatedAt": "2026-12-29T00:45:48.839Z",
-      "oldImage": "1WPPkqVdpB.webp",
-      "isUpdate": true,
-      "gameplayLink": ""
-    },
-    {
-      "_id": "68e08df89e798a708ef8ca8a",
-      "id": "yKaYhI6Z",
-      "name": "Hitman 2016 ",
-      "image": "hMLJrAJP7G.webp",
-      "format": 3,
-      "language": "Multi-Idioma",
-      "genre": [
-        7,
-        8,
-        30
-      ],
-      "size": "45,2 Gb",
-      "downloadMethods": [
-        {
-          "type": "terabox",
-          "link": "https://1024terabox.com/s/1x5C618b4tjCKvpCRX2qjCA",
-          "_id": "68e08df89e798a708ef8ca8b"
-        }
-      ],
-      "emulatorId": 2,
-      "captures": [],
-      "__v": 0,
-      "createdAt": "2025-10-04T03:01:12.243Z",
-      "updatedAt": "2026-06-12T04:32:54.345Z",
-      "oldImage": "hMLJrAJP7G.webp",
-      "isUpdate": true
-    },
-    {
-      "_id": "68e08df89e798a708ef8ca7c",
-      "id": "PmhZyr0j",
-      "name": "Poppy PlayTime Chapter 1",
-      "image": "lnutX8xxdn.webp",
-      "format": 6,
-      "language": "Multi-Idioma",
-      "genre": [
-        31
-      ],
-      "size": "1,0 Gb",
-      "downloadMethods": [
-        {
-          "type": "terabox",
-          "link": "https://1024terabox.com/s/133KH_-poY6eYyqVC105VFA",
-          "_id": "68e08df89e798a708ef8ca7d"
-        }
-      ],
-      "emulatorId": 10,
-      "captures": [],
-      "__v": 0,
-      "createdAt": "2025-10-04T03:01:12.243Z",
-      "updatedAt": "2026-06-12T04:32:54.345Z",
-      "oldImage": "lnutX8xxdn.webp",
-      "isUpdate": true
-    },
-    {
-      "_id": "68e08df89e798a708ef8ca92",
-      "id": "X3pMNZUq",
-      "name": "Aliens vs Predator",
-      "image": "1798401925847-ca66a943.webp",
-      "format": 3,
-      "language": "Multi-Idioma",
-      "genre": [
-        2,
-        20,
-        11
-      ],
-      "size": "18,4GB",
-      "downloadMethods": [
-        {
-          "type": "terabox",
-          "link": "https://terabox.com/s/1Njrp60g_0FTyEkRJkVtHKg",
-          "_id": "6b316f877170794850f66170"
-        },
-        {
-          "type": "cutty",
-          "link": "https://cuty.io/gOb7",
-          "_id": "6b316f877170794850f66171"
-        }
-      ],
-      "emulatorId": 2,
-      "captures": [],
-      "__v": 0,
-      "createdAt": "2025-10-04T03:01:12.243Z",
-      "updatedAt": "2026-12-27T20:05:27.750Z",
-      "isUpdate": true,
-      "oldImage": "56S1e9b4V3.webp",
-      "gameplayLink": ""
-    },
-    {
       "_id": "68e08df89e798a708ef8ca94",
       "id": "Cf1wEeKn",
       "name": "Darksiders Genesis",
@@ -25882,34 +25882,6 @@
       "gameplayLink": ""
     },
     {
-      "isUpdate": false,
-      "_id": "68e08df89e798a708ef8caa6",
-      "id": "riyLrs1T",
-      "name": "hollow knight silksong (1.1.5)",
-      "image": "1759155363188-3c71e339.webp",
-      "format": 6,
-      "language": "Multi-Idioma",
-      "genre": [
-        7,
-        9,
-        46
-      ],
-      "size": "1.2 Gb",
-      "downloadMethods": [
-        {
-          "type": "terabox",
-          "link": "https://1024terabox.com/s/1R1g2lIN39Sf4t3QAyHcEnQ",
-          "_id": "68e08df89e798a708ef8caa7"
-        }
-      ],
-      "emulatorId": 10,
-      "captures": [],
-      "__v": 0,
-      "createdAt": "2025-10-08T03:01:12.243Z",
-      "updatedAt": "2026-06-12T04:32:54.345Z",
-      "oldImage": "1759155363188-3c71e339.webp"
-    },
-    {
       "_id": "68e08df89e798a708ef8caa2",
       "id": "HfgSrewpd",
       "name": "Hollow Knight SILKSONG",
@@ -25943,6 +25915,34 @@
       "oldImage": "hol34221423.webp",
       "gameplayLink": "",
       "isUpdate": true
+    },
+    {
+      "isUpdate": false,
+      "_id": "68e08df89e798a708ef8caa6",
+      "id": "riyLrs1T",
+      "name": "hollow knight silksong (1.1.5)",
+      "image": "1759155363188-3c71e339.webp",
+      "format": 6,
+      "language": "Multi-Idioma",
+      "genre": [
+        7,
+        9,
+        46
+      ],
+      "size": "1.2 Gb",
+      "downloadMethods": [
+        {
+          "type": "terabox",
+          "link": "https://1024terabox.com/s/1R1g2lIN39Sf4t3QAyHcEnQ",
+          "_id": "68e08df89e798a708ef8caa7"
+        }
+      ],
+      "emulatorId": 10,
+      "captures": [],
+      "__v": 0,
+      "createdAt": "2025-10-08T03:01:12.243Z",
+      "updatedAt": "2026-06-12T04:32:54.345Z",
+      "oldImage": "1759155363188-3c71e339.webp"
     },
     {
       "_id": "68e08df89e798a708ef8caa4",
@@ -38282,34 +38282,6 @@
       "captures": [],
       "createdAt": "2026-12-28T02:54:57.472Z",
       "updatedAt": "2026-12-28T03:06:29.329Z",
-      "__v": 0
-    },
-    {
-      "_id": "6b32fda17170794850fea132",
-      "id": "pgec1fnA",
-      "name": "Grand Theft Auto 3 The Definitive Edition (GTA)",
-      "image": "1798503839451-b7cbf977.webp",
-      "gameplayLink": "",
-      "format": 3,
-      "language": "Multi-Idioma",
-      "genre": [
-        7,
-        12,
-        39
-      ],
-      "size": "4,4GB",
-      "downloadMethods": [
-        {
-          "type": "cutty",
-          "link": "https://cuty.io/1lJisZs4rDGv",
-          "_id": "6b32fda17170794850fea133"
-        }
-      ],
-      "emulatorId": 2,
-      "isUpdate": false,
-      "captures": [],
-      "createdAt": "2026-12-29T00:24:01.323Z",
-      "updatedAt": "2026-12-29T00:24:01.323Z",
       "__v": 0
     },
     {
