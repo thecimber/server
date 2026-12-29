@@ -18899,29 +18899,31 @@
       "_id": "68e08df79e798a708ef8c894",
       "id": "L-szijec",
       "name": "Phasmophobia",
-      "image": "Phasmophobia.webp",
+      "image": "1798586473155-02b8f3b8.webp",
       "format": 3,
       "language": "Multi-Idioma",
-      "genre": [
-        14,
-        20,
-        31
-      ],
-      "size": "10.5 Gb",
+      "genre": [],
+      "size": "10,5 GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1TQs-8GlD7d2ND3Yndmx-bQ",
-          "_id": "68e08df79e798a708ef8c895"
+          "_id": "6b34406a71707948500b3187"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/NTIYhYY9Je",
+          "_id": "6b34406a71707948500b3188"
         }
       ],
       "emulatorId": 2,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:11.293Z",
-      "updatedAt": "2026-06-12T04:32:54.345Z",
+      "updatedAt": "2026-12-29T23:21:14.909Z",
       "isUpdate": true,
-      "oldImage": "Phasmophobia.webp"
+      "oldImage": "Phasmophobia.webp",
+      "gameplayLink": ""
     },
     {
       "_id": "68e08df79e798a708ef8c87c",
