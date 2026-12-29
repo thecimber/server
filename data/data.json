@@ -27370,29 +27370,37 @@
     {
       "_id": "69ab473bdc8e591e5cb54e61",
       "id": "QLoBhHSB",
-      "name": "Just cause 3",
-      "image": "1772832570668-14c6b066.webp",
+      "name": "Just Cause 3",
+      "image": "1798506002783-7b706452.webp",
       "format": 3,
       "language": "Multi-Idioma",
       "genre": [
-        7,
-        11
+        2,
+        3,
+        35,
+        30
       ],
-      "size": "42 Gb",
+      "size": "42GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1iyZMXaCyQWgZCQC5n33edA",
-          "_id": "69ab473bdc8e591e5cb54e62"
+          "_id": "6b330614717079485000c26c"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/9vlVd",
+          "_id": "6b330614717079485000c26d"
         }
       ],
       "emulatorId": 2,
-      "isUpdate": false,
+      "isUpdate": true,
       "captures": [],
       "createdAt": "2026-03-06T21:29:31.500Z",
-      "updatedAt": "2026-06-12T04:32:54.346Z",
+      "updatedAt": "2026-12-29T01:00:04.634Z",
       "__v": 0,
-      "oldImage": "1772832570668-14c6b066.jpg"
+      "oldImage": "1772832570668-14c6b066.jpg",
+      "gameplayLink": ""
     },
     {
       "_id": "69ab4798dc8e591e5cb55d6b",
@@ -40033,4 +40041,4 @@
       "__v": 0
     }
   ]
-}
+}}
