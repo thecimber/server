@@ -17459,29 +17459,34 @@
       "_id": "68e08df79e798a708ef8c860",
       "id": "oMP1R1DR",
       "name": "Manhunt Collection 1&2",
-      "image": "Manhunt Collection 1&2.webp",
+      "image": "1798513716247-3fe82e33.webp",
       "format": 3,
       "language": "Multi-Idioma",
       "genre": [
-        2,
-        8,
-        31
+        7,
+        20
       ],
-      "size": "5.0 Gb",
+      "size": "5GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1sA9UlWzLKIa1NBv1EiT1yw",
-          "_id": "68e08df79e798a708ef8c861"
+          "_id": "6b332435717079485003b7d7"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/lbnT0o7",
+          "_id": "6b332435717079485003b7d8"
         }
       ],
       "emulatorId": 2,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:11.291Z",
-      "updatedAt": "2026-06-12T04:32:54.345Z",
+      "updatedAt": "2026-12-29T03:08:37.901Z",
       "isUpdate": true,
-      "oldImage": "Manhunt Collection 1&2.webp"
+      "oldImage": "Manhunt Collection 1&2.webp",
+      "gameplayLink": ""
     },
     {
       "isUpdate": false,
