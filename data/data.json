@@ -18151,29 +18151,36 @@
       "_id": "68e08df79e798a708ef8c8be",
       "id": "2PC5MXyS",
       "name": "Resident evil village",
-      "image": "Resident evil village.webp",
+      "image": "1798588046104-8f61f458.webp",
       "format": 3,
       "language": "Multi-Idioma",
       "genre": [
-        2,
+        31,
         21,
-        114,
+        2,
+        75,
         48
       ],
-      "size": "34.2 Gb",
+      "size": "34,2 GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/14MN2ZHOInqsE7bLLMJh8NQ",
-          "_id": "68e08df79e798a708ef8c8bf"
+          "_id": "6b34468f71707948500d910c"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/0NM2q1Rb",
+          "_id": "6b34468f71707948500d910d"
         }
       ],
       "emulatorId": 2,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:11.293Z",
-      "updatedAt": "2026-06-12T04:32:54.345Z",
-      "oldImage": "Resident evil village.webp"
+      "updatedAt": "2026-12-29T23:47:27.764Z",
+      "oldImage": "Resident evil village.webp",
+      "gameplayLink": ""
     },
     {
       "_id": "68e08df79e798a708ef8c8b2",
