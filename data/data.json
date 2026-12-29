@@ -18081,7 +18081,6 @@
       "isUpdate": true
     },
     {
-      "isUpdate": false,
       "_id": "68e08df79e798a708ef8c87e",
       "id": "gMRAjEXC",
       "name": "Need For Speed Most Wanted 2012",
@@ -18109,9 +18108,10 @@
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:11.293Z",
-      "updatedAt": "2026-12-29T04:20:58.780Z",
+      "updatedAt": "2026-12-29T04:22:01.613Z",
       "oldImage": "Need For Speed Most Wanted 2012.webp",
-      "gameplayLink": ""
+      "gameplayLink": "",
+      "isUpdate": true
     },
     {
       "_id": "68e08df79e798a708ef8c89a",
