@@ -17074,28 +17074,33 @@
       "_id": "68e08df69e798a708ef8c845",
       "id": "KS4P8bfP",
       "name": "Jump King Quest v0.2.0.336",
-      "image": "G9MWdnh0TC.webp",
+      "image": "1798505567693-f92bbe26.webp",
       "format": 3,
       "language": "Multi-Idioma",
       "genre": [
         1,
-        32,
-        37
+        53
       ],
-      "size": "1.6 Gb",
+      "size": "1,6GB",
       "downloadMethods": [
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/cOM0KgL",
+          "_id": "6b330461717079485000860f"
+        },
         {
           "type": "Terabox",
           "link": "https://1024terabox.com/s/1Ntiuw2b_KrB1ooIZmgaLaw",
-          "_id": "68e08df69e798a708ef8c846"
+          "_id": "6b3304617170794850008610"
         }
       ],
       "emulatorId": 2,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:10.638Z",
-      "updatedAt": "2026-06-12T04:32:54.345Z",
-      "oldImage": "G9MWdnh0TC.webp"
+      "updatedAt": "2026-12-29T00:52:49.540Z",
+      "oldImage": "G9MWdnh0TC.webp",
+      "gameplayLink": ""
     },
     {
       "_id": "68e08df69e798a708ef8c841",
