@@ -31645,7 +31645,7 @@
       "_id": "6a010b1a60af684b0092349d",
       "id": "3DIOEDf2",
       "name": "Life Is Strange Remastered Collection",
-      "image": "1778453273523-5cb40e97.webp",
+      "image": "1798512907038-cde6f979.webp",
       "format": 3,
       "language": "Multi-Idioma",
       "genre": [
@@ -31654,21 +31654,27 @@
         104,
         105
       ],
-      "size": "36 Gb",
+      "size": "36GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1r01AR6cQ_eNUQZHuCsFK4w",
-          "_id": "6a010b1a60af684b0092349e"
+          "_id": "6b33210c717079485002e924"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/YatIHSH",
+          "_id": "6b33210c717079485002e925"
         }
       ],
       "emulatorId": 2,
-      "isUpdate": false,
+      "isUpdate": true,
       "captures": [],
       "createdAt": "2026-05-10T22:47:54.618Z",
-      "updatedAt": "2026-06-12T04:32:54.346Z",
+      "updatedAt": "2026-12-29T02:55:08.843Z",
       "__v": 0,
-      "oldImage": "1778453273523-5cb40e97.jpg"
+      "oldImage": "1778453273523-5cb40e97.jpg",
+      "gameplayLink": ""
     },
     {
       "_id": "6a010b7460af684b0092418b",
