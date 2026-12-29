@@ -17524,29 +17524,31 @@
       "_id": "68e08df79e798a708ef8c868",
       "id": "vz4lVdLX",
       "name": "Mind Over Magic",
-      "image": "Mind Over Magic.webp",
+      "image": "1798514502135-e509849b.webp",
       "format": 3,
       "language": "Multi-Idioma",
-      "genre": [
-        19,
-        28,
-        40
-      ],
-      "size": "2.3 Gb",
+      "genre": [],
+      "size": "2,3GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1fHOxPlNrsKnclyLcmEARrg",
-          "_id": "68e08df79e798a708ef8c869"
+          "_id": "6b3327477170794850045e26"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/I7hrYz7SG",
+          "_id": "6b3327477170794850045e27"
         }
       ],
       "emulatorId": 2,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:11.292Z",
-      "updatedAt": "2026-06-12T04:32:54.345Z",
+      "updatedAt": "2026-12-29T03:21:43.864Z",
       "isUpdate": true,
-      "oldImage": "Mind Over Magic.webp"
+      "oldImage": "Mind Over Magic.webp",
+      "gameplayLink": ""
     },
     {
       "_id": "68e08df79e798a708ef8c864",
