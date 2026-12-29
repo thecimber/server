@@ -17287,30 +17287,36 @@
       "isUpdate": false,
       "_id": "68e08df69e798a708ef8c831",
       "id": "h8fcFB8E",
-      "name": "Help Wanted ",
-      "image": "Help Wanted .webp",
+      "name": "Help Wanted",
+      "image": "1798504686313-2e57c4d6.webp",
       "format": 3,
       "language": "Multi-Idioma",
       "genre": [
-        3,
         31,
         21,
+        3,
         50
       ],
-      "size": "10.7 Gb",
+      "size": "10,7GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1rAPFBRQRQKBQ5oBfZD5XRQ",
-          "_id": "68e08df69e798a708ef8c832"
+          "_id": "6b3300f07170794850ff8880"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/fQirwufHa",
+          "_id": "6b3300f07170794850ff8881"
         }
       ],
       "emulatorId": 2,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:10.638Z",
-      "updatedAt": "2026-06-12T04:32:54.345Z",
-      "oldImage": "Help Wanted .webp"
+      "updatedAt": "2026-12-29T00:38:08.151Z",
+      "oldImage": "Help Wanted .webp",
+      "gameplayLink": ""
     },
     {
       "_id": "68e08df69e798a708ef8c839",
