@@ -27619,29 +27619,36 @@
     {
       "_id": "69ab4233dc8e591e5cb50adf",
       "id": "aVL2aBvp",
-      "name": "Need For Speed Undercover ",
-      "image": "1772831282372-bd6ffb74.webp",
+      "name": "Need For Speed Undercover",
+      "image": "1798515722668-79fb21cc.webp",
       "format": 3,
       "language": "Multi-Idioma",
       "genre": [
+        13,
         2,
-        13
+        3
       ],
-      "size": "5.6 Gb",
+      "size": "5,6GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1ANZ02h63N_s5nQXK_00gxQ",
-          "_id": "69ab4233dc8e591e5cb50ae0"
+          "_id": "6b332c0c71707948500583ef"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/oe8S",
+          "_id": "6b332c0c71707948500583f0"
         }
       ],
       "emulatorId": 2,
       "isUpdate": false,
       "captures": [],
       "createdAt": "2026-03-06T21:08:03.451Z",
-      "updatedAt": "2026-06-12T04:32:54.346Z",
+      "updatedAt": "2026-12-29T03:42:04.649Z",
       "__v": 0,
-      "oldImage": "1772831282372-bd6ffb74.jpg"
+      "oldImage": "1772831282372-bd6ffb74.jpg",
+      "gameplayLink": ""
     },
     {
       "_id": "69ab4299dc8e591e5cb51d98",
