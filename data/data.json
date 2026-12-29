@@ -22916,30 +22916,42 @@
     {
       "_id": "68e08df79e798a708ef8c9dd",
       "id": "Civims3f",
-      "name": "LIES OF P ",
-      "image": "YWRPUPWraS.webp",
+      "name": "LIES OF P",
+      "image": "1798512615382-83c3ef8f.webp",
       "format": 3,
       "language": "Multi-Idioma",
       "genre": [
         2,
         3,
-        0
+        57,
+        55
       ],
-      "size": "58.6 Gb",
+      "size": "58,6GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1swTQmRdqacv4nZ5Gezk9TA",
-          "_id": "68e08df79e798a708ef8c9de"
+          "_id": "6b331fe97170794850028253"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/THvckngmfH",
+          "_id": "6b331fe97170794850028254"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/THvckngmfH",
+          "_id": "6b331fe97170794850028255"
         }
       ],
       "emulatorId": 2,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:11.689Z",
-      "updatedAt": "2026-06-12T04:32:54.345Z",
+      "updatedAt": "2026-12-29T02:50:17.101Z",
       "isUpdate": true,
-      "oldImage": "YWRPUPWraS.webp"
+      "oldImage": "YWRPUPWraS.webp",
+      "gameplayLink": ""
     },
     {
       "_id": "68e08df79e798a708ef8c9db",
