@@ -28144,28 +28144,35 @@
       "_id": "69ab47f1dc8e591e5cb56c79",
       "id": "Ij8FAgFL",
       "name": "Saint Seiya soldiers Soul knights Of The zodiac",
-      "image": "1772832753183-7f6429d8.webp",
+      "image": "1798588766628-054b0216.webp",
       "format": 3,
       "language": "Multi-Idioma",
       "genre": [
         2,
-        47
+        24,
+        22
       ],
-      "size": "3.9 Gb",
+      "size": "3GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1Bi14HNSvgf3eW6ZENMNe2g",
-          "_id": "69ab47f1dc8e591e5cb56c7a"
+          "_id": "6b34496071707948500e56cf"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/66IWos3O",
+          "_id": "6b34496071707948500e56d0"
         }
       ],
       "emulatorId": 2,
       "isUpdate": false,
       "captures": [],
       "createdAt": "2026-03-06T21:32:33.843Z",
-      "updatedAt": "2026-06-12T04:32:54.346Z",
+      "updatedAt": "2026-12-29T23:59:28.390Z",
       "__v": 0,
-      "oldImage": "1772832753183-7f6429d8"
+      "oldImage": "1772832753183-7f6429d8",
+      "gameplayLink": ""
     },
     {
       "_id": "69ac4e7adc8e591e5cb57b91",
