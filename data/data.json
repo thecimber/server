@@ -24965,30 +24965,37 @@
     {
       "_id": "68e08df89e798a708ef8ca88",
       "id": "H1J6s4jo",
-      "name": "Hitman 2 Silent Assassin ",
-      "image": "PDYGg51sb9.webp",
+      "name": "Hitman 2 Silent Assassin",
+      "image": "1798504952252-e1248f4e.webp",
       "format": 3,
       "language": "Multi-Idioma",
       "genre": [
-        7,
+        2,
+        3,
         8,
         30
       ],
-      "size": "546 Mb",
+      "size": "546MB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1Onz_htVlShh40ZG9WqE5QQ",
-          "_id": "68e08df89e798a708ef8ca89"
+          "_id": "6b3301fa7170794850ffd85b"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/Cj9RH42JhpW",
+          "_id": "6b3301fa7170794850ffd85c"
         }
       ],
       "emulatorId": 2,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:12.243Z",
-      "updatedAt": "2026-06-12T04:32:54.345Z",
+      "updatedAt": "2026-12-29T00:42:34.178Z",
       "isUpdate": true,
-      "oldImage": "PDYGg51sb9.webp"
+      "oldImage": "PDYGg51sb9.webp",
+      "gameplayLink": ""
     },
     {
       "_id": "68e08df89e798a708ef8ca82",
