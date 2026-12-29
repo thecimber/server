@@ -22732,32 +22732,38 @@
     {
       "_id": "68e08df79e798a708ef8c9cd",
       "id": "bzi4TVgG",
-      "name": "LEGO THE INCREIBLES ",
-      "image": "WfFnv7PxmW.webp",
+      "name": "LEGO THE INCREIBLES",
+      "image": "1798512464816-31f59566.webp",
       "format": 3,
       "language": "Multi-Idioma",
       "genre": [
-        2,
         12,
         44,
         45,
+        2,
         3
       ],
-      "size": "14.5 Gb",
+      "size": "14,5GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1jEGvbyJsdHGcXlV4yyzOcw",
-          "_id": "68e08df79e798a708ef8c9ce"
+          "_id": "6b331f5271707948500244d6"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/6lOXDpx",
+          "_id": "6b331f5271707948500244d7"
         }
       ],
       "emulatorId": 2,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:11.688Z",
-      "updatedAt": "2026-06-12T04:32:54.345Z",
+      "updatedAt": "2026-12-29T02:47:46.791Z",
       "isUpdate": true,
-      "oldImage": "WfFnv7PxmW.webp"
+      "oldImage": "WfFnv7PxmW.webp",
+      "gameplayLink": ""
     },
     {
       "_id": "68e08df79e798a708ef8c9d9",
