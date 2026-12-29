@@ -23048,8 +23048,8 @@
     {
       "_id": "68e08df79e798a708ef8c9e7",
       "id": "k1T0Y9Gj",
-      "name": "LEGO DC SUPER VILLAINS ",
-      "image": "a9QYQ37GLF.webp",
+      "name": "LEGO DC SUPER VILLAINS",
+      "image": "1798506633296-d8658ce3.webp",
       "format": 3,
       "language": "Multi-Idioma",
       "genre": [
@@ -23058,21 +23058,32 @@
         12,
         44
       ],
-      "size": "19.5 Gb",
+      "size": "19,5GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1nwF3ES88g-JnwszeOA2iMQ",
-          "_id": "68e08df79e798a708ef8c9e8"
+          "_id": "6b33088a7170794850019a34"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/psHLUgjI7lIK",
+          "_id": "6b33088a7170794850019a35"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/psHLUgjI7lIK",
+          "_id": "6b33088a7170794850019a36"
         }
       ],
       "emulatorId": 2,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:11.689Z",
-      "updatedAt": "2026-06-12T04:32:54.345Z",
+      "updatedAt": "2026-12-29T01:10:34.938Z",
       "isUpdate": true,
-      "oldImage": "a9QYQ37GLF.webp"
+      "oldImage": "a9QYQ37GLF.webp",
+      "gameplayLink": ""
     },
     {
       "_id": "68e08df79e798a708ef8c9eb",
