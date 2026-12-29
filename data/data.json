@@ -22203,7 +22203,7 @@
       "_id": "68e08df79e798a708ef8c9a7",
       "id": "ZfEWs8SF",
       "name": "No Man’s Sky PC Full Español",
-      "image": "7QmzfygIVv.webp",
+      "image": "1798515831052-0e979268.webp",
       "format": 3,
       "language": "Multi-Idioma",
       "genre": [
@@ -22213,21 +22213,27 @@
         21,
         9
       ],
-      "size": "22.4 Gb",
+      "size": "22,4GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/14ee8vn6sk0mU7RsEzw3pJg",
-          "_id": "68e08df79e798a708ef8c9a8"
+          "_id": "6b332c78717079485005ae18"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/WxzZPIh7krjf",
+          "_id": "6b332c78717079485005ae19"
         }
       ],
       "emulatorId": 2,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:11.680Z",
-      "updatedAt": "2026-06-12T04:32:54.345Z",
+      "updatedAt": "2026-12-29T03:43:52.881Z",
       "isUpdate": true,
-      "oldImage": "7QmzfygIVv.webp"
+      "oldImage": "7QmzfygIVv.webp",
+      "gameplayLink": ""
     },
     {
       "_id": "68e08df79e798a708ef8c973",
