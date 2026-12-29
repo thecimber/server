@@ -22234,15 +22234,21 @@
           "type": "terabox",
           "link": "https://1024terabox.com/s/1m_FdQhtmAQZ2hwvikD8wOA",
           "_id": "68e08df79e798a708ef8c9b0"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/mBuTjDiSux",
+          "_id": "6b3339b5717079485008231a"
         }
       ],
       "emulatorId": 2,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:11.680Z",
-      "updatedAt": "2026-06-12T04:32:54.345Z",
+      "updatedAt": "2026-12-29T04:40:21.122Z",
       "isUpdate": true,
-      "oldImage": "xa3_bIGinG.webp"
+      "oldImage": "xa3_bIGinG.webp",
+      "gameplayLink": ""
     },
     {
       "_id": "68e08df79e798a708ef8c985",
