@@ -16653,29 +16653,34 @@
       "_id": "68e08df69e798a708ef8c843",
       "id": "_z8T7QlO",
       "name": "Jojo's all star battle bizarre adventure",
-      "image": "Jojo's all star battle bizarre adventure.webp",
+      "image": "1798505495196-6a87b165.webp",
       "format": 3,
       "language": "Multi-Idioma",
       "genre": [
-        22,
         24,
-        65,
+        22,
         86
       ],
-      "size": "5.2 Gb",
+      "size": "5,2 GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1qyfBZHksxjGLLURS1lpeYw",
-          "_id": "68e08df69e798a708ef8c844"
+          "_id": "6b33041871707948500071f8"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/f8RhM",
+          "_id": "6b33041871707948500071f9"
         }
       ],
       "emulatorId": 2,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:10.638Z",
-      "updatedAt": "2026-06-12T04:32:54.345Z",
-      "oldImage": "Jojo's all star battle bizarre adventure.webp"
+      "updatedAt": "2026-12-29T00:51:36.961Z",
+      "oldImage": "Jojo's all star battle bizarre adventure.webp",
+      "gameplayLink": ""
     },
     {
       "_id": "68e08df69e798a708ef8c837",
