@@ -18759,11 +18759,10 @@
       "oldImage": "Resident evil 5.webp"
     },
     {
-      "isUpdate": false,
       "_id": "68e08df79e798a708ef8c880",
       "id": "7dpfnG0T",
-      "name": "Need For Speed ProStreet ",
-      "image": "Need For Speed ProStreet .webp",
+      "name": "Need For Speed ProStreet",
+      "image": "1798515596882-47f94c0c.webp",
       "format": 3,
       "language": "Multi-Idioma",
       "genre": [
@@ -18772,20 +18771,32 @@
         86,
         12
       ],
-      "size": "5.7 Gb",
+      "size": "5,7 GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1Oef6SKK8XcP9fmg7X9DiKw",
-          "_id": "68e08df79e798a708ef8c881"
+          "_id": "6b332b8e71707948500544ce"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/4gSpWV00",
+          "_id": "6b332b8e71707948500544cf"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/4gSpWV00",
+          "_id": "6b332b8e71707948500544d0"
         }
       ],
       "emulatorId": 2,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:11.293Z",
-      "updatedAt": "2026-06-12T04:32:54.345Z",
-      "oldImage": "Need For Speed ProStreet .webp"
+      "updatedAt": "2026-12-29T03:39:58.501Z",
+      "oldImage": "Need For Speed ProStreet .webp",
+      "gameplayLink": "",
+      "isUpdate": true
     },
     {
       "_id": "68e08df79e798a708ef8c86a",
