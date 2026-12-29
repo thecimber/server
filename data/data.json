@@ -21187,31 +21187,43 @@
     {
       "_id": "68e08df79e798a708ef8c97b",
       "id": "Ufs4Lzy2",
-      "name": "Metal Gear Solid V Ground Zeroes ",
-      "image": "tOgpfZIUAS.webp",
+      "name": "Metal Gear Solid V Ground Zeroes",
+      "image": "1798514426411-75111a75.webp",
       "format": 3,
       "language": "Multi-Idioma",
       "genre": [
         2,
-        7,
+        3,
         8,
-        29
+        12,
+        87
       ],
-      "size": "3.0 Gb",
+      "size": "3GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1_B62bbDXda3RFPHRJIvGdA",
-          "_id": "68e08df79e798a708ef8c97c"
+          "_id": "6b3326fc7170794850043478"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/4mvmBb",
+          "_id": "6b3326fc7170794850043479"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/4mvmBb",
+          "_id": "6b3326fc717079485004347a"
         }
       ],
       "emulatorId": 2,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:11.680Z",
-      "updatedAt": "2026-06-12T04:32:54.345Z",
+      "updatedAt": "2026-12-29T03:20:28.113Z",
       "isUpdate": true,
-      "oldImage": "tOgpfZIUAS.webp"
+      "oldImage": "tOgpfZIUAS.webp",
+      "gameplayLink": ""
     },
     {
       "isUpdate": false,
