@@ -17284,7 +17284,6 @@
       "oldImage": "Little Nightmares 2.webp"
     },
     {
-      "isUpdate": false,
       "_id": "68e08df69e798a708ef8c831",
       "id": "h8fcFB8E",
       "name": "Help Wanted",
@@ -17314,9 +17313,10 @@
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:10.638Z",
-      "updatedAt": "2026-12-29T00:38:08.151Z",
+      "updatedAt": "2026-12-29T00:38:08.204Z",
       "oldImage": "Help Wanted .webp",
-      "gameplayLink": ""
+      "gameplayLink": "",
+      "isUpdate": true
     },
     {
       "_id": "68e08df69e798a708ef8c839",
