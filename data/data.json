@@ -17689,29 +17689,34 @@
       "isUpdate": false,
       "_id": "68e08df79e798a708ef8c8b6",
       "id": "IYjT5I5y",
-      "name": "Resident Evil 4 hd ultimate edition ",
-      "image": "Resident Evil 4 hd ultimate edition.webp",
-      "format": 3,
+      "name": "Resident Evil 4 hd ultimate edition",
+      "image": "1798588285720-a1085dde.webp",
+      "format": 4,
       "language": "Multi-Idioma",
       "genre": [
         2,
-        14,
-        31
+        112
       ],
-      "size": "11.7 Gb",
+      "size": "11,7GB",
       "downloadMethods": [
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/qyqEHyyYW",
+          "_id": "6b34477f71707948500dbceb"
+        },
         {
           "type": "Terabox",
           "link": "https://1024terabox.com/s/1yX0BGCCUl5gQ0Hrx-i5Xxg",
-          "_id": "68e08df79e798a708ef8c8b7"
+          "_id": "6b34477f71707948500dbcec"
         }
       ],
       "emulatorId": 2,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:11.293Z",
-      "updatedAt": "2026-06-12T04:32:54.345Z",
-      "oldImage": "Resident Evil 4 hd ultimate edition.webp"
+      "updatedAt": "2026-12-29T23:51:27.498Z",
+      "oldImage": "Resident Evil 4 hd ultimate edition.webp",
+      "gameplayLink": ""
     },
     {
       "_id": "68e08df79e798a708ef8c876",
