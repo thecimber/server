@@ -31794,30 +31794,36 @@
       "_id": "69e2ec8c60af684b008bbbe4",
       "id": "ZKnOP6dV",
       "name": "Resident Evil 4 Remake",
-      "image": "1776479751177-e2f124bc.webp",
+      "image": "1798587784825-0d83ddcc.webp",
       "format": 3,
       "language": "Multi-Idioma",
       "genre": [
         2,
         21,
-        31,
+        75,
         48
       ],
-      "size": "72 Gb",
+      "size": "72GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1HYW69x0aHkQxTAT8orqRcg",
-          "_id": "69e2ec8c60af684b008bbbe5"
+          "_id": "6b34458a71707948500d397d"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/qyqEHyyYW",
+          "_id": "6b34458a71707948500d397e"
         }
       ],
       "emulatorId": 2,
       "isUpdate": false,
       "captures": [],
       "createdAt": "2026-04-18T02:29:32.728Z",
-      "updatedAt": "2026-06-12T04:32:54.346Z",
+      "updatedAt": "2026-12-29T23:43:06.743Z",
       "__v": 0,
-      "oldImage": "1776479751177-e2f124bc.jpg"
+      "oldImage": "1776479751177-e2f124bc.jpg",
+      "gameplayLink": ""
     },
     {
       "_id": "69e7062360af684b008f5204",
