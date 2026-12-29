@@ -23049,7 +23049,7 @@
       "_id": "68e08df79e798a708ef8c9e3",
       "id": "Qisn9j2M",
       "name": "LEGO The Lord Of The Rings",
-      "image": "9B6ypJwO0K.webp",
+      "image": "1798512579772-347a1f44.webp",
       "format": 3,
       "language": "Multi-Idioma",
       "genre": [
@@ -23058,21 +23058,32 @@
         12,
         44
       ],
-      "size": "5.8 Gb",
+      "size": "5,8GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1C76Q_RbBVNILK123H0IXog",
-          "_id": "68e08df79e798a708ef8c9e4"
+          "_id": "6b331fc57170794850026dcd"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/DI6SZrBcz",
+          "_id": "6b331fc57170794850026dce"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/DI6SZrBcz",
+          "_id": "6b331fc57170794850026dcf"
         }
       ],
       "emulatorId": 2,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:11.689Z",
-      "updatedAt": "2026-06-12T04:32:54.345Z",
+      "updatedAt": "2026-12-29T02:49:41.436Z",
       "isUpdate": true,
-      "oldImage": "9B6ypJwO0K.webp"
+      "oldImage": "9B6ypJwO0K.webp",
+      "gameplayLink": ""
     },
     {
       "_id": "68e08df79e798a708ef8c9e5",
