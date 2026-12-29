@@ -18493,29 +18493,34 @@
       "_id": "68e08df79e798a708ef8c88c",
       "id": "OnSaxpiV",
       "name": "Outlast 2",
-      "image": "Outlast 2.webp",
+      "image": "1798516050304-5f77e55d.webp",
       "format": 3,
       "language": "Multi-Idioma",
       "genre": [
-        14,
         20,
-        31
+        11
       ],
-      "size": "23.2 Gb",
+      "size": "23,2GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1JLCzzCQH1gzmgY9mbgO9tw",
-          "_id": "68e08df79e798a708ef8c88d"
+          "_id": "6b332d5371707948500617be"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/jXZ1XPa8D",
+          "_id": "6b332d5371707948500617bf"
         }
       ],
       "emulatorId": 2,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:11.293Z",
-      "updatedAt": "2026-06-12T04:32:54.345Z",
+      "updatedAt": "2026-12-29T03:47:31.862Z",
       "isUpdate": true,
-      "oldImage": "Outlast 2.webp"
+      "oldImage": "Outlast 2.webp",
+      "gameplayLink": ""
     },
     {
       "isUpdate": false,
