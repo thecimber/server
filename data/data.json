@@ -16622,31 +16622,36 @@
     {
       "_id": "68e08df69e798a708ef8c851",
       "id": "6TU82Flq",
-      "name": "Lego Batman 3 Beyond Gotham ",
-      "image": "Lego Batman 3 Beyond Gotham.webp",
+      "name": "Lego Batman 3 Beyond Gotham",
+      "image": "1798506318231-d0c20183.webp",
       "format": 3,
       "language": "Multi-Idioma",
       "genre": [
-        3,
-        7,
         44,
+        3,
         45
       ],
-      "size": "8.0 Gb",
+      "size": "8,0 GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1SrUQoj8WHQMXQvNMkRyU1g",
-          "_id": "68e08df69e798a708ef8c852"
+          "_id": "6b3307507170794850012096"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/JGVRgCxEL",
+          "_id": "6b3307507170794850012097"
         }
       ],
       "emulatorId": 2,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:10.638Z",
-      "updatedAt": "2026-06-12T04:32:54.345Z",
+      "updatedAt": "2026-12-29T01:05:20.042Z",
       "isUpdate": true,
-      "oldImage": "Lego Batman 3 Beyond Gotham.webp"
+      "oldImage": "Lego Batman 3 Beyond Gotham.webp",
+      "gameplayLink": ""
     },
     {
       "_id": "68e08df69e798a708ef8c843",
