@@ -22727,17 +22727,23 @@
       "size": "19.6 Gb",
       "downloadMethods": [
         {
-          "type": "Terabox",
+          "type": "terabox",
           "link": "https://1024terabox.com/s/1aHQPaAbsI-aYaqeWRCQr9g",
           "_id": "68e08df79e798a708ef8c9c2"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/OiBmcGuk8Br",
+          "_id": "6b33391c717079485007ff96"
         }
       ],
       "emulatorId": 2,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:11.688Z",
-      "updatedAt": "2026-06-12T04:32:54.345Z",
-      "oldImage": "iQpf3uUyG9.webp"
+      "updatedAt": "2026-12-29T04:37:48.444Z",
+      "oldImage": "iQpf3uUyG9.webp",
+      "gameplayLink": ""
     },
     {
       "_id": "68e08df79e798a708ef8c9d7",
