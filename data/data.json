@@ -18279,30 +18279,32 @@
     {
       "_id": "68e08df79e798a708ef8c86e",
       "id": "tZsA_klg",
-      "name": "Minecraft Story Mode The Complete Adventure ",
-      "image": "Minecraft Story Mode The Complete Adventure.webp",
+      "name": "Minecraft Story Mode The Complete Adventure",
+      "image": "1798514620530-f15e4250.webp",
       "format": 3,
       "language": "Multi-Idioma",
-      "genre": [
-        3,
-        7,
-        23
-      ],
-      "size": "5.8 Gb",
+      "genre": [],
+      "size": "5,8GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/10ZbA2RQxPUI7y_hOaueKJw",
-          "_id": "68e08df79e798a708ef8c86f"
+          "_id": "6b3327be7170794850049cca"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/PCIWLmXWTSvW",
+          "_id": "6b3327be7170794850049ccb"
         }
       ],
       "emulatorId": 2,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:11.293Z",
-      "updatedAt": "2026-06-12T04:32:54.345Z",
+      "updatedAt": "2026-12-29T03:23:42.500Z",
       "isUpdate": true,
-      "oldImage": "Minecraft Story Mode The Complete Adventure.webp"
+      "oldImage": "Minecraft Story Mode The Complete Adventure.webp",
+      "gameplayLink": ""
     },
     {
       "_id": "68e08df79e798a708ef8c894",
