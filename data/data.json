@@ -18280,28 +18280,33 @@
       "_id": "68e08df79e798a708ef8c884",
       "id": "0YcSi22n",
       "name": "Northgard",
-      "image": "Xr7yhUNMr3.webp",
+      "image": "1798515877584-76a5b104.webp",
       "format": 3,
       "language": "Multi-Idioma",
       "genre": [
-        19,
         28
       ],
-      "size": "1.5 Gb",
+      "size": "1,5G",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1hyVTAbyYMjGyrOmeKsDOvQ",
-          "_id": "68e08df79e798a708ef8c885"
+          "_id": "6b332ca7717079485005c339"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/eDNn8NTW",
+          "_id": "6b332ca7717079485005c33a"
         }
       ],
       "emulatorId": 2,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:11.293Z",
-      "updatedAt": "2026-06-12T04:32:54.345Z",
+      "updatedAt": "2026-12-29T03:44:39.346Z",
       "isUpdate": true,
-      "oldImage": "Xr7yhUNMr3.webp"
+      "oldImage": "Xr7yhUNMr3.webp",
+      "gameplayLink": ""
     },
     {
       "_id": "68e08df79e798a708ef8c86e",
