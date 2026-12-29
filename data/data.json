@@ -18429,30 +18429,35 @@
       "_id": "68e08df79e798a708ef8c8a4",
       "id": "9Nz5zX2x",
       "name": "Pushing it! Together - Sisyphus Co-op",
-      "image": "Pushing it! Together - Sisyphus Co-op.webp",
+      "image": "1798587158188-f47371dd.webp",
       "format": 3,
       "language": "Multi-Idioma",
       "genre": [
-        17,
         1,
         52,
         53
       ],
-      "size": "1.4 gb",
+      "size": "1,4GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1kZFkcU0o7_KbR7EVImYhNg",
-          "_id": "68e08df79e798a708ef8c8a5"
+          "_id": "6b34431771707948500c1067"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/JKr42Gd8Fr",
+          "_id": "6b34431771707948500c1068"
         }
       ],
       "emulatorId": 2,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:11.293Z",
-      "updatedAt": "2026-06-12T04:32:54.345Z",
+      "updatedAt": "2026-12-29T23:32:39.870Z",
       "oldImage": "Pushing it! Together - Sisyphus Co-op.webp",
-      "isUpdate": true
+      "isUpdate": true,
+      "gameplayLink": ""
     },
     {
       "_id": "68e08df79e798a708ef8c880",
