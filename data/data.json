@@ -22691,31 +22691,43 @@
     {
       "_id": "68e08df79e798a708ef8c9c5",
       "id": "1z3sFaqo",
-      "name": "LEGO MARVEL SUPER HEROES ",
-      "image": "hy-N6ftTEp.webp",
+      "name": "LEGO MARVEL SUPER HEROES",
+      "image": "1798506958705-c4cf01fc.webp",
       "format": 3,
       "language": "Multi-Idioma",
       "genre": [
-        2,
+        12,
         44,
-        45,
-        7
+        2,
+        3,
+        45
       ],
-      "size": "5.9 Gb",
+      "size": "5,9GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1wDM2TApj4CzOkpW7PnFvTg",
-          "_id": "68e08df79e798a708ef8c9c6"
+          "_id": "6b3309d0717079485001ebad"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/tZqomZR",
+          "_id": "6b3309d0717079485001ebae"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/tZqomZR",
+          "_id": "6b3309d0717079485001ebaf"
         }
       ],
       "emulatorId": 2,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:11.688Z",
-      "updatedAt": "2026-06-12T04:32:54.345Z",
+      "updatedAt": "2026-12-29T01:16:00.585Z",
       "isUpdate": true,
-      "oldImage": "hy-N6ftTEp.webp"
+      "oldImage": "hy-N6ftTEp.webp",
+      "gameplayLink": ""
     },
     {
       "_id": "68e08df79e798a708ef8c9cd",
