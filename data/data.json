@@ -18752,28 +18752,34 @@
       "_id": "68e08df79e798a708ef8c86a",
       "id": "_7l3mXoP",
       "name": "Minecraft Dungeons",
-      "image": "Minecraft Dungeons.webp",
+      "image": "1798514546235-6498be87.webp",
       "format": 3,
       "language": "Multi-Idioma",
       "genre": [
-        16,
-        27
+        2,
+        3
       ],
-      "size": "2.3 Gb",
+      "size": "2,3GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1PTWadggRF_g8-WwxHDu_NQ",
-          "_id": "68e08df79e798a708ef8c86b"
+          "_id": "6b3327747170794850047305"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/1ryN2",
+          "_id": "6b3327747170794850047306"
         }
       ],
       "emulatorId": 2,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:11.293Z",
-      "updatedAt": "2026-06-12T04:32:54.345Z",
+      "updatedAt": "2026-12-29T03:22:28.126Z",
       "isUpdate": true,
-      "oldImage": "Minecraft Dungeons.webp"
+      "oldImage": "Minecraft Dungeons.webp",
+      "gameplayLink": ""
     },
     {
       "isUpdate": false,
