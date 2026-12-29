@@ -17673,7 +17673,6 @@
       "oldImage": "Need For Speed Hot Pursuit 2.webp"
     },
     {
-      "isUpdate": false,
       "_id": "68e08df79e798a708ef8c872",
       "id": "PTlHpEU7",
       "name": "Monaco 2",
@@ -17698,9 +17697,10 @@
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:11.293Z",
-      "updatedAt": "2026-12-29T03:25:07.026Z",
+      "updatedAt": "2026-12-29T03:25:07.061Z",
       "oldImage": "Monaco 2.webp",
-      "gameplayLink": ""
+      "gameplayLink": "",
+      "isUpdate": true
     },
     {
       "isUpdate": false,
