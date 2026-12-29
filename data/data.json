@@ -31510,8 +31510,8 @@
     {
       "_id": "6a0109e460af684b00920125",
       "id": "WVr7MfK3",
-      "name": "Life Is Strange ",
-      "image": "1778452963596-d8536277.webp",
+      "name": "Life Is Strange",
+      "image": "1798512681369-313152d3.webp",
       "format": 3,
       "language": "Multi-Idioma",
       "genre": [
@@ -31520,21 +31520,27 @@
         104,
         105
       ],
-      "size": "14 Gb",
+      "size": "14GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1m8DI6CYPjmu3Hl_n0pCxzw",
-          "_id": "6a0109e460af684b00920126"
+          "_id": "6b33202b71707948500296df"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/cBxHeB1z",
+          "_id": "6b33202b71707948500296e0"
         }
       ],
       "emulatorId": 2,
       "isUpdate": false,
       "captures": [],
       "createdAt": "2026-05-10T22:42:44.717Z",
-      "updatedAt": "2026-06-12T04:32:54.346Z",
+      "updatedAt": "2026-12-29T02:51:23.313Z",
       "__v": 0,
-      "oldImage": "1778452963596-d8536277.jpg"
+      "oldImage": "1778452963596-d8536277.jpg",
+      "gameplayLink": ""
     },
     {
       "_id": "6a010a4560af684b00920dfd",
