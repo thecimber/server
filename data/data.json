@@ -27646,30 +27646,36 @@
     {
       "_id": "69ab4299dc8e591e5cb51d98",
       "id": "O61742b-",
-      "name": "Need For Speed The Run Limited Edition ",
-      "image": "1772831384502-ce5f2fd6.webp",
+      "name": "Need For Speed The Run Limited Edition",
+      "image": "1798515681214-01cd5ed0.webp",
       "format": 3,
       "language": "Multi-Idioma",
       "genre": [
-        2,
         13,
-        42
+        2,
+        3
       ],
-      "size": "11.1 Gb",
+      "size": "11,1GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1YwYYbCYjRc5Anr8pICO5Vw",
-          "_id": "69ab4299dc8e591e5cb51d99"
+          "_id": "6b332be27170794850056ee2"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/wDIiXJEf37v",
+          "_id": "6b332be27170794850056ee3"
         }
       ],
       "emulatorId": 2,
       "isUpdate": false,
       "captures": [],
       "createdAt": "2026-03-06T21:09:45.223Z",
-      "updatedAt": "2026-06-12T04:32:54.346Z",
+      "updatedAt": "2026-12-29T03:41:22.956Z",
       "__v": 0,
-      "oldImage": "1772831384502-ce5f2fd6"
+      "oldImage": "1772831384502-ce5f2fd6",
+      "gameplayLink": ""
     },
     {
       "_id": "69ab4326dc8e591e5cb52c96",
