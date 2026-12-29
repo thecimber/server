@@ -18130,29 +18130,39 @@
       "_id": "68e08df79e798a708ef8c86c",
       "id": "domp5rX_",
       "name": "Minecraft Story Mode Season Two The Complete Adventure (2)",
-      "image": "Minecraft Story Mode Season Two The Complete Adventure (2).webp",
+      "image": "1798514584551-e7a37ed7.webp",
       "format": 3,
       "language": "Multi-Idioma",
       "genre": [
         3,
-        7,
-        23
+        99
       ],
-      "size": "6.6 Gb",
+      "size": "6,6GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1ENYrNcmE_8TyBCYlRkW22A",
-          "_id": "68e08df79e798a708ef8c86d"
+          "_id": "6b33279a71707948500487e2"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/QQ4tC5eu4h",
+          "_id": "6b33279a71707948500487e3"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/QQ4tC5eu4h",
+          "_id": "6b33279a71707948500487e4"
         }
       ],
       "emulatorId": 2,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:11.293Z",
-      "updatedAt": "2026-06-12T04:32:54.345Z",
+      "updatedAt": "2026-12-29T03:23:06.181Z",
       "isUpdate": true,
-      "oldImage": "Minecraft Story Mode Season Two The Complete Adventure (2).webp"
+      "oldImage": "Minecraft Story Mode Season Two The Complete Adventure (2).webp",
+      "gameplayLink": ""
     },
     {
       "isUpdate": false,
