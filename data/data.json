@@ -17493,27 +17493,32 @@
       "_id": "68e08df79e798a708ef8c866",
       "id": "WitqA4DJ",
       "name": "MechaBellum",
-      "image": "MechaBellum.webp",
+      "image": "1798514058377-a3232558.webp",
       "format": 3,
       "language": "Multi-Idioma",
       "genre": [
-        2,
         28
       ],
-      "size": "5.1 Gb",
+      "size": "5,1GB",
       "downloadMethods": [
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/bBqz2jpP",
+          "_id": "6b33258c7170794850040adc"
+        },
         {
           "type": "Terabox",
           "link": "https://1024terabox.com/s/1aKJnDp1n-9-9KNYO_a_gPg",
-          "_id": "68e08df79e798a708ef8c867"
+          "_id": "6b33258c7170794850040add"
         }
       ],
       "emulatorId": 2,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:11.292Z",
-      "updatedAt": "2026-06-12T04:32:54.345Z",
-      "oldImage": "MechaBellum.webp"
+      "updatedAt": "2026-12-29T03:14:20.070Z",
+      "oldImage": "MechaBellum.webp",
+      "gameplayLink": ""
     },
     {
       "_id": "68e08df79e798a708ef8c868",
