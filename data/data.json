@@ -17782,29 +17782,34 @@
       "_id": "68e08df79e798a708ef8c88a",
       "id": "oJ7OWdwk",
       "name": "Outlast",
-      "image": "ANrBF5lzq_.webp",
+      "image": "1798516019142-b7da81ce.webp",
       "format": 3,
       "language": "Multi-Idioma",
       "genre": [
-        14,
         20,
-        31
+        14
       ],
-      "size": "5.0 Gb",
+      "size": "5,00 GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1fbKeATEpKACveceBpXFESg",
-          "_id": "68e08df79e798a708ef8c88b"
+          "_id": "6b332d347170794850060299"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/KqvqTDe7no7F",
+          "_id": "6b332d34717079485006029a"
         }
       ],
       "emulatorId": 2,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:11.293Z",
-      "updatedAt": "2026-06-12T04:32:54.345Z",
+      "updatedAt": "2026-12-29T03:47:00.832Z",
       "isUpdate": true,
-      "oldImage": "ANrBF5lzq_.webp"
+      "oldImage": "ANrBF5lzq_.webp",
+      "gameplayLink": ""
     },
     {
       "_id": "68e08df79e798a708ef8c8a2",
