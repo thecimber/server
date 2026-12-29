@@ -18458,28 +18458,31 @@
       "_id": "68e08df79e798a708ef8c888",
       "id": "Kemw555c",
       "name": "Out Of hands v1.0",
-      "image": "ifxQOeyjx9.webp",
+      "image": "1798515986790-6767300f.webp",
       "format": 3,
       "language": "Multi-Idioma",
-      "genre": [
-        3,
-        34
-      ],
-      "size": "1.9 Gb",
+      "genre": [],
+      "size": "1.9GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/124ce2ja1uASGLpLDnwNnwA",
-          "_id": "68e08df79e798a708ef8c889"
+          "_id": "6b332d14717079485005ed74"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/8N0jHU7z",
+          "_id": "6b332d14717079485005ed75"
         }
       ],
       "emulatorId": 2,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:11.293Z",
-      "updatedAt": "2026-06-12T04:32:54.345Z",
+      "updatedAt": "2026-12-29T03:46:28.444Z",
       "isUpdate": true,
-      "oldImage": "ifxQOeyjx9.webp"
+      "oldImage": "ifxQOeyjx9.webp",
+      "gameplayLink": ""
     },
     {
       "_id": "68e08df79e798a708ef8c88c",
