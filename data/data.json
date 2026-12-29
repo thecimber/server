@@ -31383,28 +31383,35 @@
       "_id": "69f8fb0260af684b00915f3f",
       "id": "XtWWDmI7",
       "name": "Lost Planet Extreme Condition",
-      "image": "1777924864896-757989b3.webp",
+      "image": "1798513597670-7c0826fd.webp",
       "format": 3,
       "language": "Multi-Idioma",
       "genre": [
         2,
-        3
+        3,
+        30
       ],
-      "size": "8.2 Gb",
+      "size": "8,2GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1wN6x1bOqFTMFSGQNuaDziw",
-          "_id": "69f8fb0260af684b00915f40"
+          "_id": "6b3323bf71707948500379b8"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/A5x3UYnbcT",
+          "_id": "6b3323bf71707948500379b9"
         }
       ],
       "emulatorId": 2,
-      "isUpdate": false,
+      "isUpdate": true,
       "captures": [],
       "createdAt": "2026-05-04T20:01:06.487Z",
-      "updatedAt": "2026-06-12T04:32:54.346Z",
+      "updatedAt": "2026-12-29T03:06:39.353Z",
       "__v": 0,
-      "oldImage": "1777924864896-757989b3.jpg"
+      "oldImage": "1777924864896-757989b3.jpg",
+      "gameplayLink": ""
     },
     {
       "_id": "69f8fbaf60af684b00916c0a",
