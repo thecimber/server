@@ -31694,7 +31694,7 @@
       "_id": "69dff70360af684b008b4755",
       "id": "FvtvnMQA",
       "name": "Replaced",
-      "image": "1776285442734-ba939fdb.webp",
+      "image": "1798587584816-36df1984.webp",
       "format": 3,
       "language": "Multi-Idioma",
       "genre": [
@@ -31703,21 +31703,32 @@
         50,
         90
       ],
-      "size": "4 Gb",
+      "size": "4GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/18c14GYF5yaSNbcngOXnlfA",
-          "_id": "69dff70360af684b008b4756"
+          "_id": "6b3444c271707948500cd3b6"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/jJsVjfB89pK",
+          "_id": "6b3444c271707948500cd3b7"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/jJsVjfB89pK",
+          "_id": "6b3444c271707948500cd3b8"
         }
       ],
       "emulatorId": 2,
-      "isUpdate": false,
+      "isUpdate": true,
       "captures": [],
       "createdAt": "2026-04-15T20:37:23.939Z",
-      "updatedAt": "2026-06-12T04:32:54.346Z",
+      "updatedAt": "2026-12-29T23:39:46.602Z",
       "__v": 0,
-      "oldImage": "1776285442734-ba939fdb"
+      "oldImage": "1776285442734-ba939fdb",
+      "gameplayLink": ""
     },
     {
       "_id": "69e010fb60af684b008b69fe",
