@@ -23059,8 +23059,8 @@
     {
       "_id": "68e08df79e798a708ef8c9e5",
       "id": "Akl-wFN8",
-      "name": "LEGO The Hobbit ",
-      "image": "eE3VU48QqY.webp",
+      "name": "LEGO The Hobbit",
+      "image": "1798512392714-4cc37811.webp",
       "format": 3,
       "language": "Multi-Idioma",
       "genre": [
@@ -23069,21 +23069,32 @@
         12,
         44
       ],
-      "size": "7.3 Gb",
+      "size": "7,3GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1P7Wko_tIq1Y6-DRcVtpD7Q",
-          "_id": "68e08df79e798a708ef8c9e6"
+          "_id": "6b331f0a717079485002305f"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/AAoywxJYmH8",
+          "_id": "6b331f0a7170794850023060"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/AAoywxJYmH8",
+          "_id": "6b331f0a7170794850023061"
         }
       ],
       "emulatorId": 2,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:11.689Z",
-      "updatedAt": "2026-06-12T04:32:54.345Z",
+      "updatedAt": "2026-12-29T02:46:34.481Z",
       "isUpdate": true,
-      "oldImage": "eE3VU48QqY.webp"
+      "oldImage": "eE3VU48QqY.webp",
+      "gameplayLink": ""
     },
     {
       "_id": "68e08df79e798a708ef8c9e7",
