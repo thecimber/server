@@ -21943,28 +21943,41 @@
       "_id": "68e08df79e798a708ef8c987",
       "id": "8KLkSECq",
       "name": "Metal Gear Rising: Revengeance",
-      "image": "UsOR_wdmos.webp",
+      "image": "1798514369375-1c30bfd3.webp",
       "format": 3,
       "language": "Multi-Idioma",
       "genre": [
         2,
-        8
+        8,
+        27,
+        195
       ],
-      "size": "25.3 Gb",
+      "size": "25,3GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1aw8seuJJoYs65gb4ZxvsHg",
-          "_id": "68e08df79e798a708ef8c988"
+          "_id": "6b3326c37170794850041fa7"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/ZQHDvZzlP",
+          "_id": "6b3326c37170794850041fa8"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/ZQHDvZzlP",
+          "_id": "6b3326c37170794850041fa9"
         }
       ],
       "emulatorId": 2,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:11.680Z",
-      "updatedAt": "2026-06-12T04:32:54.345Z",
+      "updatedAt": "2026-12-29T03:19:31.266Z",
       "isUpdate": true,
-      "oldImage": "UsOR_wdmos.webp"
+      "oldImage": "UsOR_wdmos.webp",
+      "gameplayLink": ""
     },
     {
       "_id": "68e08df79e798a708ef8c99d",
@@ -40183,6 +40196,14 @@
       "name": "Run and gun",
       "createdAt": "2026-12-27T22:49:07.897Z",
       "updatedAt": "2026-12-27T22:49:07.897Z",
+      "__v": 0
+    },
+    {
+      "_id": "6b3326c071707948500418ba",
+      "id": 195,
+      "name": "Eventos de tiempo rápido",
+      "createdAt": "2026-12-29T03:19:28.809Z",
+      "updatedAt": "2026-12-29T03:19:28.809Z",
       "__v": 0
     }
   ],
