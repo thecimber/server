@@ -27687,29 +27687,41 @@
     {
       "_id": "69ab4326dc8e591e5cb52c96",
       "id": "9Tb8ng-F",
-      "name": "Need For Speed underground ",
-      "image": "1772831525792-e9387ade.webp",
+      "name": "Need For Speed underground",
+      "image": "1798515760407-62ab91c0.webp",
       "format": 3,
       "language": "Multi-Idioma",
       "genre": [
         13,
-        2
+        2,
+        3
       ],
-      "size": "1.1 Gb",
+      "size": "1,1GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1L-1FnhEw_8SfbQbCMMnpCA",
-          "_id": "69ab4326dc8e591e5cb52c97"
+          "_id": "6b332c3271707948500598ff"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/ji2Vm2s",
+          "_id": "6b332c327170794850059900"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/ji2Vm2s",
+          "_id": "6b332c327170794850059901"
         }
       ],
       "emulatorId": 2,
       "isUpdate": false,
       "captures": [],
       "createdAt": "2026-03-06T21:12:06.586Z",
-      "updatedAt": "2026-06-12T04:32:54.346Z",
+      "updatedAt": "2026-12-29T03:42:42.120Z",
       "__v": 0,
-      "oldImage": "1772831525792-e9387ade.jpg"
+      "oldImage": "1772831525792-e9387ade.jpg",
+      "gameplayLink": ""
     },
     {
       "_id": "69ab438cdc8e591e5cb537d7",
