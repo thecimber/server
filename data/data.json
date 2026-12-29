@@ -18932,7 +18932,6 @@
       "isUpdate": true
     },
     {
-      "isUpdate": false,
       "_id": "68e08df79e798a708ef8c8bc",
       "id": "Kq4leJwy",
       "name": "Resident Evil Biohazard",
@@ -18968,9 +18967,10 @@
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:11.293Z",
-      "updatedAt": "2026-12-29T23:45:39.130Z",
+      "updatedAt": "2026-12-29T23:45:39.178Z",
       "oldImage": "Resident Evil Biohazard.webp",
-      "gameplayLink": ""
+      "gameplayLink": "",
+      "isUpdate": true
     },
     {
       "_id": "68e08df79e798a708ef8c8ae",
