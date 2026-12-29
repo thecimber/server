@@ -38325,6 +38325,40 @@
       "__v": 0
     },
     {
+      "_id": "6b33ea6a71707948500ad7e2",
+      "id": "tmzA2bNL",
+      "name": "Watch Dogs 2 (Apk Port)",
+      "image": "1798564456835-20e127d2.webp",
+      "gameplayLink": "",
+      "format": 6,
+      "language": "Multi-Idioma",
+      "genre": [
+        7,
+        8,
+        12,
+        39
+      ],
+      "size": "151 MB",
+      "downloadMethods": [
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/fV7UUvrl7U",
+          "_id": "6b33ea6a71707948500ad7e3"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/9NjYSVCL",
+          "_id": "6b33ea6a71707948500ad7e4"
+        }
+      ],
+      "emulatorId": 10,
+      "isUpdate": false,
+      "captures": [],
+      "createdAt": "2026-12-29T17:14:18.720Z",
+      "updatedAt": "2026-12-29T17:14:18.720Z",
+      "__v": 0
+    },
+    {
       "_id": "6b2eb5ef2a191d23577b9608",
       "id": "i5PlnMIA",
       "name": "Drunken Goddess reflux (APK PORT)",
