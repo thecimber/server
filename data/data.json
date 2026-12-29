@@ -17686,7 +17686,6 @@
       "gameplayLink": ""
     },
     {
-      "isUpdate": false,
       "_id": "68e08df79e798a708ef8c8b6",
       "id": "IYjT5I5y",
       "name": "Resident Evil 4 hd ultimate edition",
@@ -17714,9 +17713,10 @@
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:11.293Z",
-      "updatedAt": "2026-12-29T23:51:27.498Z",
+      "updatedAt": "2026-12-29T23:51:27.533Z",
       "oldImage": "Resident Evil 4 hd ultimate edition.webp",
-      "gameplayLink": ""
+      "gameplayLink": "",
+      "isUpdate": true
     },
     {
       "_id": "68e08df79e798a708ef8c876",
