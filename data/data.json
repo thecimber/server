@@ -18147,7 +18147,6 @@
       "isUpdate": true
     },
     {
-      "isUpdate": false,
       "_id": "68e08df79e798a708ef8c8be",
       "id": "2PC5MXyS",
       "name": "Resident evil village",
@@ -18178,9 +18177,10 @@
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:11.293Z",
-      "updatedAt": "2026-12-29T23:47:27.764Z",
+      "updatedAt": "2026-12-29T23:47:27.799Z",
       "oldImage": "Resident evil village.webp",
-      "gameplayLink": ""
+      "gameplayLink": "",
+      "isUpdate": true
     },
     {
       "_id": "68e08df79e798a708ef8c8b2",
