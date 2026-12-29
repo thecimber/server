@@ -22327,30 +22327,42 @@
       "_id": "68e08df79e798a708ef8c9cf",
       "id": "0wPSXJSM",
       "name": "LEGO THE LEGO MOVIE VIDEOGAME",
-      "image": "1D9CaaBNe3.webp",
+      "image": "1798512537457-ea237bcc.webp",
       "format": 3,
       "language": "Multi-Idioma",
       "genre": [
+        2,
         3,
         12,
-        44,
-        1
+        1,
+        44
       ],
-      "size": "7.3 Gb",
+      "size": "7,3GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1HsrVQQvjz_O0-_q1lBvd_A",
-          "_id": "68e08df79e798a708ef8c9d0"
+          "_id": "6b331f9b717079485002594d"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/ZvnVaCEFWjZ",
+          "_id": "6b331f9b717079485002594e"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/ZvnVaCEFWjZ",
+          "_id": "6b331f9b717079485002594f"
         }
       ],
       "emulatorId": 2,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:11.688Z",
-      "updatedAt": "2026-06-12T04:32:54.345Z",
+      "updatedAt": "2026-12-29T02:48:59.385Z",
       "isUpdate": true,
-      "oldImage": "1D9CaaBNe3.webp"
+      "oldImage": "1D9CaaBNe3.webp",
+      "gameplayLink": ""
     },
     {
       "isUpdate": false,
