@@ -37571,6 +37571,34 @@
       "__v": 0
     },
     {
+      "_id": "6b32fda17170794850fea132",
+      "id": "pgec1fnA",
+      "name": "Grand Theft Auto 3 The Definitive Edition (GTA)",
+      "image": "1798503839451-b7cbf977.webp",
+      "gameplayLink": "",
+      "format": 3,
+      "language": "Multi-Idioma",
+      "genre": [
+        7,
+        12,
+        39
+      ],
+      "size": "4,4GB",
+      "downloadMethods": [
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/1lJisZs4rDGv",
+          "_id": "6b32fda17170794850fea133"
+        }
+      ],
+      "emulatorId": 2,
+      "isUpdate": false,
+      "captures": [],
+      "createdAt": "2026-12-29T00:24:01.323Z",
+      "updatedAt": "2026-12-29T00:24:01.323Z",
+      "__v": 0
+    },
+    {
       "_id": "6b2eb5ef2a191d23577b9608",
       "id": "i5PlnMIA",
       "name": "Drunken Goddess reflux (APK PORT)",
