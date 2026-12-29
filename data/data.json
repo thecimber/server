@@ -18922,30 +18922,40 @@
       "_id": "68e08df79e798a708ef8c8ae",
       "id": "SF4zqDMw",
       "name": "Rayman Origins",
-      "image": "Rayman Origins.webp",
+      "image": "1798587413844-48ccfb00.webp",
       "format": 3,
       "language": "Multi-Idioma",
       "genre": [
-        32,
-        3,
         1,
-        2
+        2,
+        3
       ],
-      "size": "2.2 Gb",
+      "size": "2,2 GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1yITu9qbXgAuKAU1MTyu1xw",
-          "_id": "68e08df79e798a708ef8c8af"
+          "_id": "6b34441771707948500c7cc0"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/J9TswzB",
+          "_id": "6b34441771707948500c7cc1"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/J9TswzB",
+          "_id": "6b34441771707948500c7cc2"
         }
       ],
       "emulatorId": 2,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:11.293Z",
-      "updatedAt": "2026-06-12T04:32:54.345Z",
+      "updatedAt": "2026-12-29T23:36:55.748Z",
       "oldImage": "Rayman Origins.webp",
-      "isUpdate": true
+      "isUpdate": true,
+      "gameplayLink": ""
     },
     {
       "_id": "68e08df79e798a708ef8c894",
