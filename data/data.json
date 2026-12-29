@@ -26346,29 +26346,41 @@
       "_id": "6971a992c2b3eda099d0b46a",
       "id": "_XLiTT-5",
       "name": "Halo 2",
-      "image": "1769056657440-f717dc43.webp",
+      "image": "1798504413094-82c80e64.webp",
       "format": 3,
       "language": "Multi-Idioma",
       "genre": [
-        2,
         11,
-        10
+        2,
+        10,
+        50
       ],
-      "size": "2,4 Gb",
+      "size": "2,4GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1P42LYwPpGVdz5bmzo0QPgg",
-          "_id": "6971a992c2b3eda099d0b46b"
+          "_id": "6b32ffde7170794850ff2ba7"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/8E7QIw",
+          "_id": "6b32ffde7170794850ff2ba8"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/8E7QIw",
+          "_id": "6b32ffde7170794850ff2ba9"
         }
       ],
       "emulatorId": 2,
       "isUpdate": false,
       "captures": [],
       "createdAt": "2026-01-22T04:37:38.150Z",
-      "updatedAt": "2026-06-12T04:32:54.346Z",
+      "updatedAt": "2026-12-29T00:33:34.843Z",
       "__v": 0,
-      "oldImage": "1769056657440-f717dc43.webp"
+      "oldImage": "1769056657440-f717dc43.webp",
+      "gameplayLink": ""
     },
     {
       "_id": "697545fad3b75b3e2ac160a0",
