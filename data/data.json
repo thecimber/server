@@ -31606,34 +31606,40 @@
     {
       "_id": "6a108b79ac4186cff41508af",
       "id": "EO9_HHyN",
-      "name": "Lego Batman Legacy Of The Dark Knight ",
-      "image": "1779469175226-444fcc0f.webp",
-      "format": 16,
+      "name": "Lego Batman Legacy Of The Dark Knight",
+      "image": "1798506374481-0f643373.webp",
+      "format": 3,
       "language": "Multi-Idioma",
       "genre": [
         2,
         3,
         8,
-        12,
-        44,
         113,
-        10
+        44,
+        10,
+        12
       ],
-      "size": "32 Gb",
+      "size": "32GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1rnIMUTjgSj9hhfhpf0mcZw",
-          "_id": "6a108b79ac4186cff41508b0"
+          "_id": "6b33078871707948500134ce"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/ZeOLX",
+          "_id": "6b33078871707948500134cf"
         }
       ],
       "emulatorId": 2,
-      "isUpdate": false,
+      "isUpdate": true,
       "captures": [],
       "createdAt": "2026-05-22T16:59:37.031Z",
-      "updatedAt": "2026-06-12T04:32:54.346Z",
+      "updatedAt": "2026-12-29T01:06:16.176Z",
       "__v": 0,
-      "oldImage": "1779469175226-444fcc0f.jpg"
+      "oldImage": "1779469175226-444fcc0f.jpg",
+      "gameplayLink": ""
     },
     {
       "_id": "6a12090fac4186cff416348d",
