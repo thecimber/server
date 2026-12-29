@@ -15852,15 +15852,21 @@
           "type": "terabox",
           "link": "https://1024terabox.com/s/16qr2m2AdMKwmofc4dD8S-w",
           "_id": "68e08df69e798a708ef8c7fa"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/N7bFC56g",
+          "_id": "6b333a587170794850084dc2"
         }
       ],
       "emulatorId": 2,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:10.636Z",
-      "updatedAt": "2026-06-12T04:32:54.345Z",
+      "updatedAt": "2026-12-29T04:43:04.343Z",
       "isUpdate": true,
-      "oldImage": "Fallout 1.webp"
+      "oldImage": "Fallout 1.webp",
+      "gameplayLink": ""
     },
     {
       "isUpdate": false,
