@@ -22467,29 +22467,40 @@
       "_id": "68e08df79e798a708ef8c9d7",
       "id": "4F40y8Bd",
       "name": "LEGO Horizon Adventures ",
-      "image": "gKCqTlOWkm.webp",
+      "image": "1798506730388-2ba2686d.webp",
       "format": 3,
       "language": "Multi-Idioma",
       "genre": [
+        2,
         3,
-        44,
-        2
+        44
       ],
-      "size": "13.8 Gb",
+      "size": "13,8GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1YaoY2FT4wPcOc_-YgtHFvQ",
-          "_id": "68e08df79e798a708ef8c9d8"
+          "_id": "6b3308ec717079485001ae8d"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/MYlK4P",
+          "_id": "6b3308ec717079485001ae8e"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/MYlK4P",
+          "_id": "6b3308ec717079485001ae8f"
         }
       ],
       "emulatorId": 2,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:11.688Z",
-      "updatedAt": "2026-06-12T04:32:54.345Z",
+      "updatedAt": "2026-12-29T01:12:12.370Z",
       "isUpdate": true,
-      "oldImage": "gKCqTlOWkm.webp"
+      "oldImage": "gKCqTlOWkm.webp",
+      "gameplayLink": ""
     },
     {
       "_id": "68e08df79e798a708ef8c9b7",
