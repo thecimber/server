@@ -31690,7 +31690,7 @@
     {
       "_id": "69f8fa7160af684b00915279",
       "id": "J0lJXk83",
-      "name": "Invencible Vs",
+      "name": "Invincible VS",
       "image": "1777924719849-edecb2ce.webp",
       "format": 3,
       "language": "Multi-Idioma",
@@ -31705,15 +31705,21 @@
           "type": "terabox",
           "link": "https://1024terabox.com/s/11yItjx9dnL-4ybKEavOgfA",
           "_id": "69f8fa7160af684b0091527a"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/PFNHm6bHT8F",
+          "_id": "6b33e8f971707948500ac271"
         }
       ],
       "emulatorId": 2,
       "isUpdate": false,
       "captures": [],
       "createdAt": "2026-05-04T19:58:41.501Z",
-      "updatedAt": "2026-06-12T04:32:54.346Z",
+      "updatedAt": "2026-12-29T17:08:09.974Z",
       "__v": 0,
-      "oldImage": "1777924719849-edecb2ce.jpg"
+      "oldImage": "1777924719849-edecb2ce.jpg",
+      "gameplayLink": ""
     },
     {
       "_id": "69f8fb0260af684b00915f3f",
