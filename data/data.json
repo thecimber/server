@@ -26326,12 +26326,17 @@
           "type": "terabox",
           "link": "https://terabox.com/s/1ekleAyZzb9MIxx8VFXrTDg",
           "_id": "6924a1c76336ec46e653a3f1"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/XrhrYNA1Lukw",
+          "_id": "6b333d197170794850098e34"
         }
       ],
       "emulatorId": 2,
       "captures": [],
       "createdAt": "2025-11-24T18:19:51.642Z",
-      "updatedAt": "2026-06-12T04:32:54.345Z",
+      "updatedAt": "2026-12-29T04:54:49.144Z",
       "__v": 0,
       "isUpdate": false,
       "oldImage": "1764008390890-eb3c6243.webp",
