@@ -27101,29 +27101,36 @@
     {
       "_id": "6994e4b0d3b75b3e2ac5fce4",
       "id": "CNkvNBPT",
-      "name": "Just cause",
-      "image": "1771365551239-03adfd3a.webp",
+      "name": "Just Cause",
+      "image": "1798505914281-81e50d9d.webp",
       "format": 3,
       "language": "Multi-Idioma",
       "genre": [
-        7,
+        2,
+        3,
         30
       ],
-      "size": "3.4 Gb",
+      "size": "3,4GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1v5HPJf1jMpNFUihreSAqwQ",
-          "_id": "6994e4b0d3b75b3e2ac5fce5"
+          "_id": "6b3305bc7170794850009a29"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/1u0ys",
+          "_id": "6b3305bc7170794850009a2a"
         }
       ],
       "emulatorId": 2,
       "isUpdate": false,
       "captures": [],
       "createdAt": "2026-02-17T21:59:12.210Z",
-      "updatedAt": "2026-06-12T04:32:54.346Z",
+      "updatedAt": "2026-12-29T00:58:36.088Z",
       "__v": 0,
-      "oldImage": "1771365551239-03adfd3a.webp"
+      "oldImage": "1771365551239-03adfd3a.webp",
+      "gameplayLink": ""
     },
     {
       "_id": "6994e50bd3b75b3e2ac60bce",
