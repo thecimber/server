@@ -16681,28 +16681,36 @@
       "_id": "68e08df69e798a708ef8c837",
       "id": "EGODnQsC",
       "name": "House Party",
-      "image": "House Party.webp",
+      "image": "1798505255353-bd697329.webp",
       "format": 3,
       "language": "Multi-Idioma",
-      "genre": [
-        19,
-        23
-      ],
-      "size": "5.1 Gb",
+      "genre": [],
+      "size": "5,1GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1ToQ7u3wpiuoHhqXwqEjA0A",
-          "_id": "68e08df69e798a708ef8c838"
+          "_id": "6b330329717079485000286b"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/twEQ",
+          "_id": "6b330329717079485000286c"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/twEQ",
+          "_id": "6b330329717079485000286d"
         }
       ],
       "emulatorId": 2,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:10.638Z",
-      "updatedAt": "2026-06-12T04:32:54.345Z",
+      "updatedAt": "2026-12-29T00:47:37.363Z",
       "isUpdate": true,
-      "oldImage": "House Party.webp"
+      "oldImage": "House Party.webp",
+      "gameplayLink": ""
     },
     {
       "_id": "68e08df69e798a708ef8c835",
