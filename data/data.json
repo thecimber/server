@@ -25641,7 +25641,6 @@
       "isUpdate": true
     },
     {
-      "isUpdate": false,
       "_id": "68e08df89e798a708ef8caa0",
       "id": "yte79bff",
       "name": "Gears Of war 3",
@@ -25670,9 +25669,10 @@
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:12.243Z",
-      "updatedAt": "2026-12-29T04:34:17.495Z",
+      "updatedAt": "2026-12-29T04:34:20.242Z",
       "oldImage": "Aojfdsjo-32.webp",
-      "gameplayLink": ""
+      "gameplayLink": "",
+      "isUpdate": true
     },
     {
       "_id": "68e08df89e798a708ef8ca8a",
