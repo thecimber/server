@@ -18502,31 +18502,37 @@
     {
       "_id": "68e08df79e798a708ef8c8a8",
       "id": "5RZAukSX",
-      "name": "Rain On Your Parade ",
-      "image": "Rain On Your Parade.webp",
+      "name": "Rain On Your Parade",
+      "image": "1798587211165-e390a1fc.webp",
       "format": 3,
       "language": "Multi-Idioma",
       "genre": [
-        3,
-        39,
         49,
-        54
+        54,
+        19,
+        39
       ],
-      "size": "314 MB",
+      "size": "314MB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1N3LN4HJHPSW5pvo-ggHMXw",
-          "_id": "68e08df79e798a708ef8c8a9"
+          "_id": "6b34434c71707948500c260f"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/Mbn83aAWO2aT",
+          "_id": "6b34434c71707948500c2610"
         }
       ],
       "emulatorId": 2,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:11.293Z",
-      "updatedAt": "2026-06-12T04:32:54.345Z",
+      "updatedAt": "2026-12-29T23:33:32.893Z",
       "oldImage": "Rain On Your Parade.webp",
-      "isUpdate": true
+      "isUpdate": true,
+      "gameplayLink": ""
     },
     {
       "_id": "68e08df79e798a708ef8c872",
