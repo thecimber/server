@@ -17655,29 +17655,35 @@
       "_id": "68e08df79e798a708ef8c89a",
       "id": "DgohfHWa",
       "name": "Portal 2",
-      "image": "Portal 2.webp",
+      "image": "1798586823819-a111c555.webp",
       "format": 3,
       "language": "Multi-Idioma",
       "genre": [
-        3,
         49,
+        1,
         50
       ],
-      "size": "15.0 Gb",
+      "size": "15GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1-ts2_hgc_APHFPO9rQ7YIg",
-          "_id": "68e08df79e798a708ef8c89b"
+          "_id": "6b3441c971707948500b8073"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/egZgDp",
+          "_id": "6b3441c971707948500b8074"
         }
       ],
       "emulatorId": 2,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:11.293Z",
-      "updatedAt": "2026-06-12T04:32:54.345Z",
+      "updatedAt": "2026-12-29T23:27:05.441Z",
       "oldImage": "Portal 2.webp",
-      "isUpdate": true
+      "isUpdate": true,
+      "gameplayLink": ""
     },
     {
       "isUpdate": false,
