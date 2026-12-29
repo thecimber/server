@@ -22089,28 +22089,36 @@
       "_id": "68e08df79e798a708ef8c985",
       "id": "jRlm3-vy",
       "name": "METAL GEAR SOLID V: THE PHANTOM PAIN (v1.15)",
-      "image": "3mOJ4vHWee.webp",
+      "image": "1798514464818-cad1927a.webp",
       "format": 3,
       "language": "Multi-Idioma",
       "genre": [
-        7,
-        8
+        2,
+        3,
+        8,
+        28
       ],
-      "size": "22.8 Gb",
+      "size": "22,8GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1sQU4rpkuYslMrFcFiTfhog",
-          "_id": "68e08df79e798a708ef8c986"
+          "_id": "6b332722717079485004494f"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/dTenr7DMBH",
+          "_id": "6b3327227170794850044950"
         }
       ],
       "emulatorId": 2,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:11.680Z",
-      "updatedAt": "2026-06-12T04:32:54.345Z",
+      "updatedAt": "2026-12-29T03:21:06.559Z",
       "isUpdate": true,
-      "oldImage": "3mOJ4vHWee.webp"
+      "oldImage": "3mOJ4vHWee.webp",
+      "gameplayLink": ""
     },
     {
       "_id": "68e08df79e798a708ef8c9a7",
