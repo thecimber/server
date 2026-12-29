@@ -18050,7 +18050,6 @@
       "gameplayLink": ""
     },
     {
-      "isUpdate": false,
       "_id": "68e08df79e798a708ef8c8c2",
       "id": "hz29Jppe",
       "name": "Risk of Rain 2",
@@ -18080,9 +18079,10 @@
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:11.293Z",
-      "updatedAt": "2026-12-29T23:54:31.095Z",
+      "updatedAt": "2026-12-29T23:54:31.130Z",
       "oldImage": "Risk of Rain 2.webp",
-      "gameplayLink": ""
+      "gameplayLink": "",
+      "isUpdate": true
     },
     {
       "_id": "68e08df79e798a708ef8c87e",
