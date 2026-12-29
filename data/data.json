@@ -31622,7 +31622,7 @@
       "_id": "6a010acc60af684b009227b6",
       "id": "eseq58rO",
       "name": "Life Is Strange true Colors",
-      "image": "1778453195829-5161772e.webp",
+      "image": "1798512997246-e37e1345.webp",
       "format": 3,
       "language": "Multi-Idioma",
       "genre": [
@@ -31631,21 +31631,32 @@
         104,
         105
       ],
-      "size": "25.4 Gb",
+      "size": "25,4GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1C92VxMMDOvSDwMciz2HI-g",
-          "_id": "6a010acc60af684b009227b7"
+          "_id": "6b332167717079485003125e"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/D1Ke3",
+          "_id": "6b332167717079485003125f"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/D1Ke3",
+          "_id": "6b3321677170794850031260"
         }
       ],
       "emulatorId": 2,
-      "isUpdate": false,
+      "isUpdate": true,
       "captures": [],
       "createdAt": "2026-05-10T22:46:36.970Z",
-      "updatedAt": "2026-06-12T04:32:54.346Z",
+      "updatedAt": "2026-12-29T02:56:39.106Z",
       "__v": 0,
-      "oldImage": "1778453195829-5161772e.jpg"
+      "oldImage": "1778453195829-5161772e.jpg",
+      "gameplayLink": ""
     },
     {
       "_id": "6a010b1a60af684b0092349d",
