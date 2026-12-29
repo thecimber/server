@@ -37654,6 +37654,35 @@
       "__v": 0
     },
     {
+      "_id": "6b32fe517170794850fec8a7",
+      "id": "G-gIYH5e",
+      "name": "Grand Theft auto 5",
+      "image": "1798504016069-25c468cc.webp",
+      "gameplayLink": "",
+      "format": 3,
+      "language": "Multi-Idioma",
+      "genre": [
+        2,
+        3,
+        12,
+        165
+      ],
+      "size": "72 GB",
+      "downloadMethods": [
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/UuwAp6HQM1",
+          "_id": "6b32fe517170794850fec8a8"
+        }
+      ],
+      "emulatorId": 2,
+      "isUpdate": false,
+      "captures": [],
+      "createdAt": "2026-12-29T00:26:57.833Z",
+      "updatedAt": "2026-12-29T00:26:57.833Z",
+      "__v": 0
+    },
+    {
       "_id": "6b2eb5ef2a191d23577b9608",
       "id": "i5PlnMIA",
       "name": "Drunken Goddess reflux (APK PORT)",
