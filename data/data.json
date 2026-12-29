@@ -19141,23 +19141,24 @@
       "isUpdate": true
     },
     {
-      "_id": "68e08df79e798a708ef8c8dc",
-      "id": "0Fw1oanr",
-      "name": "Sengoku Dynasty ",
-      "image": "Sengoku Dynasty.webp",
+      "isUpdate": false,
+      "_id": "68e08df79e798a708ef8c8e2",
+      "id": "KLeQOzJI",
+      "name": "Silent Hill 2",
+      "image": "Silent Hill 2.webp",
       "format": 3,
       "language": "Multi-Idioma",
       "genre": [
-        12,
-        19,
-        21
+        14,
+        20,
+        31
       ],
-      "size": "11.5 Gb",
+      "size": "6.2 Gb",
       "downloadMethods": [
         {
-          "type": "terabox",
-          "link": "https://1024terabox.com/s/1gM7YIvV_q_svMUoFwOBo-A",
-          "_id": "68e08df79e798a708ef8c8dd"
+          "type": "Terabox",
+          "link": "https://1024terabox.com/s/1p_T_XikQX8-T3S1IPbEsHQ",
+          "_id": "68e08df79e798a708ef8c8e3"
         }
       ],
       "emulatorId": 2,
@@ -19165,8 +19166,7 @@
       "__v": 0,
       "createdAt": "2025-10-04T03:01:11.296Z",
       "updatedAt": "2026-06-12T04:32:54.345Z",
-      "oldImage": "Sengoku Dynasty.webp",
-      "isUpdate": true
+      "oldImage": "Silent Hill 2.webp"
     },
     {
       "_id": "68e08df79e798a708ef8c926",
@@ -19893,24 +19893,23 @@
       "oldImage": "That's not my neighbor .webp"
     },
     {
-      "isUpdate": false,
-      "_id": "68e08df79e798a708ef8c8e2",
-      "id": "KLeQOzJI",
-      "name": "Silent Hill 2",
-      "image": "Silent Hill 2.webp",
+      "_id": "68e08df79e798a708ef8c8dc",
+      "id": "0Fw1oanr",
+      "name": "Sengoku Dynasty ",
+      "image": "Sengoku Dynasty.webp",
       "format": 3,
       "language": "Multi-Idioma",
       "genre": [
-        14,
-        20,
-        31
+        12,
+        19,
+        21
       ],
-      "size": "6.2 Gb",
+      "size": "11.5 Gb",
       "downloadMethods": [
         {
-          "type": "Terabox",
-          "link": "https://1024terabox.com/s/1p_T_XikQX8-T3S1IPbEsHQ",
-          "_id": "68e08df79e798a708ef8c8e3"
+          "type": "terabox",
+          "link": "https://1024terabox.com/s/1gM7YIvV_q_svMUoFwOBo-A",
+          "_id": "68e08df79e798a708ef8c8dd"
         }
       ],
       "emulatorId": 2,
@@ -19918,7 +19917,8 @@
       "__v": 0,
       "createdAt": "2025-10-04T03:01:11.296Z",
       "updatedAt": "2026-06-12T04:32:54.345Z",
-      "oldImage": "Silent Hill 2.webp"
+      "oldImage": "Sengoku Dynasty.webp",
+      "isUpdate": true
     },
     {
       "_id": "68e08df79e798a708ef8c918",
@@ -37942,6 +37942,34 @@
       "captures": [],
       "createdAt": "2026-12-29T00:50:55.183Z",
       "updatedAt": "2026-12-29T00:50:55.183Z",
+      "__v": 0
+    },
+    {
+      "_id": "6b3306b4717079485000eabb",
+      "id": "15N_sNs8",
+      "name": "Left 4 Dead 2",
+      "image": "1798506162541-e94d77f1.webp",
+      "gameplayLink": "",
+      "format": 3,
+      "language": "Multi-Idioma",
+      "genre": [
+        11,
+        21,
+        48
+      ],
+      "size": "8GB",
+      "downloadMethods": [
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/AXXJB5Bq",
+          "_id": "6b3306b4717079485000eabc"
+        }
+      ],
+      "emulatorId": 2,
+      "isUpdate": false,
+      "captures": [],
+      "createdAt": "2026-12-29T01:02:44.258Z",
+      "updatedAt": "2026-12-29T01:02:44.258Z",
       "__v": 0
     },
     {
