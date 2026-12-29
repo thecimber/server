@@ -16821,15 +16821,21 @@
           "type": "terabox",
           "link": "https://1024terabox.com/s/1Q-Z5pb1JMats0aAYIcjGYw",
           "_id": "68e08df69e798a708ef8c848"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/gEVWkYk",
+          "_id": "6b3337367170794850074e5d"
         }
       ],
       "emulatorId": 2,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:10.638Z",
-      "updatedAt": "2026-06-12T04:32:54.345Z",
+      "updatedAt": "2026-12-29T04:29:42.228Z",
       "oldImage": "Karma Zoo.webp",
-      "isUpdate": true
+      "isUpdate": true,
+      "gameplayLink": ""
     },
     {
       "_id": "68e08df69e798a708ef8c82b",
