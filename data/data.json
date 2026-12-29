@@ -17677,28 +17677,30 @@
       "_id": "68e08df79e798a708ef8c872",
       "id": "PTlHpEU7",
       "name": "Monaco 2",
-      "image": "Monaco 2.webp",
+      "image": "1798514705059-292896ab.webp",
       "format": 3,
       "language": "Multi-Idioma",
-      "genre": [
-        2,
-        17,
-        43
-      ],
-      "size": "3.1 Gb",
+      "genre": [],
+      "size": "3,1GB",
       "downloadMethods": [
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/uU7LgXkZPP1y",
+          "_id": "6b332813717079485004b1da"
+        },
         {
           "type": "Terabox",
           "link": "https://1024terabox.com/s/1yQIInWg2MdxyNlQooQTHbg",
-          "_id": "68e08df79e798a708ef8c873"
+          "_id": "6b332813717079485004b1db"
         }
       ],
       "emulatorId": 2,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:11.293Z",
-      "updatedAt": "2026-06-12T04:32:54.345Z",
-      "oldImage": "Monaco 2.webp"
+      "updatedAt": "2026-12-29T03:25:07.026Z",
+      "oldImage": "Monaco 2.webp",
+      "gameplayLink": ""
     },
     {
       "isUpdate": false,
