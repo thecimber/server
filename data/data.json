@@ -17181,28 +17181,31 @@
       "_id": "68e08df69e798a708ef8c857",
       "id": "bzDGXan0",
       "name": "Look Outside",
-      "image": "Look Outside.webp",
+      "image": "1798513115015-31b3f037.webp",
       "format": 3,
       "language": "Multi-Idioma",
-      "genre": [
-        3,
-        34
-      ],
-      "size": "812 Mb",
+      "genre": [],
+      "size": "812MB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1y3_kap8h3TTqC_6YPk0rTQ",
-          "_id": "68e08df69e798a708ef8c858"
+          "_id": "6b3321dd7170794850035055"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/YzFDZf85",
+          "_id": "6b3321dd7170794850035056"
         }
       ],
       "emulatorId": 2,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:10.638Z",
-      "updatedAt": "2026-06-12T04:32:54.345Z",
+      "updatedAt": "2026-12-29T02:58:37.428Z",
       "isUpdate": true,
-      "oldImage": "Look Outside.webp"
+      "oldImage": "Look Outside.webp",
+      "gameplayLink": ""
     },
     {
       "_id": "68e08df69e798a708ef8c829",
