@@ -25419,7 +25419,6 @@
       "gameplayLink": ""
     },
     {
-      "isUpdate": false,
       "_id": "68e08df89e798a708ef8caa2",
       "id": "HfgSrewpd",
       "name": "Hollow Knight SILKSONG",
@@ -25449,9 +25448,10 @@
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-08T03:01:12.243Z",
-      "updatedAt": "2026-12-29T00:47:09.577Z",
+      "updatedAt": "2026-12-29T00:47:09.615Z",
       "oldImage": "hol34221423.webp",
-      "gameplayLink": ""
+      "gameplayLink": "",
+      "isUpdate": true
     },
     {
       "isUpdate": false,
