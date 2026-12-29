@@ -26377,30 +26377,38 @@
       "_id": "6969d78fc2b3eda099cb09f5",
       "id": "zqgqM_rn",
       "name": "Marvel Spider-Man Miles Morales",
-      "image": "1768544143114-b963b4df.webp",
+      "image": "1798513905650-52320744.webp",
       "format": 3,
       "language": "Multi-Idioma",
       "genre": [
-        2,
-        45,
         12,
-        10
+        2,
+        3,
+        24,
+        10,
+        45
       ],
-      "size": "38 Gb",
+      "size": "38GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/17QswWfCaU9eMXZJAMVpJZQ",
-          "_id": "6969d78fc2b3eda099cb09f6"
+          "_id": "6b3324f4717079485003cc96"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/a0HQkwHOFp",
+          "_id": "6b3324f4717079485003cc97"
         }
       ],
       "emulatorId": 2,
       "isUpdate": true,
       "captures": [],
       "createdAt": "2026-01-16T06:15:43.778Z",
-      "updatedAt": "2026-06-12T04:32:54.346Z",
+      "updatedAt": "2026-12-29T03:11:48.256Z",
       "__v": 0,
-      "oldImage": "1768544143114-b963b4df.webp"
+      "oldImage": "1768544143114-b963b4df.webp",
+      "gameplayLink": ""
     },
     {
       "_id": "696d31f2c2b3eda099cea88b",
