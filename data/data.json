@@ -18266,7 +18266,6 @@
       "oldImage": "Project Zomboid v42.4.1.webp"
     },
     {
-      "isUpdate": false,
       "_id": "68e08df79e798a708ef8c890",
       "id": "h0ZHETHX",
       "name": "Palworld",
@@ -18295,9 +18294,10 @@
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:11.293Z",
-      "updatedAt": "2026-12-29T04:19:55.690Z",
+      "updatedAt": "2026-12-29T04:22:18.202Z",
       "oldImage": "Palworld.webp",
-      "gameplayLink": ""
+      "gameplayLink": "",
+      "isUpdate": true
     },
     {
       "_id": "68e08df79e798a708ef8c884",
