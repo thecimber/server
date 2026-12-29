@@ -18006,7 +18006,6 @@
       "oldImage": "Resident Evil 4 hd ultimate edition.webp"
     },
     {
-      "isUpdate": false,
       "_id": "68e08df79e798a708ef8c886",
       "id": "HfaEut5Q",
       "name": "Orcs must die!",
@@ -18036,9 +18035,10 @@
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:11.293Z",
-      "updatedAt": "2026-12-29T03:45:34.753Z",
+      "updatedAt": "2026-12-29T03:45:34.788Z",
       "oldImage": "Orcs must die! .webp",
-      "gameplayLink": ""
+      "gameplayLink": "",
+      "isUpdate": true
     },
     {
       "_id": "68e08df79e798a708ef8c882",
