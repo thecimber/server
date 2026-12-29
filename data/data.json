@@ -17648,7 +17648,7 @@
       "_id": "68e08df79e798a708ef8c87a",
       "id": "UeAK-qZl",
       "name": "Need For Speed Hot Pursuit 2",
-      "image": "Need For Speed Hot Pursuit 2.webp",
+      "image": "1798515303761-ed769d31.webp",
       "format": 3,
       "language": "Multi-Idioma",
       "genre": [
@@ -17657,20 +17657,31 @@
         86,
         12
       ],
-      "size": "556.2 Mb",
+      "size": "556,2 MB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1cILcgl2LjgqquA5ueDKJ4Q",
-          "_id": "68e08df79e798a708ef8c87b"
+          "_id": "6b332a697170794850051abf"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/AdGZVE6EmhKA",
+          "_id": "6b332a697170794850051ac0"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/AdGZVE6EmhKA",
+          "_id": "6b332a697170794850051ac1"
         }
       ],
       "emulatorId": 2,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:11.293Z",
-      "updatedAt": "2026-06-12T04:32:54.345Z",
-      "oldImage": "Need For Speed Hot Pursuit 2.webp"
+      "updatedAt": "2026-12-29T03:35:05.421Z",
+      "oldImage": "Need For Speed Hot Pursuit 2.webp",
+      "gameplayLink": ""
     },
     {
       "_id": "68e08df79e798a708ef8c872",
