@@ -35763,28 +35763,34 @@
       "_id": "6a51bedc14dabecb3ed2e495",
       "id": "CeJhsKxJ",
       "name": "LEGO Star Wars III: The Clone Wars",
-      "image": "1783742171103-655065b5.webp",
+      "image": "1798512326947-faf7fdbc.webp",
       "gameplayLink": "",
       "format": 3,
       "language": "Multi-Idioma",
       "genre": [
-        1,
+        2,
         3,
-        7
+        1,
+        44
       ],
       "size": "7,2GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1XBRFCi7R7IXnU8Fww6Sl0w",
-          "_id": "6a51bedc14dabecb3ed2e496"
+          "_id": "6b331ec87170794850021bf1"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/m52O191j7",
+          "_id": "6b331ec87170794850021bf2"
         }
       ],
       "emulatorId": 2,
       "isUpdate": false,
       "captures": [],
       "createdAt": "2026-07-11T03:56:12.629Z",
-      "updatedAt": "2026-07-11T03:56:12.629Z",
+      "updatedAt": "2026-12-29T02:45:28.899Z",
       "__v": 0
     },
     {
