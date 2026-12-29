@@ -22640,30 +22640,36 @@
       "_id": "68e08df79e798a708ef8c9d5",
       "id": "eAb-EL7_",
       "name": "LEGO City Undercover",
-      "image": "uYV8idyUwO.webp",
+      "image": "1798506575457-df909e0d.webp",
       "format": 3,
       "language": "Multi-Idioma",
       "genre": [
-        1,
         2,
         3,
+        1,
         44
       ],
-      "size": "19.7 Gb",
+      "size": "19,7GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1jOpos0bkSbaI5bQ5fy7RHg",
-          "_id": "68e08df79e798a708ef8c9d6"
+          "_id": "6b33085171707948500185e1"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/aCPGuDj",
+          "_id": "6b33085171707948500185e2"
         }
       ],
       "emulatorId": 2,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:11.688Z",
-      "updatedAt": "2026-06-12T04:32:54.345Z",
+      "updatedAt": "2026-12-29T01:09:37.097Z",
       "isUpdate": true,
-      "oldImage": "uYV8idyUwO.webp"
+      "oldImage": "uYV8idyUwO.webp",
+      "gameplayLink": ""
     },
     {
       "_id": "68e08df79e798a708ef8c9c5",
