@@ -31481,8 +31481,8 @@
     {
       "_id": "6a0108a960af684b0091e31e",
       "id": "6V3JKQ7D",
-      "name": "Life Is Strange Reunion ",
-      "image": "1778452647524-3a98eeb0.webp",
+      "name": "Life Is Strange Reunion",
+      "image": "1798512958906-720b8623.webp",
       "format": 3,
       "language": "Multi-Idioma",
       "genre": [
@@ -31491,21 +31491,27 @@
         104,
         105
       ],
-      "size": "22.9 Gb",
+      "size": "22.9GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/10H4n5g2jb_4rjZu9xmjsXA",
-          "_id": "6a0108a960af684b0091e31f"
+          "_id": "6b332140717079485002fdbf"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/nLVYVLlpjke",
+          "_id": "6b332140717079485002fdc0"
         }
       ],
       "emulatorId": 2,
-      "isUpdate": false,
+      "isUpdate": true,
       "captures": [],
       "createdAt": "2026-05-10T22:37:29.174Z",
-      "updatedAt": "2026-06-12T04:32:54.346Z",
+      "updatedAt": "2026-12-29T02:56:00.688Z",
       "__v": 0,
-      "oldImage": "1778452647524-3a98eeb0.jpg"
+      "oldImage": "1778452647524-3a98eeb0.jpg",
+      "gameplayLink": ""
     },
     {
       "_id": "6a0109e460af684b00920125",
