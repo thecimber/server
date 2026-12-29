@@ -17266,31 +17266,35 @@
     {
       "_id": "68e08df69e798a708ef8c84f",
       "id": "xRQbzVMa",
-      "name": "Lego Batman 2 Dc Super Heroes ",
-      "image": "Lego Batman 2 Dc Super Heroes.webp",
+      "name": "Lego Batman 2 Dc Super Heroes",
+      "image": "1798506282034-eb472776.webp",
       "format": 3,
       "language": "Multi-Idioma",
       "genre": [
-        3,
-        7,
         44,
         45
       ],
-      "size": "3.2 Gb",
+      "size": "3,2 GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1KYwOLeuyuSIa-t7f0Ta41A",
-          "_id": "68e08df69e798a708ef8c850"
+          "_id": "6b33072b7170794850010c61"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/wCutfyU",
+          "_id": "6b33072b7170794850010c62"
         }
       ],
       "emulatorId": 2,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:10.638Z",
-      "updatedAt": "2026-06-12T04:32:54.345Z",
+      "updatedAt": "2026-12-29T01:04:43.676Z",
       "isUpdate": true,
-      "oldImage": "Lego Batman 2 Dc Super Heroes.webp"
+      "oldImage": "Lego Batman 2 Dc Super Heroes.webp",
+      "gameplayLink": ""
     },
     {
       "isUpdate": false,
