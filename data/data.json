@@ -21017,29 +21017,35 @@
       "_id": "68e08df79e798a708ef8c945",
       "id": "dnrzi0ap",
       "name": "Valheim",
-      "image": "Valheim.webp",
+      "image": "1798595323090-5ddb18c3.webp",
       "format": 3,
       "language": "Multi-Idioma",
       "genre": [
-        3,
         21,
         12,
+        3,
         107
       ],
-      "size": "1.4 Gb",
+      "size": "1,4 GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/16mXhzpeSKzQZflBjsRMxNg",
-          "_id": "68e08df79e798a708ef8c946"
+          "_id": "6b3462fc717079485011547a"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/NbgAURkzcaR",
+          "_id": "6b3462fc717079485011547b"
         }
       ],
       "emulatorId": 2,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:11.679Z",
-      "updatedAt": "2026-06-12T04:32:54.345Z",
-      "oldImage": "Valheim.webp"
+      "updatedAt": "2026-12-30T01:48:44.792Z",
+      "oldImage": "Valheim.webp",
+      "gameplayLink": ""
     },
     {
       "_id": "68e08df79e798a708ef8c92f",
