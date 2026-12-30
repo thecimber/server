@@ -19611,7 +19611,7 @@
       "_id": "68e08df79e798a708ef8c8e4",
       "id": "qwAjkEN2",
       "name": "Slay The Princess v2025.03.05",
-      "image": "Wjw8VlAfjg.webp",
+      "image": "1798592279319-decffc0a.webp",
       "format": 3,
       "language": "Multi-Idioma",
       "genre": [
@@ -19619,21 +19619,32 @@
         23,
         63
       ],
-      "size": "12.2 Gb",
+      "size": "12,2GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1X5gIscF7B5ZOuou1r3R4Rw",
-          "_id": "68e08df79e798a708ef8c8e5"
+          "_id": "6b34571971707948500ebe40"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/Trny1",
+          "_id": "6b34571971707948500ebe41"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/Trny1",
+          "_id": "6b34571971707948500ebe42"
         }
       ],
       "emulatorId": 2,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:11.296Z",
-      "updatedAt": "2026-06-12T04:32:54.345Z",
+      "updatedAt": "2026-12-30T00:58:01.331Z",
       "oldImage": "Wjw8VlAfjg.webp",
-      "isUpdate": true
+      "isUpdate": true,
+      "gameplayLink": ""
     },
     {
       "_id": "68e08df79e798a708ef8c8ee",
