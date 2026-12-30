@@ -19583,29 +19583,35 @@
       "_id": "68e08df79e798a708ef8c8ec",
       "id": "BXSmEPuq",
       "name": "Startup Company v1.24",
-      "image": "xtA7pBqhIq.webp",
+      "image": "1798592436671-b2bb8646.webp",
       "format": 3,
       "language": "Multi-Idioma",
       "genre": [
         19,
-        51,
+        40,
         28
       ],
-      "size": "332 Mb",
+      "size": "332MB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1R-Qjr02v0clxiysIEQXzbA",
-          "_id": "68e08df79e798a708ef8c8ed"
+          "_id": "6b3457b671707948500f16b8"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/l8e98h",
+          "_id": "6b3457b671707948500f16b9"
         }
       ],
       "emulatorId": 2,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:11.296Z",
-      "updatedAt": "2026-06-12T04:32:54.345Z",
+      "updatedAt": "2026-12-30T01:00:38.896Z",
       "oldImage": "xtA7pBqhIq.webp",
-      "isUpdate": true
+      "isUpdate": true,
+      "gameplayLink": ""
     },
     {
       "_id": "68e08df79e798a708ef8c8e4",
