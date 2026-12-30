@@ -27574,31 +27574,42 @@
       "_id": "698fd7fcd3b75b3e2ac4eff4",
       "id": "9qbQg9Ih",
       "name": "State Of Decay 2 Juggernaut Edition",
-      "image": "1771034619254-0273eecb.webp",
+      "image": "1798592475965-a4b5406b.webp",
       "format": 3,
       "language": "Multi-Idioma",
       "genre": [
-        2,
         21,
         12,
-        48,
-        29
+        29,
+        2,
+        196
       ],
-      "size": "16.2 Gb",
+      "size": "16,2GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1LdEYpfBoRvOMYXVvjihxog",
-          "_id": "698fd7fcd3b75b3e2ac4eff5"
+          "_id": "6b3457de71707948500f2cdf"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/soIYtZaHr6",
+          "_id": "6b3457de71707948500f2ce0"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/soIYtZaHr6",
+          "_id": "6b3457de71707948500f2ce1"
         }
       ],
       "emulatorId": 2,
       "isUpdate": false,
       "captures": [],
       "createdAt": "2026-02-14T02:03:40.488Z",
-      "updatedAt": "2026-06-12T04:32:54.346Z",
+      "updatedAt": "2026-12-30T01:01:18.066Z",
       "__v": 0,
-      "oldImage": "1771034619254-0273eecb.webp"
+      "oldImage": "1771034619254-0273eecb.webp",
+      "gameplayLink": ""
     },
     {
       "_id": "69914ea0d3b75b3e2ac55416",
@@ -40709,6 +40720,14 @@
       "name": "Eventos de tiempo rápido",
       "createdAt": "2026-12-29T03:19:28.809Z",
       "updatedAt": "2026-12-29T03:19:28.809Z",
+      "__v": 0
+    },
+    {
+      "_id": "6b3457db71707948500f257e",
+      "id": 196,
+      "name": "Zombie",
+      "createdAt": "2026-12-30T01:01:15.419Z",
+      "updatedAt": "2026-12-30T01:01:15.419Z",
       "__v": 0
     }
   ],
