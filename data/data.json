@@ -19968,7 +19968,6 @@
       "isUpdate": true
     },
     {
-      "isUpdate": false,
       "_id": "68e08df79e798a708ef8c900",
       "id": "TfYxwjRF",
       "name": "Tactical Breach wizards ",
@@ -19998,9 +19997,10 @@
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:11.296Z",
-      "updatedAt": "2026-12-30T01:27:45.638Z",
+      "updatedAt": "2026-12-30T01:27:45.684Z",
       "oldImage": "Tactical Breach wizards.webp",
-      "gameplayLink": ""
+      "gameplayLink": "",
+      "isUpdate": true
     },
     {
       "_id": "68e08df79e798a708ef8c8e6",
