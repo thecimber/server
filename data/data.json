@@ -27603,10 +27603,10 @@
         }
       ],
       "emulatorId": 2,
-      "isUpdate": false,
+      "isUpdate": true,
       "captures": [],
       "createdAt": "2026-02-14T02:03:40.488Z",
-      "updatedAt": "2026-12-30T01:01:18.066Z",
+      "updatedAt": "2026-12-30T01:01:18.099Z",
       "__v": 0,
       "oldImage": "1771034619254-0273eecb.webp",
       "gameplayLink": ""
@@ -28176,29 +28176,35 @@
       "_id": "69ab4798dc8e591e5cb55d6b",
       "id": "hD9aIV7r",
       "name": "State Of Decay Year-one survival Edition ",
-      "image": "1772832663955-1f24b274.webp",
+      "image": "1798592506288-4a12c4e7.webp",
       "format": 3,
       "language": "Multi-Idioma",
       "genre": [
         2,
-        48,
-        21
+        21,
+        48
       ],
-      "size": "3 Gb",
+      "size": "3Gb",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1BDSqYGJlsqjyl2uO3x8HqQ",
-          "_id": "69ab4798dc8e591e5cb55d6c"
+          "_id": "6b3457fc71707948500f430c"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/GjEuvoS2Qnl",
+          "_id": "6b3457fc71707948500f430d"
         }
       ],
       "emulatorId": 2,
-      "isUpdate": false,
+      "isUpdate": true,
       "captures": [],
       "createdAt": "2026-03-06T21:31:04.654Z",
-      "updatedAt": "2026-06-12T04:32:54.346Z",
+      "updatedAt": "2026-12-30T01:01:48.059Z",
       "__v": 0,
-      "oldImage": "1772832663955-1f24b274"
+      "oldImage": "1772832663955-1f24b274",
+      "gameplayLink": ""
     },
     {
       "_id": "69ab47f1dc8e591e5cb56c79",
@@ -40922,4 +40928,4 @@
       "__v": 0
     }
   ]
-}
+}}
