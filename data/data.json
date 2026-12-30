@@ -19931,28 +19931,30 @@
       "_id": "68e08df79e798a708ef8c91c",
       "id": "csfdbqSi",
       "name": "The Rogue Prince Of Persia",
-      "image": "The Rogue Prince Of Persia.webp",
+      "image": "1798594697778-81d504b6.webp",
       "format": 3,
       "language": "Multi-Idioma",
-      "genre": [
-        2,
-        7,
-        16
-      ],
-      "size": "582 Mb",
+      "genre": [],
+      "size": "582MB",
       "downloadMethods": [
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/c18C8wh7L",
+          "_id": "6b34608b717079485010b71f"
+        },
         {
           "type": "Terabox",
           "link": "https://1024terabox.com/s/14usBni795eloLASi1gfY4w",
-          "_id": "68e08df79e798a708ef8c91d"
+          "_id": "6b34608b717079485010b720"
         }
       ],
       "emulatorId": 2,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:11.296Z",
-      "updatedAt": "2026-06-12T04:32:54.345Z",
-      "oldImage": "The Rogue Prince Of Persia.webp"
+      "updatedAt": "2026-12-30T01:38:19.544Z",
+      "oldImage": "The Rogue Prince Of Persia.webp",
+      "gameplayLink": ""
     },
     {
       "_id": "68e08df79e798a708ef8c908",
