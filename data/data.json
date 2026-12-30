@@ -14884,31 +14884,38 @@
       "isUpdate": true
     },
     {
-      "isUpdate": false,
       "_id": "68e08df69e798a708ef8c7b5",
       "id": "6cAToSLm",
       "name": "Call Of Duty Modern Warfare Remastered",
-      "image": "Call Of Duty Modern Warfare Remastered.webp",
+      "image": "1798596644542-c08da0d8.webp",
       "format": 3,
       "language": "Multi-Idioma",
       "genre": [
-        2,
-        11
+        35,
+        11,
+        66
       ],
-      "size": "55.8 Gb",
+      "size": "55,8GB",
       "downloadMethods": [
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/zNlVRYXnaK",
+          "_id": "6b346826717079485012184f"
+        },
         {
           "type": "Terabox",
           "link": "https://1024terabox.com/s/1QLJQJ3v5z1-6nPF5-rKC0Q",
-          "_id": "68e08df69e798a708ef8c7b6"
+          "_id": "6b3468267170794850121850"
         }
       ],
       "emulatorId": 2,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:10.635Z",
-      "updatedAt": "2026-06-12T04:32:54.345Z",
-      "oldImage": "Call Of Duty Modern Warfare Remastered.webp"
+      "updatedAt": "2026-12-30T02:10:46.819Z",
+      "oldImage": "Call Of Duty Modern Warfare Remastered.webp",
+      "gameplayLink": "",
+      "isUpdate": true
     },
     {
       "_id": "68e08df69e798a708ef8c7dd",
