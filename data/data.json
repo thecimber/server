@@ -19189,29 +19189,35 @@
       "_id": "68e08df79e798a708ef8c8d4",
       "id": "ChWprumq",
       "name": "Saints Row The Third",
-      "image": "Saints Row The Third.webp",
+      "image": "1798592074388-5790f71d.webp",
       "format": 3,
       "language": "Multi-Idioma",
       "genre": [
         2,
-        12,
-        3
+        3,
+        12
       ],
-      "size": "6.8 Gb",
+      "size": "6,8GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1JRrvy0rhcbH1ajx8h9A2cA",
-          "_id": "68e08df79e798a708ef8c8d5"
+          "_id": "6b34564d71707948500e6d68"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/sVvdZJniXU",
+          "_id": "6b34564d71707948500e6d69"
         }
       ],
       "emulatorId": 2,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:11.295Z",
-      "updatedAt": "2026-06-12T04:32:54.345Z",
+      "updatedAt": "2026-12-30T00:54:37.031Z",
       "oldImage": "Saints Row The Third.webp",
-      "isUpdate": true
+      "isUpdate": true,
+      "gameplayLink": ""
     },
     {
       "_id": "68e08df79e798a708ef8c8cc",
