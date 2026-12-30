@@ -20041,28 +20041,31 @@
       "_id": "68e08df79e798a708ef8c902",
       "id": "kdbayr9l",
       "name": "Terratech Worlds",
-      "image": "n5nZh44aE5.webp",
+      "image": "1798594265320-d8838025.webp",
       "format": 3,
       "language": "Multi-Idioma",
-      "genre": [
-        19,
-        39
-      ],
-      "size": "2.7 Gb",
+      "genre": [],
+      "size": "2,7GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/10--oCZTeTczwbiQMe1Zolw",
-          "_id": "68e08df79e798a708ef8c903"
+          "_id": "6b345edb7170794850105d73"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/Sfv4lTdjf",
+          "_id": "6b345edb7170794850105d74"
         }
       ],
       "emulatorId": 2,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:11.296Z",
-      "updatedAt": "2026-06-12T04:32:54.345Z",
+      "updatedAt": "2026-12-30T01:31:07.113Z",
       "oldImage": "n5nZh44aE5.webp",
-      "isUpdate": true
+      "isUpdate": true,
+      "gameplayLink": ""
     },
     {
       "isUpdate": false,
