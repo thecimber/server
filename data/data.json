@@ -19917,31 +19917,37 @@
     {
       "_id": "68e08df79e798a708ef8c8f6",
       "id": "7kLeIdZ9",
-      "name": "Subnautica ",
-      "image": "Subnautica.webp",
+      "name": "Subnautica",
+      "image": "1798592931533-1a44d3b7.webp",
       "format": 3,
       "language": "Multi-Idioma",
       "genre": [
+        21,
         3,
         9,
-        21,
         12
       ],
-      "size": "3.6 Gb",
+      "size": "3,6GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1WoHgSVlk0KkYwZcw1jKinA",
-          "_id": "68e08df79e798a708ef8c8f7"
+          "_id": "6b3459a571707948500fb22e"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/LaiBGMJx",
+          "_id": "6b3459a571707948500fb22f"
         }
       ],
       "emulatorId": 2,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:11.296Z",
-      "updatedAt": "2026-06-12T04:32:54.345Z",
+      "updatedAt": "2026-12-30T01:08:53.282Z",
       "oldImage": "Subnautica.webp",
-      "isUpdate": true
+      "isUpdate": true,
+      "gameplayLink": ""
     },
     {
       "isUpdate": false,
@@ -40961,4 +40967,4 @@
       "__v": 0
     }
   ]
-}}
+}
