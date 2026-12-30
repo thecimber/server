@@ -19473,30 +19473,36 @@
       "isUpdate": false,
       "_id": "68e08df79e798a708ef8c8f2",
       "id": "3nt98w6J",
-      "name": "Stone Shard ",
-      "image": "Stone Hard .webp",
+      "name": "Stone shard",
+      "image": "1798592844522-62827b05.webp",
       "format": 3,
       "language": "Multi-Idioma",
       "genre": [
-        21,
         57,
         58,
+        21,
         3
       ],
-      "size": "357 Mb",
+      "size": "357 MB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1xTPIv-W1bhjgnK4y6sYhFg",
-          "_id": "68e08df79e798a708ef8c8f3"
+          "_id": "6b34594e71707948500f85ae"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/QLu7R4E",
+          "_id": "6b34594e71707948500f85af"
         }
       ],
       "emulatorId": 2,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:11.296Z",
-      "updatedAt": "2026-06-12T04:32:54.345Z",
-      "oldImage": "Stone Hard .webp"
+      "updatedAt": "2026-12-30T01:07:26.884Z",
+      "oldImage": "Stone Hard .webp",
+      "gameplayLink": ""
     },
     {
       "_id": "68e08df79e798a708ef8c926",
