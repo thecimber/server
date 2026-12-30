@@ -30729,29 +30729,40 @@
       "_id": "69b9c79d92a5ad4621a6f798",
       "id": "awhTQP7-",
       "name": "Teenage Mutant Ninja Turtles",
-      "image": "1773782941111-a27f6a60.webp",
+      "image": "1798594107411-c886788d.webp",
       "format": 3,
       "language": "Multi-Idioma",
       "genre": [
         2,
-        3,
-        65
+        65,
+        3
       ],
-      "size": "1.3 Gb",
+      "size": "1,3GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1J7EDlIkS28DT0j6RGnywsA",
-          "_id": "69b9c79d92a5ad4621a6f799"
+          "_id": "6b345e3d7170794850101a4f"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/T32vlSYN1r",
+          "_id": "6b345e3d7170794850101a50"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/T32vlSYN1r",
+          "_id": "6b345e3d7170794850101a51"
         }
       ],
       "emulatorId": 2,
       "isUpdate": false,
       "captures": [],
       "createdAt": "2026-03-17T21:29:01.873Z",
-      "updatedAt": "2026-06-12T04:32:54.346Z",
+      "updatedAt": "2026-12-30T01:28:29.096Z",
       "__v": 0,
-      "oldImage": "1773782941111-a27f6a60.jpg"
+      "oldImage": "1773782941111-a27f6a60.jpg",
+      "gameplayLink": ""
     },
     {
       "_id": "69babfee92a5ad4621a75ce3",
