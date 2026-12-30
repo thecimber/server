@@ -19971,30 +19971,36 @@
       "isUpdate": false,
       "_id": "68e08df79e798a708ef8c900",
       "id": "TfYxwjRF",
-      "name": "Tactical Breach wizards",
-      "image": "Tactical Breach wizards.webp",
+      "name": "Tactical Breach wizards ",
+      "image": "1798594063359-fbeaf06b.webp",
       "format": 3,
       "language": "Multi-Idioma",
       "genre": [
-        2,
         28,
+        83,
         35,
-        83
+        19
       ],
-      "size": "1.7 Gb",
+      "size": "1,7GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1uN7q8wp6_R6QUHZf6u6www",
-          "_id": "68e08df79e798a708ef8c901"
+          "_id": "6b345e1171707948501003fb"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/ji37I",
+          "_id": "6b345e1171707948501003fc"
         }
       ],
       "emulatorId": 2,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:11.296Z",
-      "updatedAt": "2026-06-12T04:32:54.345Z",
-      "oldImage": "Tactical Breach wizards.webp"
+      "updatedAt": "2026-12-30T01:27:45.638Z",
+      "oldImage": "Tactical Breach wizards.webp",
+      "gameplayLink": ""
     },
     {
       "_id": "68e08df79e798a708ef8c8e6",
