@@ -19735,28 +19735,36 @@
       "_id": "68e08df79e798a708ef8c8ea",
       "id": "LsASoo3S",
       "name": "SoulStone Survivors ",
-      "image": "SoulStone Survivors.webp",
+      "image": "1798592394245-673aa6b0.webp",
       "format": 3,
       "language": "Multi-Idioma",
       "genre": [
         2,
-        58
+        58,
+        21,
+        57
       ],
-      "size": "1.6 Gb",
+      "size": "1,6GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1K5I-hQFt6gIRpn6XdwgNaQ",
-          "_id": "68e08df79e798a708ef8c8eb"
+          "_id": "6b34578c71707948500f0094"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/mv9w",
+          "_id": "6b34578c71707948500f0095"
         }
       ],
       "emulatorId": 2,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:11.296Z",
-      "updatedAt": "2026-06-12T04:32:54.345Z",
+      "updatedAt": "2026-12-30T00:59:56.074Z",
       "oldImage": "SoulStone Survivors.webp",
-      "isUpdate": true
+      "isUpdate": true,
+      "gameplayLink": ""
     },
     {
       "_id": "68e08df79e798a708ef8c8e8",
