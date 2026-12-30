@@ -16516,32 +16516,34 @@
       "isUpdate": true
     },
     {
-      "isUpdate": false,
       "_id": "68e08df69e798a708ef8c801",
       "id": "K_G0S93v",
       "name": "Finding Paradise",
-      "image": "bzpuFouX3-.webp",
+      "image": "1798597154365-8bbd3cd1.webp",
       "format": 3,
       "language": "Multi-Idioma",
-      "genre": [
-        3,
-        23,
-        34
-      ],
-      "size": "334 Mb",
+      "genre": [],
+      "size": "334MB",
       "downloadMethods": [
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/FbdQ1cDKY",
+          "_id": "6b346a2471707948501289a8"
+        },
         {
           "type": "Terabox",
           "link": "https://1024terabox.com/s/1MIBaJBR_9RIIM88ACq-QFQ",
-          "_id": "68e08df69e798a708ef8c802"
+          "_id": "6b346a2471707948501289a9"
         }
       ],
       "emulatorId": 2,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:10.637Z",
-      "updatedAt": "2026-06-12T04:32:54.345Z",
-      "oldImage": "bzpuFouX3-.webp"
+      "updatedAt": "2026-12-30T02:19:16.061Z",
+      "oldImage": "bzpuFouX3-.webp",
+      "gameplayLink": "",
+      "isUpdate": true
     },
     {
       "_id": "68e08df69e798a708ef8c80f",
