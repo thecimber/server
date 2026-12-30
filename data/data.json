@@ -36244,7 +36244,7 @@
       "_id": "6a2dec6014dabecb3ecfea3d",
       "id": "b9Y78h2F",
       "name": "Subnautica 2",
-      "image": "1781394527492-1a9ac278.webp",
+      "image": "1798592983587-682a068a.webp",
       "gameplayLink": "",
       "format": 3,
       "language": "Multi-Idioma",
@@ -36258,14 +36258,19 @@
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1VPqdboDUXI0AMwSXH9eG9A",
-          "_id": "6a2dec6014dabecb3ecfea3e"
+          "_id": "6b3459d971707948500fc870"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/V4vrunst",
+          "_id": "6b3459d971707948500fc871"
         }
       ],
       "emulatorId": 2,
-      "isUpdate": false,
+      "isUpdate": true,
       "captures": [],
       "createdAt": "2026-06-13T23:48:48.811Z",
-      "updatedAt": "2026-06-13T23:48:48.811Z",
+      "updatedAt": "2026-12-30T01:09:45.312Z",
       "__v": 0
     },
     {
@@ -40967,4 +40972,4 @@
       "__v": 0
     }
   ]
-}
+}}
