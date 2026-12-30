@@ -15399,33 +15399,39 @@
       "isUpdate": true
     },
     {
-      "isUpdate": false,
       "_id": "68e08df69e798a708ef8c7e7",
       "id": "xZO0r-E_",
       "name": "Dragon ball xenoverse ",
-      "image": "Dragon ball xenoverse.webp",
+      "image": "1798596268801-242b54f4.webp",
       "format": 3,
       "language": "Multi-Idioma",
       "genre": [
-        24,
-        57,
         65,
+        10,
+        57,
         22
       ],
-      "size": "10.2 Gb",
+      "size": "10,2 GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1s43STFoamUZ3avEmo0bWbA",
-          "_id": "68e08df69e798a708ef8c7e8"
+          "_id": "6b3466ae717079485011aed4"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/hR7LdRm",
+          "_id": "6b3466ae717079485011aed5"
         }
       ],
       "emulatorId": 2,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:10.635Z",
-      "updatedAt": "2026-06-12T04:32:54.345Z",
-      "oldImage": "Dragon ball xenoverse.webp"
+      "updatedAt": "2026-12-30T02:04:30.708Z",
+      "oldImage": "Dragon ball xenoverse.webp",
+      "gameplayLink": "",
+      "isUpdate": true
     },
     {
       "_id": "68e08df69e798a708ef8c7cd",
