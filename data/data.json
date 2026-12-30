@@ -21189,7 +21189,6 @@
       "isUpdate": true
     },
     {
-      "isUpdate": false,
       "_id": "68e08df79e798a708ef8c94b",
       "id": "YqdTOdFE",
       "name": "Voidborn",
@@ -21214,9 +21213,10 @@
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:11.679Z",
-      "updatedAt": "2026-12-30T01:49:41.117Z",
+      "updatedAt": "2026-12-30T01:49:41.152Z",
       "oldImage": "Voidborn.webp",
-      "gameplayLink": ""
+      "gameplayLink": "",
+      "isUpdate": true
     },
     {
       "_id": "68e08df79e798a708ef8c94d",
