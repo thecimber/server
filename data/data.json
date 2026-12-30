@@ -20252,32 +20252,38 @@
       "isUpdate": true
     },
     {
-      "isUpdate": false,
       "_id": "68e08df79e798a708ef8c8e2",
       "id": "KLeQOzJI",
       "name": "Silent Hill 2",
-      "image": "Silent Hill 2.webp",
+      "image": "1798592225827-6197d36b.webp",
       "format": 3,
       "language": "Multi-Idioma",
       "genre": [
-        14,
-        20,
-        31
+        31,
+        63,
+        21
       ],
-      "size": "6.2 Gb",
+      "size": "6,2 GB",
       "downloadMethods": [
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/n7CR6d",
+          "_id": "6b3456e371707948500ea82e"
+        },
         {
           "type": "Terabox",
           "link": "https://1024terabox.com/s/1p_T_XikQX8-T3S1IPbEsHQ",
-          "_id": "68e08df79e798a708ef8c8e3"
+          "_id": "6b3456e371707948500ea82f"
         }
       ],
       "emulatorId": 2,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:11.296Z",
-      "updatedAt": "2026-06-12T04:32:54.345Z",
-      "oldImage": "Silent Hill 2.webp"
+      "updatedAt": "2026-12-30T00:57:07.547Z",
+      "oldImage": "Silent Hill 2.webp",
+      "gameplayLink": "",
+      "isUpdate": true
     },
     {
       "_id": "68e08df79e798a708ef8c914",
