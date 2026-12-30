@@ -36524,28 +36524,33 @@
       "_id": "6a51bc3b14dabecb3ed2b3a1",
       "id": "1v6ZKRpq",
       "name": "Still Wakes the Deep",
-      "image": "1783741496828-67ce0631.webp",
+      "image": "1798592679468-ce3b245c.webp",
       "gameplayLink": "",
       "format": 3,
       "language": "Multi-Idioma",
       "genre": [
-        20,
+        31,
         3,
-        34
+        99
       ],
       "size": "12,4GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1AX-cu-bMZ1oasGI0L9NBOg",
-          "_id": "6a51bc3b14dabecb3ed2b3a2"
+          "_id": "6b3458a971707948500f6f75"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/cIrtO4R9CEG",
+          "_id": "6b3458a971707948500f6f76"
         }
       ],
       "emulatorId": 2,
-      "isUpdate": false,
+      "isUpdate": true,
       "captures": [],
       "createdAt": "2026-07-11T03:44:59.152Z",
-      "updatedAt": "2026-07-11T03:44:59.152Z",
+      "updatedAt": "2026-12-30T01:04:41.196Z",
       "__v": 0
     },
     {
