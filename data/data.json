@@ -19697,32 +19697,34 @@
       "gameplayLink": ""
     },
     {
-      "isUpdate": false,
       "_id": "68e08df79e798a708ef8c916",
       "id": "xxEXqyHC",
       "name": "The Last Spell v1.2.18.7",
-      "image": "Sv-fNvGReN.webp",
+      "image": "1798594442315-287d4e0c.webp",
       "format": 3,
       "language": "Multi-Idioma",
-      "genre": [
-        16,
-        28,
-        36
-      ],
-      "size": "1.5 Gb",
+      "genre": [],
+      "size": "1,5GB",
       "downloadMethods": [
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/mM7PH",
+          "_id": "6b345f8c7170794850108a3f"
+        },
         {
           "type": "Terabox",
           "link": "https://1024terabox.com/s/1-Um9M5VOi8c-mKAvtJSNWA",
-          "_id": "68e08df79e798a708ef8c917"
+          "_id": "6b345f8c7170794850108a40"
         }
       ],
       "emulatorId": 2,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:11.296Z",
-      "updatedAt": "2026-06-12T04:32:54.345Z",
-      "oldImage": "Sv-fNvGReN.webp"
+      "updatedAt": "2026-12-30T01:34:04.070Z",
+      "oldImage": "Sv-fNvGReN.webp",
+      "gameplayLink": "",
+      "isUpdate": true
     },
     {
       "_id": "68e08df79e798a708ef8c906",
