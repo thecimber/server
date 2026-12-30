@@ -23308,30 +23308,35 @@
       "_id": "68e08df79e798a708ef8c9bb",
       "id": "vNFd_y57",
       "name": "Far Cry New Dawn",
-      "image": "EieEGzfPku.webp",
+      "image": "1798596886274-98b0acbf.webp",
       "format": 3,
       "language": "Multi-Idioma",
       "genre": [
         2,
         3,
-        12,
         11
       ],
-      "size": "32.5 Gb",
+      "size": "32,5GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1XdUaK68UvFtD4_WE_rJrEA",
-          "_id": "68e08df79e798a708ef8c9bc"
+          "_id": "6b34691871707948501272f5"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/ajiWT5reXomf",
+          "_id": "6b34691871707948501272f6"
         }
       ],
       "emulatorId": 2,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:11.688Z",
-      "updatedAt": "2026-06-12T04:32:54.345Z",
+      "updatedAt": "2026-12-30T02:14:48.480Z",
       "isUpdate": true,
-      "oldImage": "EieEGzfPku.webp"
+      "oldImage": "EieEGzfPku.webp",
+      "gameplayLink": ""
     },
     {
       "_id": "68e08df79e798a708ef8c9c7",
