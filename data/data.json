@@ -19843,7 +19843,6 @@
       "oldImage": "The Rogue Prince Of Persia.webp"
     },
     {
-      "isUpdate": false,
       "_id": "68e08df79e798a708ef8c8e6",
       "id": "uDjex69j",
       "name": "Slime Rancher 2",
@@ -19873,9 +19872,10 @@
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:11.296Z",
-      "updatedAt": "2026-12-30T00:58:29.959Z",
+      "updatedAt": "2026-12-30T00:58:29.993Z",
       "oldImage": "Slime Rancher .webp",
-      "gameplayLink": ""
+      "gameplayLink": "",
+      "isUpdate": true
     },
     {
       "_id": "68e08df79e798a708ef8c8f6",
