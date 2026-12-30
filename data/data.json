@@ -14555,8 +14555,8 @@
       "size": "50.0 Gb",
       "downloadMethods": [
         {
-          "type": "terabox",
-          "link": "https://1024terabox.com/s/1JTt59_wldDWcPvjoYcuu8g",
+          "type": "cutty",
+          "link": "https://cuty.io/vgNkmCBlHAUP",
           "_id": "68e08df69e798a708ef8c7ea"
         }
       ],
@@ -14564,9 +14564,10 @@
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:10.635Z",
-      "updatedAt": "2026-06-12T04:32:54.345Z",
+      "updatedAt": "2026-12-30T02:25:37.067Z",
       "isUpdate": true,
-      "oldImage": "Dragon Ball Z Kakarot [Ultima Actualización].webp"
+      "oldImage": "Dragon Ball Z Kakarot [Ultima Actualización].webp",
+      "gameplayLink": ""
     },
     {
       "_id": "68e08df69e798a708ef8c7d9",
