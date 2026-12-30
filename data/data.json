@@ -32049,8 +32049,8 @@
       "_id": "69da8ab160af684b008b1c28",
       "id": "gFR0b6oO",
       "name": "Resident Evil Requiem",
-      "image": "1798588426493-8cef88b9.webp",
-      "format": 10,
+      "image": "1798646783249-9efac7e8.webp",
+      "format": 22,
       "language": "Multi-Idioma",
       "genre": [
         31,
@@ -32063,19 +32063,19 @@
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/146gfss9eHIjmsE04H16D_w",
-          "_id": "6b34480c71707948500dd2e0"
+          "_id": "6b352c037170794850130e1f"
         },
         {
           "type": "cutty",
-          "link": "https://cuty.io/qQNj2amT",
-          "_id": "6b34480c71707948500dd2e1"
+          "link": "https://cuty.io/LhELB",
+          "_id": "6b352c037170794850130e20"
         }
       ],
       "emulatorId": 2,
       "isUpdate": true,
       "captures": [],
       "createdAt": "2026-04-11T17:53:53.020Z",
-      "updatedAt": "2026-12-29T23:53:48.282Z",
+      "updatedAt": "2026-12-30T16:06:27.207Z",
       "__v": 0,
       "oldImage": "1775930030823-395efa1d.jpg",
       "gameplayLink": ""
@@ -41185,6 +41185,15 @@
       "deleted": false,
       "createdAt": "2026-12-27T19:13:46.778Z",
       "updatedAt": "2026-12-27T19:13:46.778Z",
+      "__v": 0
+    },
+    {
+      "_id": "6b352bfe717079485013068f",
+      "id": 22,
+      "name": "INSTALACIÓN",
+      "deleted": false,
+      "createdAt": "2026-12-30T16:06:22.698Z",
+      "updatedAt": "2026-12-30T16:06:22.698Z",
       "__v": 0
     }
   ]
