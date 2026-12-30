@@ -21978,29 +21978,35 @@
       "_id": "68e08df79e798a708ef8c99f",
       "id": "t5-aWX5B",
       "name": "Teenage Mutant Ninja Turtles Mutants Unleashed PC Full Español",
-      "image": "L2eg0sL7fm.webp",
+      "image": "1798594156830-10b85c3b.webp",
       "format": 3,
       "language": "Multi-Idioma",
       "genre": [
-        1,
         2,
+        1,
         3
       ],
-      "size": "11.8 Gb",
+      "size": "11,8GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1IsQNRMBqOnsHsu24nxYLYQ",
-          "_id": "68e08df79e798a708ef8c9a0"
+          "_id": "6b345e6e71707948501030ac"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/ja3K",
+          "_id": "6b345e6e71707948501030ad"
         }
       ],
       "emulatorId": 2,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:11.680Z",
-      "updatedAt": "2026-06-12T04:32:54.345Z",
+      "updatedAt": "2026-12-30T01:29:18.575Z",
       "oldImage": "L2eg0sL7fm.webp",
-      "isUpdate": true
+      "isUpdate": true,
+      "gameplayLink": ""
     },
     {
       "_id": "68e08df79e798a708ef8c9a1",
