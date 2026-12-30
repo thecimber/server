@@ -15516,28 +15516,31 @@
       "_id": "68e08df69e798a708ef8c7c1",
       "id": "Lq37QdxC",
       "name": "Crusader Kings 3",
-      "image": "uMMJqDPvuh.webp",
+      "image": "1798596704714-70c9d16d.webp",
       "format": 3,
       "language": "Multi-Idioma",
-      "genre": [
-        28,
-        41
-      ],
-      "size": "4.6 Gb",
+      "genre": [],
+      "size": "4,6GB",
       "downloadMethods": [
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/vTQGlaPSJ",
+          "_id": "6b3468627170794850122ef1"
+        },
         {
           "type": "Terabox",
           "link": "https://1024terabox.com/s/1Eg56yTjgYjjjG1UuYG1YPA",
-          "_id": "68e08df69e798a708ef8c7c2"
+          "_id": "6b3468627170794850122ef2"
         }
       ],
       "emulatorId": 2,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:10.635Z",
-      "updatedAt": "2026-06-12T04:32:54.345Z",
+      "updatedAt": "2026-12-30T02:11:46.676Z",
       "isUpdate": true,
-      "oldImage": "uMMJqDPvuh.webp"
+      "oldImage": "uMMJqDPvuh.webp",
+      "gameplayLink": ""
     },
     {
       "_id": "68e08df69e798a708ef8c7b7",
