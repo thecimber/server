@@ -14788,31 +14788,38 @@
       "isUpdate": true
     },
     {
-      "isUpdate": false,
       "_id": "68e08df69e798a708ef8c7c7",
       "id": "MueosqFw",
       "name": "Day Z",
-      "image": "Day Z.webp",
+      "image": "1798596759563-a80ba67b.webp",
       "format": 3,
       "language": "Multi-Idioma",
       "genre": [
         21,
-        31
+        48,
+        12
       ],
-      "size": "19.7 Gb",
+      "size": "19,7 GB",
       "downloadMethods": [
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/ofclwyB7dv",
+          "_id": "6b3468997170794850124596"
+        },
         {
           "type": "Terabox",
           "link": "https://1024terabox.com/s/1s3ggNcP4-EpOr_X5mCRL6w",
-          "_id": "68e08df69e798a708ef8c7c8"
+          "_id": "6b3468997170794850124597"
         }
       ],
       "emulatorId": 2,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:10.635Z",
-      "updatedAt": "2026-06-12T04:32:54.345Z",
-      "oldImage": "Day Z.webp"
+      "updatedAt": "2026-12-30T02:12:41.180Z",
+      "oldImage": "Day Z.webp",
+      "gameplayLink": "",
+      "isUpdate": true
     },
     {
       "_id": "68e08df69e798a708ef8c7e1",
