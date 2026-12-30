@@ -19927,7 +19927,6 @@
       "isUpdate": true
     },
     {
-      "isUpdate": false,
       "_id": "68e08df79e798a708ef8c91c",
       "id": "csfdbqSi",
       "name": "The Rogue Prince Of Persia",
@@ -19952,9 +19951,10 @@
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:11.296Z",
-      "updatedAt": "2026-12-30T01:38:19.544Z",
+      "updatedAt": "2026-12-30T01:38:19.597Z",
       "oldImage": "The Rogue Prince Of Persia.webp",
-      "gameplayLink": ""
+      "gameplayLink": "",
+      "isUpdate": true
     },
     {
       "_id": "68e08df79e798a708ef8c908",
