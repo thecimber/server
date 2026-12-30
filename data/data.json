@@ -20915,29 +20915,41 @@
     {
       "_id": "68e08df79e798a708ef8c92b",
       "id": "ixny0EUy",
-      "name": "The Walking Dead The Final Season [The Telltale Series] ",
-      "image": "xOSy3EjIfS.webp",
+      "name": "The Walking Dead The Final Season [The Telltale Series]",
+      "image": "1798594918421-f844bed4.webp",
       "format": 3,
       "language": "Multi-Idioma",
       "genre": [
         3,
-        23
+        99,
+        48
       ],
-      "size": "15.3 Gb",
+      "size": "15,3GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://terabox.com/s/189psBe5AM0-Ys9gVUPTL9Q",
-          "_id": "68e08df79e798a708ef8c92c"
+          "_id": "6b346168717079485011276c"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/IHT0Ak5wK",
+          "_id": "6b346168717079485011276d"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/IHT0Ak5wK",
+          "_id": "6b346168717079485011276e"
         }
       ],
       "emulatorId": 2,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:11.679Z",
-      "updatedAt": "2026-06-12T04:32:54.345Z",
+      "updatedAt": "2026-12-30T01:42:00.090Z",
       "isUpdate": true,
-      "oldImage": "xOSy3EjIfS.webp"
+      "oldImage": "xOSy3EjIfS.webp",
+      "gameplayLink": ""
     },
     {
       "_id": "68e08df79e798a708ef8c961",
