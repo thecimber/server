@@ -20668,30 +20668,35 @@
     {
       "_id": "68e08df79e798a708ef8c929",
       "id": "kehTjrY4",
-      "name": "The Walking Dead Survival Instinct",
-      "image": "wTgPG7EFrm.webp",
+      "name": "The Walking Dead Survival Instinct ",
+      "image": "1798594876134-935454af.webp",
       "format": 3,
       "language": "Multi-Idioma",
       "genre": [
-        2,
-        14,
+        48,
         21
       ],
-      "size": "4.3 Gb",
+      "size": "4,3GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://terabox.com/s/1hyj6N9nLqhaBoK_nwoekVA",
-          "_id": "68e08df79e798a708ef8c92a"
+          "_id": "6b34613e71707948501110f1"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/6jI0DKrXUHDU",
+          "_id": "6b34613e71707948501110f2"
         }
       ],
       "emulatorId": 2,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:11.678Z",
-      "updatedAt": "2026-06-12T04:32:54.345Z",
+      "updatedAt": "2026-12-30T01:41:18.044Z",
       "isUpdate": true,
-      "oldImage": "wTgPG7EFrm.webp"
+      "oldImage": "wTgPG7EFrm.webp",
+      "gameplayLink": ""
     },
     {
       "isUpdate": false,
