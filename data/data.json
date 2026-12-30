@@ -21140,32 +21140,38 @@
       "isUpdate": true
     },
     {
-      "isUpdate": false,
       "_id": "68e08df79e798a708ef8c951",
       "id": "LZaGj9-I",
       "name": "Wwe2k25",
-      "image": "Wwe2k25.webp",
+      "image": "1798595815513-967d37c8.webp",
       "format": 3,
       "language": "Multi-Idioma",
       "genre": [
         4,
-        10,
-        24
+        24,
+        19
       ],
-      "size": "80 Gb",
+      "size": "80 GB",
       "downloadMethods": [
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/GblbiW2",
+          "_id": "6b3464e97170794850119841"
+        },
         {
           "type": "Terabox",
           "link": "https://1024terabox.com/s/1NaGRl1o-I9P1Syi3U3z9qA",
-          "_id": "68e08df79e798a708ef8c952"
+          "_id": "6b3464e97170794850119842"
         }
       ],
       "emulatorId": 2,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:11.679Z",
-      "updatedAt": "2026-06-12T04:32:54.345Z",
-      "oldImage": "Wwe2k25.webp"
+      "updatedAt": "2026-12-30T01:56:57.358Z",
+      "oldImage": "Wwe2k25.webp",
+      "gameplayLink": "",
+      "isUpdate": true
     },
     {
       "_id": "68e08df79e798a708ef8c931",
