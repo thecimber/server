@@ -19725,7 +19725,6 @@
       "oldImage": "Sv-fNvGReN.webp"
     },
     {
-      "isUpdate": false,
       "_id": "68e08df79e798a708ef8c906",
       "id": "ppiXlBvw",
       "name": "That's not my neighbor",
@@ -19755,9 +19754,10 @@
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:11.296Z",
-      "updatedAt": "2026-12-30T01:31:51.016Z",
+      "updatedAt": "2026-12-30T01:31:51.066Z",
       "oldImage": "That's not my neighbor .webp",
-      "gameplayLink": ""
+      "gameplayLink": "",
+      "isUpdate": true
     },
     {
       "_id": "68e08df79e798a708ef8c8f6",
