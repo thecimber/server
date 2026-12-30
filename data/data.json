@@ -19728,30 +19728,36 @@
       "isUpdate": false,
       "_id": "68e08df79e798a708ef8c906",
       "id": "ppiXlBvw",
-      "name": "That's not my neighbor ",
-      "image": "That's not my neighbor .webp",
+      "name": "That's not my neighbor",
+      "image": "1798594309358-c399d612.webp",
       "format": 3,
       "language": "Multi-Idioma",
       "genre": [
-        31,
         19,
+        31,
         111,
         112
       ],
-      "size": "229.7 Gb",
+      "size": "229,7 MB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1OucOxXAkEBLPiVevwStNjw",
-          "_id": "68e08df79e798a708ef8c907"
+          "_id": "6b345f0771707948501073d6"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/uP0LGl",
+          "_id": "6b345f0771707948501073d7"
         }
       ],
       "emulatorId": 2,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:11.296Z",
-      "updatedAt": "2026-06-12T04:32:54.345Z",
-      "oldImage": "That's not my neighbor .webp"
+      "updatedAt": "2026-12-30T01:31:51.016Z",
+      "oldImage": "That's not my neighbor .webp",
+      "gameplayLink": ""
     },
     {
       "_id": "68e08df79e798a708ef8c8f6",
