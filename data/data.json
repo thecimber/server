@@ -19656,30 +19656,41 @@
       "_id": "68e08df79e798a708ef8c8ee",
       "id": "NAcjzGTX",
       "name": "Stationeers",
-      "image": "Stationeers.webp",
+      "image": "1798592555941-996340de.webp",
       "format": 3,
       "language": "Multi-Idioma",
       "genre": [
-        21,
         19,
+        21,
         50,
         64
       ],
-      "size": "1.7 Gb",
+      "size": "1,7GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1u4HvFKU07_wTGV3CEi_f1Q",
-          "_id": "68e08df79e798a708ef8c8ef"
+          "_id": "6b34582d71707948500f593c"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/4pkQ7",
+          "_id": "6b34582d71707948500f593d"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/4pkQ7",
+          "_id": "6b34582d71707948500f593e"
         }
       ],
       "emulatorId": 2,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:11.296Z",
-      "updatedAt": "2026-06-12T04:32:54.345Z",
+      "updatedAt": "2026-12-30T01:02:37.616Z",
       "oldImage": "Stationeers.webp",
-      "isUpdate": true
+      "isUpdate": true,
+      "gameplayLink": ""
     },
     {
       "isUpdate": false,
@@ -40928,4 +40939,4 @@
       "__v": 0
     }
   ]
-}}
+}
