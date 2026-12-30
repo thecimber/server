@@ -19589,11 +19589,10 @@
       "oldImage": "uper Market simulator .webp"
     },
     {
-      "isUpdate": false,
       "_id": "68e08df79e798a708ef8c91a",
       "id": "q3QUESLO",
       "name": "The Rift Breaker",
-      "image": "The Rift Breaker.webp",
+      "image": "1798594616718-cd72ab4c.webp",
       "format": 3,
       "language": "Multi-Idioma",
       "genre": [
@@ -19602,20 +19601,27 @@
         21,
         64
       ],
-      "size": "13.3 Gb",
+      "size": "13,3 GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1vC7snlqZHG3VthHSkbjGBA",
-          "_id": "68e08df79e798a708ef8c91b"
+          "_id": "6b34603a717079485010a0ae"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/A0ZvW0JsPsG",
+          "_id": "6b34603a717079485010a0af"
         }
       ],
       "emulatorId": 2,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:11.296Z",
-      "updatedAt": "2026-06-12T04:32:54.345Z",
-      "oldImage": "The Rift Breaker.webp"
+      "updatedAt": "2026-12-30T01:36:58.930Z",
+      "oldImage": "The Rift Breaker.webp",
+      "gameplayLink": "",
+      "isUpdate": true
     },
     {
       "_id": "68e08df79e798a708ef8c8e4",
