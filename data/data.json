@@ -21193,27 +21193,30 @@
       "_id": "68e08df79e798a708ef8c94b",
       "id": "YqdTOdFE",
       "name": "Voidborn",
-      "image": "Voidborn.webp",
+      "image": "1798595379276-292a7b84.webp",
       "format": 3,
       "language": "Multi-Idioma",
-      "genre": [
-        16,
-        27
-      ],
-      "size": "1.7 Gb",
+      "genre": [],
+      "size": "1,7GB",
       "downloadMethods": [
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/99V2fQpA",
+          "_id": "6b3463357170794850116b03"
+        },
         {
           "type": "Terabox",
           "link": "https://1024terabox.com/s/13TAe-VV0RdQLeTelW0oKpA",
-          "_id": "68e08df79e798a708ef8c94c"
+          "_id": "6b3463357170794850116b04"
         }
       ],
       "emulatorId": 2,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:11.679Z",
-      "updatedAt": "2026-06-12T04:32:54.345Z",
-      "oldImage": "Voidborn.webp"
+      "updatedAt": "2026-12-30T01:49:41.117Z",
+      "oldImage": "Voidborn.webp",
+      "gameplayLink": ""
     },
     {
       "_id": "68e08df79e798a708ef8c94d",
