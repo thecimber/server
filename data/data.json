@@ -20286,28 +20286,36 @@
       "_id": "68e08df79e798a708ef8c922",
       "id": "KhTcnOLW",
       "name": "The Walking Dead A New Frontier (The Telltale Series)",
-      "image": "A9uoZ3izxF.webp",
+      "image": "1798594791658-48029256.webp",
       "format": 3,
       "language": "Multi-Idioma",
       "genre": [
         3,
-        23
+        105,
+        99,
+        48
       ],
-      "size": "17.4 Gb",
+      "size": "17,4GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://terabox.com/s/1aSBcADOhv9aJ1UR9cpT9Bg",
-          "_id": "68e08df79e798a708ef8c923"
+          "_id": "6b3460e9717079485010e402"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/Y3u5yciDJfBD",
+          "_id": "6b3460e9717079485010e403"
         }
       ],
       "emulatorId": 2,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:11.296Z",
-      "updatedAt": "2026-06-12T04:32:54.345Z",
+      "updatedAt": "2026-12-30T01:39:53.441Z",
       "isUpdate": true,
-      "oldImage": "A9uoZ3izxF.webp"
+      "oldImage": "A9uoZ3izxF.webp",
+      "gameplayLink": ""
     },
     {
       "_id": "68e08df79e798a708ef8c920",
