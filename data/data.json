@@ -19470,7 +19470,6 @@
       "oldImage": "The Binding Of Isaac Afterbirthpc.webp"
     },
     {
-      "isUpdate": false,
       "_id": "68e08df79e798a708ef8c8f2",
       "id": "3nt98w6J",
       "name": "Stone shard",
@@ -19500,9 +19499,10 @@
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:11.296Z",
-      "updatedAt": "2026-12-30T01:07:26.884Z",
+      "updatedAt": "2026-12-30T01:07:26.933Z",
       "oldImage": "Stone Hard .webp",
-      "gameplayLink": ""
+      "gameplayLink": "",
+      "isUpdate": true
     },
     {
       "_id": "68e08df79e798a708ef8c926",
