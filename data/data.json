@@ -19847,29 +19847,35 @@
       "_id": "68e08df79e798a708ef8c8e6",
       "id": "uDjex69j",
       "name": "Slime Rancher 2",
-      "image": "Slime Rancher .webp",
+      "image": "1798592308242-dcec0c37.webp",
       "format": 3,
       "language": "Multi-Idioma",
       "genre": [
         3,
-        9,
         19,
+        9,
         70
       ],
-      "size": "2.3 Gb",
+      "size": "2,3 GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1Tmh7wQftFspDmCsCHv2-mQ",
-          "_id": "68e08df79e798a708ef8c8e7"
+          "_id": "6b34573571707948500ed45b"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/Rks3tV33NGuT",
+          "_id": "6b34573571707948500ed45c"
         }
       ],
       "emulatorId": 2,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:11.296Z",
-      "updatedAt": "2026-06-12T04:32:54.345Z",
-      "oldImage": "Slime Rancher .webp"
+      "updatedAt": "2026-12-30T00:58:29.959Z",
+      "oldImage": "Slime Rancher .webp",
+      "gameplayLink": ""
     },
     {
       "_id": "68e08df79e798a708ef8c8f6",
