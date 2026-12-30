@@ -36587,7 +36587,7 @@
       "_id": "6a4fc63a14dabecb3ed24cfa",
       "id": "L0SSsC1s",
       "name": "Ben and Ed",
-      "image": "1783612984042-5638850c.webp",
+      "image": "1798596438369-66991f49.webp",
       "gameplayLink": "",
       "format": 3,
       "language": "Multi-Idioma",
@@ -36601,14 +36601,19 @@
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1TZxT6neyDccG1Y727td9DA",
-          "_id": "6a4fc63a14dabecb3ed24cfb"
+          "_id": "6b346758717079485011c570"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/3EqJvAqHvt",
+          "_id": "6b346758717079485011c571"
         }
       ],
       "emulatorId": 2,
       "isUpdate": false,
       "captures": [],
       "createdAt": "2026-07-09T16:03:06.220Z",
-      "updatedAt": "2026-07-09T16:04:25.452Z",
+      "updatedAt": "2026-12-30T02:07:20.242Z",
       "__v": 0
     },
     {
