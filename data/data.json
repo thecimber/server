@@ -15151,28 +15151,31 @@
       "_id": "68e08df69e798a708ef8c7e3",
       "id": "A26lyLES",
       "name": "Door kickers 2 Tast force North v1.0",
-      "image": "KzbxI_0u1q.webp",
+      "image": "1798596531895-303d1456.webp",
       "format": 3,
       "language": "Multi-Idioma",
-      "genre": [
-        2,
-        28
-      ],
-      "size": "1.7 Gb",
+      "genre": [],
+      "size": "1,7GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1ImOioEQgQqHoZwY9iHGzxg",
-          "_id": "68e08df69e798a708ef8c7e4"
+          "_id": "6b3467b5717079485011f29f"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/falP",
+          "_id": "6b3467b5717079485011f2a0"
         }
       ],
       "emulatorId": 2,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:10.635Z",
-      "updatedAt": "2026-06-12T04:32:54.345Z",
+      "updatedAt": "2026-12-30T02:08:53.807Z",
       "isUpdate": true,
-      "oldImage": "KzbxI_0u1q.webp"
+      "oldImage": "KzbxI_0u1q.webp",
+      "gameplayLink": ""
     },
     {
       "_id": "68e08df69e798a708ef8c7ef",
