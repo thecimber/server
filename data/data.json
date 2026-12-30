@@ -22459,29 +22459,38 @@
       "_id": "68e08df79e798a708ef8c99d",
       "id": "n-GsiLdD",
       "name": "Teenage Mutant Ninja Turtles Splintered Fate PC Full Español",
-      "image": "OLsLY3n7bC.webp",
+      "image": "1798594216706-7f044019.webp",
       "format": 3,
       "language": "Multi-Idioma",
       "genre": [
         2,
         10,
-        17
+        58,
+        17,
+        99,
+        197
       ],
-      "size": "1.8 Gb",
+      "size": "1,8GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/127GEfspxdhiSMwl10whx7A",
-          "_id": "68e08df79e798a708ef8c99e"
+          "_id": "6b345eaa717079485010470f"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/LHda15Vp",
+          "_id": "6b345eaa7170794850104710"
         }
       ],
       "emulatorId": 2,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:11.680Z",
-      "updatedAt": "2026-06-12T04:32:54.345Z",
+      "updatedAt": "2026-12-30T01:30:18.692Z",
       "oldImage": "OLsLY3n7bC.webp",
-      "isUpdate": true
+      "isUpdate": true,
+      "gameplayLink": ""
     },
     {
       "_id": "68e08df79e798a708ef8c9b5",
@@ -40846,6 +40855,14 @@
       "name": "Zombie",
       "createdAt": "2026-12-30T01:01:15.419Z",
       "updatedAt": "2026-12-30T01:01:15.419Z",
+      "__v": 0
+    },
+    {
+      "_id": "6b345ea87170794850103f98",
+      "id": 197,
+      "name": "Historia Nueva",
+      "createdAt": "2026-12-30T01:30:16.130Z",
+      "updatedAt": "2026-12-30T01:30:16.130Z",
       "__v": 0
     }
   ],
