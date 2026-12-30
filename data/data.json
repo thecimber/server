@@ -20477,28 +20477,35 @@
       "_id": "68e08df79e798a708ef8c924",
       "id": "VcFeYcTP",
       "name": "The Walking Dead Michonne (A Thelltale Game Mini-Series)",
-      "image": "Q3c5BMiXgm.webp",
+      "image": "1798594830242-3c6fe992.webp",
       "format": 3,
       "language": "Multi-Idioma",
       "genre": [
         3,
-        23
+        99,
+        48
       ],
-      "size": "5.4 Gb",
+      "size": "5,4GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://terabox.com/s/1lsruAU7S9_kAlLs9ERogxg",
-          "_id": "68e08df79e798a708ef8c925"
+          "_id": "6b346110717079485010fa77"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/RaNRQO7OjeNq",
+          "_id": "6b346110717079485010fa78"
         }
       ],
       "emulatorId": 2,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:11.296Z",
-      "updatedAt": "2026-06-12T04:32:54.345Z",
+      "updatedAt": "2026-12-30T01:40:32.082Z",
       "isUpdate": true,
-      "oldImage": "Q3c5BMiXgm.webp"
+      "oldImage": "Q3c5BMiXgm.webp",
+      "gameplayLink": ""
     },
     {
       "_id": "68e08df79e798a708ef8c904",
