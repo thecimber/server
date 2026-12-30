@@ -21544,29 +21544,36 @@
       "_id": "68e08df79e798a708ef8c935",
       "id": "EbfspENE",
       "name": "Titan Fall 2",
-      "image": "Titan Fall 2.webp",
+      "image": "1798595225387-8f571d80.webp",
       "format": 3,
       "language": "Multi-Idioma",
       "genre": [
-        2,
         35,
+        2,
         50,
-        71
+        71,
+        89
       ],
-      "size": "46.1 Gb",
+      "size": "46,1GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1aNJEJ6vujOWe6SUlERhagw",
-          "_id": "68e08df79e798a708ef8c936"
+          "_id": "6b34629b7170794850113df3"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/f6UP",
+          "_id": "6b34629b7170794850113df4"
         }
       ],
       "emulatorId": 2,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:11.679Z",
-      "updatedAt": "2026-06-12T04:32:54.345Z",
-      "oldImage": "Titan Fall 2.webp"
+      "updatedAt": "2026-12-30T01:47:07.341Z",
+      "oldImage": "Titan Fall 2.webp",
+      "gameplayLink": ""
     },
     {
       "_id": "68e08df79e798a708ef8c947",
