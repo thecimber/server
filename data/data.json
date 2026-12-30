@@ -21917,7 +21917,7 @@
       "_id": "68e08df79e798a708ef8c9b3",
       "id": "N3Ac5bVw",
       "name": "Far Cry 3",
-      "image": "nA6eBQZeDr.webp",
+      "image": "1798596806065-9d1b1653.webp",
       "format": 3,
       "language": "Multi-Idioma",
       "genre": [
@@ -21926,21 +21926,27 @@
         11,
         12
       ],
-      "size": "7.9 Gb",
+      "size": "7,9GB",
       "downloadMethods": [
         {
           "type": "terabox",
           "link": "https://1024terabox.com/s/1Gm7bVHMcgJ5FtfCKqTKYEA",
-          "_id": "68e08df79e798a708ef8c9b4"
+          "_id": "6b3468c77170794850125c45"
+        },
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/6jkRx3",
+          "_id": "6b3468c77170794850125c46"
         }
       ],
       "emulatorId": 2,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:11.680Z",
-      "updatedAt": "2026-06-12T04:32:54.345Z",
+      "updatedAt": "2026-12-30T02:13:27.743Z",
       "isUpdate": true,
-      "oldImage": "nA6eBQZeDr.webp"
+      "oldImage": "nA6eBQZeDr.webp",
+      "gameplayLink": ""
     },
     {
       "_id": "68e08df79e798a708ef8c995",
