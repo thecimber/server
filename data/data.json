@@ -39114,6 +39114,34 @@
       "__v": 0
     },
     {
+      "_id": "6b368b667170794850134e7b",
+      "id": "KH1Su5oB",
+      "name": "Mewgenics!",
+      "image": "1798736739937-78828a32.webp",
+      "gameplayLink": "",
+      "format": 6,
+      "language": "Multi-Idioma",
+      "genre": [
+        58,
+        19,
+        198
+      ],
+      "size": "1,1GB",
+      "downloadMethods": [
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/sRfHsCdJq",
+          "_id": "6b368b667170794850134e7c"
+        }
+      ],
+      "emulatorId": 10,
+      "isUpdate": false,
+      "captures": [],
+      "createdAt": "2026-12-31T17:05:42.187Z",
+      "updatedAt": "2026-12-31T17:05:42.187Z",
+      "__v": 0
+    },
+    {
       "_id": "6b2eb5ef2a191d23577b9608",
       "id": "i5PlnMIA",
       "name": "Drunken Goddess reflux (APK PORT)",
@@ -41046,6 +41074,14 @@
       "name": "Historia Nueva",
       "createdAt": "2026-12-30T01:30:16.130Z",
       "updatedAt": "2026-12-30T01:30:16.130Z",
+      "__v": 0
+    },
+    {
+      "_id": "6b368b6271707948501346ed",
+      "id": 198,
+      "name": "Tactical rpg",
+      "createdAt": "2026-12-31T17:05:38.914Z",
+      "updatedAt": "2026-12-31T17:05:38.914Z",
       "__v": 0
     }
   ],
