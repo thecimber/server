@@ -19634,6 +19634,33 @@
       "isUpdate": true
     },
     {
+      "_id": "68e08df79e798a708ef8c918",
+      "id": "kIPKx4K1",
+      "name": "The Longing v1.8.0",
+      "image": "ocuFy-kww2.webp",
+      "format": 3,
+      "language": "Multi-Idioma",
+      "genre": [
+        3,
+        34
+      ],
+      "size": "605 Mb",
+      "downloadMethods": [
+        {
+          "type": "terabox",
+          "link": "https://1024terabox.com/s/1f0Cvp8xGOocw2sVffWGhFw",
+          "_id": "68e08df79e798a708ef8c919"
+        }
+      ],
+      "emulatorId": 2,
+      "captures": [],
+      "__v": 0,
+      "createdAt": "2025-10-04T03:01:11.296Z",
+      "updatedAt": "2026-06-12T04:32:54.345Z",
+      "oldImage": "ocuFy-kww2.webp",
+      "isUpdate": true
+    },
+    {
       "_id": "68e08df79e798a708ef8c926",
       "id": "EwNHLQYn",
       "name": "The Walking Dead Season Two (A Telltale Game Series)",
@@ -19659,40 +19686,6 @@
       "updatedAt": "2026-06-12T04:32:54.345Z",
       "isUpdate": true,
       "oldImage": "G5cX-lTgQC.webp"
-    },
-    {
-      "_id": "68e08df79e798a708ef8c8e2",
-      "id": "KLeQOzJI",
-      "name": "Silent Hill 2",
-      "image": "1798592225827-6197d36b.webp",
-      "format": 3,
-      "language": "Multi-Idioma",
-      "genre": [
-        31,
-        63,
-        21
-      ],
-      "size": "6,2 GB",
-      "downloadMethods": [
-        {
-          "type": "cutty",
-          "link": "https://cuty.io/n7CR6d",
-          "_id": "6b3456e371707948500ea82e"
-        },
-        {
-          "type": "Terabox",
-          "link": "https://1024terabox.com/s/1p_T_XikQX8-T3S1IPbEsHQ",
-          "_id": "6b3456e371707948500ea82f"
-        }
-      ],
-      "emulatorId": 2,
-      "captures": [],
-      "__v": 0,
-      "createdAt": "2025-10-04T03:01:11.296Z",
-      "updatedAt": "2026-12-30T00:57:07.547Z",
-      "oldImage": "Silent Hill 2.webp",
-      "gameplayLink": "",
-      "isUpdate": true
     },
     {
       "_id": "68e08df79e798a708ef8c91c",
@@ -20487,30 +20480,37 @@
       "isUpdate": true
     },
     {
-      "_id": "68e08df79e798a708ef8c918",
-      "id": "kIPKx4K1",
-      "name": "The Longing v1.8.0",
-      "image": "ocuFy-kww2.webp",
+      "_id": "68e08df79e798a708ef8c8e2",
+      "id": "KLeQOzJI",
+      "name": "Silent Hill 2",
+      "image": "1798592225827-6197d36b.webp",
       "format": 3,
       "language": "Multi-Idioma",
       "genre": [
-        3,
-        34
+        31,
+        63,
+        21
       ],
-      "size": "605 Mb",
+      "size": "6,2 GB",
       "downloadMethods": [
         {
-          "type": "terabox",
-          "link": "https://1024terabox.com/s/1f0Cvp8xGOocw2sVffWGhFw",
-          "_id": "68e08df79e798a708ef8c919"
+          "type": "cutty",
+          "link": "https://cuty.io/n7CR6d",
+          "_id": "6b3456e371707948500ea82e"
+        },
+        {
+          "type": "Terabox",
+          "link": "https://1024terabox.com/s/1p_T_XikQX8-T3S1IPbEsHQ",
+          "_id": "6b3456e371707948500ea82f"
         }
       ],
       "emulatorId": 2,
       "captures": [],
       "__v": 0,
       "createdAt": "2025-10-04T03:01:11.296Z",
-      "updatedAt": "2026-06-12T04:32:54.345Z",
-      "oldImage": "ocuFy-kww2.webp",
+      "updatedAt": "2026-12-30T00:57:07.547Z",
+      "oldImage": "Silent Hill 2.webp",
+      "gameplayLink": "",
       "isUpdate": true
     },
     {
@@ -39268,6 +39268,34 @@
       "captures": [],
       "createdAt": "2027-01-01T22:52:04.489Z",
       "updatedAt": "2027-01-01T22:52:04.489Z",
+      "__v": 0
+    },
+    {
+      "_id": "6b382e5e7170794850138890",
+      "id": "vLK1uXTn",
+      "name": "Castlevania: Lords of Shadow 2",
+      "image": "1798843996102-283b07f3.webp",
+      "gameplayLink": "",
+      "format": 3,
+      "language": "Multi-Idioma",
+      "genre": [
+        2,
+        3,
+        27
+      ],
+      "size": "8GB",
+      "downloadMethods": [
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/w07jZFu",
+          "_id": "6b382e5e7170794850138891"
+        }
+      ],
+      "emulatorId": 2,
+      "isUpdate": false,
+      "captures": [],
+      "createdAt": "2027-01-01T22:53:18.315Z",
+      "updatedAt": "2027-01-01T22:53:18.315Z",
       "__v": 0
     }
   ],
