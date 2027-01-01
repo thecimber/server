@@ -39235,6 +39235,40 @@
       "createdAt": "2027-01-01T22:28:18.153Z",
       "updatedAt": "2027-01-01T22:28:18.153Z",
       "__v": 0
+    },
+    {
+      "_id": "6b382e14717079485013796a",
+      "id": "UQr906rW",
+      "name": "Dispatch (Port Nativo)",
+      "image": "1798843922852-1ece5158.webp",
+      "gameplayLink": "",
+      "format": 6,
+      "language": "Multi-Idioma",
+      "genre": [
+        28,
+        40,
+        3,
+        49,
+        54,
+        45,
+        51,
+        199,
+        200
+      ],
+      "size": "1,2GB",
+      "downloadMethods": [
+        {
+          "type": "cutty",
+          "link": "https://cuty.io/MURb",
+          "_id": "6b382e14717079485013796b"
+        }
+      ],
+      "emulatorId": 10,
+      "isUpdate": false,
+      "captures": [],
+      "createdAt": "2027-01-01T22:52:04.489Z",
+      "updatedAt": "2027-01-01T22:52:04.489Z",
+      "__v": 0
     }
   ],
   "emulators": [
@@ -41115,6 +41149,22 @@
       "name": "Tactical rpg",
       "createdAt": "2026-12-31T17:05:38.914Z",
       "updatedAt": "2026-12-31T17:05:38.914Z",
+      "__v": 0
+    },
+    {
+      "_id": "6b382e1271707948501371d6",
+      "id": 199,
+      "name": "Puzles",
+      "createdAt": "2027-01-01T22:52:02.310Z",
+      "updatedAt": "2027-01-01T22:52:02.310Z",
+      "__v": 0
+    },
+    {
+      "_id": "6b382e1271707948501371d9",
+      "id": 200,
+      "name": "Superhéroes",
+      "createdAt": "2027-01-01T22:52:02.338Z",
+      "updatedAt": "2027-01-01T22:52:02.338Z",
       "__v": 0
     }
   ],
